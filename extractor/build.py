@@ -28,7 +28,7 @@ from sm2data.values import extract_values, firearm_extra_stats  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 # Bump when a change alters what ends up in the snapshot files (new values, filters, rendering), so diffs
 # between snapshots built by different versions can warn that some differences come from the extractor.
-EXTRACTOR_VERSION = 5
+EXTRACTOR_VERSION = 6
 
 MASTERY = "ssl/main/user/mastery/mastery_library.sso"
 MASTERY_SKILLS = "ssl/main/user/mastery/mastery_skills_library.sso"

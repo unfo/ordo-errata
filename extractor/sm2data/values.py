@@ -20,6 +20,10 @@ from .pak import PakIndex
 
 SERVER_PAK = "server_pc/root/paks/server/default/default_other.pak"
 PERKS_SERVER = "ssl/player/perks/perk_server_factory.sso"
+STATUS_EFFECTS = "ssl/status_effects/status_effect_descriptions/status_effects.sso"
+# Perk fields that name a status effect whose modifiers are the perk's actual effect (Strongpoint's
+# AuspexZoneSquadBuff holds its +15% melee damage). Removal lists and visual-only hacks are left out.
+_EFFECT_REFS = {"statusEffectName", "statusEffect", "statusEffects", "statusEffectNames"}
 FIREARMS = {"pve": "ssl/weapons/creator/firearm_library_pve.sso", "pvp": "ssl/weapons/creator/firearm_library_pvp.sso"}
 FIREARM_MODS = "ssl/weapons/creator/customization/firearm_modificators_library.sso"
 MELEE_DESC = "ssl/weapons/melee/weapon_descriptions/melee_weapon_descs/{}_desc.sso"
@@ -94,17 +98,35 @@ def _links(application: Any, path: tuple[str, ...] = ()) -> list[tuple[tuple[str
     return out
 
 
-def perk_values(perk_type: str, all_perks: dict[str, dict]) -> dict[str, float | int | bool | str]:
+def _effect_refs(obj: Any) -> list[str]:
+    """Status effect names referenced anywhere in a perk description (sorted, unique)."""
+    out: set[str] = set()
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if k in _EFFECT_REFS:
+                out.update(x for x in (v if isinstance(v, list) else [v]) if isinstance(x, str))
+            out.update(_effect_refs(v))
+    elif isinstance(obj, list):
+        for x in obj:
+            out.update(_effect_refs(x))
+    return sorted(out)
+
+
+def perk_values(
+    perk_type: str, all_perks: dict[str, dict], effects: dict[str, dict] | None = None
+) -> dict[str, float | int | bool | str]:
     """Flattened game-logic values of a perk plus those of the helper perks it attaches.
 
     Some perks delegate their effect to a helper perk (PerkApplicationAttachPerk,
     PerkApplicationAttachTeamPerkToPlayers); its values get the prefix ``linked.`` so a bonus moved into
     the helper still shows up (Perfect Reprisal in 15.2). Helpers attached from a composite application
-    get ``linked.<application name>.`` (Unmatched Zeal in 16.0 attaches one per enemy tier).
+    get ``linked.<application name>.`` (Unmatched Zeal in 16.0 attaches one per enemy tier). Status
+    effects the perk or its helpers apply add their values under ``effect.<name>.``.
     """
     desc = all_perks[perk_type].get("type", all_perks[perk_type])
     vals = _flat(desc)
     seen = {perk_type}
+    descs = [desc]
     todo = [("linked", desc)]
     while todo:
         prefix, d = todo.pop(0)
@@ -117,6 +139,11 @@ def perk_values(perk_type: str, all_perks: dict[str, dict]) -> dict[str, float |
             p = ".".join([prefix, *path[1:]]) if path else prefix
             vals.update(_flat(helper, p))
             todo.append((p, helper))
+            descs.append(helper)
+    # Status effects the perk (or a helper) applies: their modifiers under "effect.<name>.".
+    for name in sorted({n for d in descs for n in _effect_refs(d)}):
+        if effects and name in effects:
+            vals.update(_flat(effects[name], f"effect.{name}"))
     return vals
 
 
@@ -126,8 +153,9 @@ def extract_values(pak: PakIndex, weapon_ids: list[str], perk_types: set[str]) -
     # Perks: only those the UI shows (class and weapon perks).
     server = ssl.loads(pak.read_from(SERVER_PAK, PERKS_SERVER))
     all_perks = {t: d for cat in server.get("categories", {}).values() for t, d in cat.get("descs", {}).items()}
+    effects = ssl.loads(pak.read(STATUS_EFFECTS)).get("statusEffects", {}) if STATUS_EFFECTS in pak else {}
     for perk_type in sorted(perk_types & all_perks.keys()):
-        vals = perk_values(perk_type, all_perks)
+        vals = perk_values(perk_type, all_perks, effects)
         if vals:
             out[f"perk:{perk_type}"] = vals
 

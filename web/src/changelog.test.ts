@@ -293,3 +293,17 @@ describe("moved id lists", async () => {
     expect([lines[0].old, lines[0].new]).toEqual([list, "same (moved into a combined condition)"]);
   });
 });
+
+describe("status effect values", async () => {
+  const { describeAll } = await import("./diff-view");
+  it("labels a status effect's modifier with the effect (Strongpoint 16.0)", () => {
+    const base = "effect.AuspexZoneSquadBuff.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE]";
+    const [l] = describeAll([
+      { kind: "value", field: `${base}.applyType`, old: "PERCENT_SUM", new: "PERCENT_MULT" },
+      { kind: "value", field: `${base}.bonus`, old: 20, new: 15 },
+    ]);
+    expect([l.item, l.old, l.new]).toEqual(["melee damage dealt (status effect Auspex Zone Squad Buff)", "+20% (add)", "+15% (mult)"]);
+    const [r] = describeAll([{ kind: "value", field: "effect.ChainLightning.radius", new: 12 }], "perkType:X");
+    expect(r.item).toBe("status effect Chain Lightning · radius");
+  });
+});

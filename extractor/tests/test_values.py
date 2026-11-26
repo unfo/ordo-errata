@@ -36,3 +36,12 @@ def test_composite_links_are_followed_per_application():
 def test_link_cycles_stop():
     perks = {"A": _perk({"perkLink": "B"}), "B": _perk({"perkLink": "A", "x": 1})}
     assert perk_values("A", perks)["linked.application.x"] == 1
+
+
+def test_status_effect_values_are_included():
+    # Strongpoint 16.0: the perk only names AuspexZoneSquadBuff; the bonus lives in the status effect.
+    perks = {"S": _perk({"statusEffectEmitterDescs": {"X": {"type": {"statusEffectName": "Buff"}}}})}
+    effects = {"Buff": {"appliedModifiers": [{"type": "SCALE_DAMAGE_AMOUNT_FROM_MELEE", "bonus": 15, "applyType": "PERCENT_MULT"}]}}
+    v = perk_values("S", perks, effects)
+    assert v["effect.Buff.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].bonus"] == 15
+    assert v["effect.Buff.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].applyType"] == "PERCENT_MULT"

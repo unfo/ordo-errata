@@ -159,6 +159,36 @@
   "perkType:FirearmBurningDealMoreDirrectLess": [
    {
     "kind": "value",
+    "field": "effect.IncreaseSensitivityToBurning_3.appliedModifiers[DAMAGE_FROM_SE_BURNING_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.IncreaseSensitivityToBurning_3.appliedModifiers[DAMAGE_FROM_SE_BURNING_SENSITIVITY].bonus",
+    "old": null,
+    "new": 15
+   },
+   {
+    "kind": "value",
+    "field": "effect.IncreaseSensitivityToBurning_3.appliedModifiers[DAMAGE_FROM_SE_BURNING_SENSITIVITY].type",
+    "old": null,
+    "new": "DAMAGE_FROM_SE_BURNING_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.IncreaseSensitivityToBurning_3.duration",
+    "old": null,
+    "new": 7
+   },
+   {
+    "kind": "value",
+    "field": "effect.IncreaseSensitivityToBurning_3.type",
+    "old": null,
+    "new": "REFRESH"
+   },
+   {
+    "kind": "value",
     "field": "linked.AttachPerkBurningStatusIncrease.activationController.delayedResetSec",
     "old": null,
     "new": 0
@@ -180,6 +210,180 @@
     "field": "linked.AttachPerkBurningStatusIncrease.activationTrigger.shouldTriggerAfterDealDamage",
     "old": null,
     "new": true
+   }
+  ],
+  "perkType:FirearmBurningRestoreArmour": [
+   {
+    "kind": "value",
+    "field": "effect.Burning.appliedModifiers[MAX_ON_GROUND_MOVEMENT_SPEED].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.Burning.appliedModifiers[MAX_ON_GROUND_MOVEMENT_SPEED].bonus",
+    "old": null,
+    "new": -50
+   },
+   {
+    "kind": "value",
+    "field": "effect.Burning.appliedModifiers[MAX_ON_GROUND_MOVEMENT_SPEED].type",
+    "old": null,
+    "new": "MAX_ON_GROUND_MOVEMENT_SPEED"
+   },
+   {
+    "kind": "value",
+    "field": "effect.Burning.canKillInIncap",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "effect.Burning.damageDelaySec",
+    "old": null,
+    "new": 0.1
+   },
+   {
+    "kind": "value",
+    "field": "effect.Burning.duration",
+    "old": null,
+    "new": 5.5
+   },
+   {
+    "kind": "value",
+    "field": "effect.Burning.durationModifier",
+    "old": null,
+    "new": "SE_BURNING_DURATION"
+   },
+   {
+    "kind": "value",
+    "field": "effect.Burning.initiatorDamageAmountModifierStackDesc.type.ownerModifierTypes[0]",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_BURNING_STATUS_EFFECT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.Burning.initiatorModifierConverterToTarget.SE_BURNING_MELEE_DAMAGE_SENSITIVITY_TO_TARGET.__value",
+    "old": null,
+    "new": "MELEE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.Burning.initiatorModifierConverterToTarget.SE_BURNING_SCALE_DAMAGE_AMOUNT_FROM_MELEE_TO_TARGET.__value",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_MELEE"
+   },
+   {
+    "kind": "value",
+    "field": "effect.Burning.initiatorModifiersSourceFilter",
+    "old": null,
+    "new": "FIREARM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.Burning.shouldDeactivateOnIncap",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "effect.Burning.shouldModifyDuration",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "effect.Burning.targetDamageAmountModifierTypes[0]",
+    "old": null,
+    "new": "DAMAGE_FROM_SE_BURNING_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.Burning.targetDamageModifiersSourceFilter",
+    "old": null,
+    "new": "FIREARM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.Burning.tickDamageOnActivation",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "effect.Burning.tps",
+    "old": null,
+    "new": 1.5
+   },
+   {
+    "kind": "value",
+    "field": "effect.Burning.type",
+    "old": null,
+    "new": "REFRESH"
+   }
+  ],
+  "perkType:FirearmBurningStatusIncrease": [
+   {
+    "kind": "value",
+    "field": "effect.IncreaseSensitivityToBurning.appliedModifiers[DAMAGE_FROM_SE_BURNING_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.IncreaseSensitivityToBurning.appliedModifiers[DAMAGE_FROM_SE_BURNING_SENSITIVITY].bonus",
+    "old": null,
+    "new": 15
+   },
+   {
+    "kind": "value",
+    "field": "effect.IncreaseSensitivityToBurning.appliedModifiers[DAMAGE_FROM_SE_BURNING_SENSITIVITY].type",
+    "old": null,
+    "new": "DAMAGE_FROM_SE_BURNING_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.IncreaseSensitivityToBurning.duration",
+    "old": null,
+    "new": 7
+   },
+   {
+    "kind": "value",
+    "field": "effect.IncreaseSensitivityToBurning.type",
+    "old": null,
+    "new": "REFRESH"
+   }
+  ],
+  "perkType:FirearmBurningStatusIncreaseArtificer": [
+   {
+    "kind": "value",
+    "field": "effect.IncreaseSensitivityToBurning_2.appliedModifiers[DAMAGE_FROM_SE_BURNING_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.IncreaseSensitivityToBurning_2.appliedModifiers[DAMAGE_FROM_SE_BURNING_SENSITIVITY].bonus",
+    "old": null,
+    "new": 15
+   },
+   {
+    "kind": "value",
+    "field": "effect.IncreaseSensitivityToBurning_2.appliedModifiers[DAMAGE_FROM_SE_BURNING_SENSITIVITY].type",
+    "old": null,
+    "new": "DAMAGE_FROM_SE_BURNING_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.IncreaseSensitivityToBurning_2.duration",
+    "old": null,
+    "new": 7
+   },
+   {
+    "kind": "value",
+    "field": "effect.IncreaseSensitivityToBurning_2.type",
+    "old": null,
+    "new": "REFRESH"
    }
   ],
   "perkType:FirearmDamageIncreaseDamageOneShotSecondary": [
@@ -310,6 +514,14 @@
     "new": "brifle_stalker_bolt_rifle"
    }
   ],
+  "perkType:PvEMeleePowerAxeBlockingWalkingStanceUI": [
+   {
+    "kind": "value",
+    "field": "effect.WalkingPowerStance.duration",
+    "old": null,
+    "new": 99999
+   }
+  ],
   "perkType:PvEMeleeThunderHammerOneHandedBuffNextAttackByPerfectDodgeOrParry": [
    {
     "kind": "value",
@@ -420,6 +632,32 @@
     "pct": 66.67
    }
   ],
+  "perkType:PveBerserkIncreaseFirearmSensivityForHookTarget": [
+   {
+    "kind": "value",
+    "field": "effect.FirearmDamageSensivityDebuff.appliedModifiers[FIREARM_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.FirearmDamageSensivityDebuff.appliedModifiers[FIREARM_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 15
+   },
+   {
+    "kind": "value",
+    "field": "effect.FirearmDamageSensivityDebuff.appliedModifiers[FIREARM_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "FIREARM_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.FirearmDamageSensivityDebuff.duration",
+    "old": null,
+    "new": 10
+   }
+  ],
   "perkType:PveBerserkResetHookCooldownForFinisher": [
    {
     "kind": "value",
@@ -464,6 +702,52 @@
     "field": "activationTrigger.hitCondition.conditions.HitConditionDamageFirearm.firearms",
     "old": null,
     "new": "none"
+   }
+  ],
+  "perkType:PveEngineerEquipmentExposeOnHit": [
+   {
+    "kind": "value",
+    "field": "effect.EngineerGrenadeDebuff.appliedModifiers[DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.EngineerGrenadeDebuff.appliedModifiers[DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 25
+   },
+   {
+    "kind": "value",
+    "field": "effect.EngineerGrenadeDebuff.appliedModifiers[DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.EngineerGrenadeDebuff.duration",
+    "old": null,
+    "new": 10
+   },
+   {
+    "kind": "value",
+    "field": "effect.EngineerGrenadeDebuff.type",
+    "old": null,
+    "new": "REFRESH"
+   }
+  ],
+  "perkType:PveEngineerReviveAbilityRegenTeam": [
+   {
+    "kind": "value",
+    "field": "effect.Invulnerability.duration",
+    "old": null,
+    "new": 99999
+   },
+   {
+    "kind": "value",
+    "field": "effect.Invulnerability.type",
+    "old": null,
+    "new": "REFRESH"
    }
   ],
   "perkType:PveEngineerSentryTurretApplyBiggerExplosion": [
@@ -610,6 +894,38 @@
     "new": 15
    }
   ],
+  "perkType:PveEngineerShoulderGunExposeOnHit": [
+   {
+    "kind": "value",
+    "field": "effect.EngineerShoulderGunDebuff.appliedModifiers[DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.EngineerShoulderGunDebuff.appliedModifiers[DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 15
+   },
+   {
+    "kind": "value",
+    "field": "effect.EngineerShoulderGunDebuff.appliedModifiers[DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.EngineerShoulderGunDebuff.duration",
+    "old": null,
+    "new": 10
+   },
+   {
+    "kind": "value",
+    "field": "effect.EngineerShoulderGunDebuff.type",
+    "old": null,
+    "new": "REFRESH"
+   }
+  ],
   "perkType:PveEngineerShoulderGunRegenNearSentry": [
    {
     "kind": "value",
@@ -716,6 +1032,106 @@
     "new": true
    }
   ],
+  "perkType:PveMeleeChainswordFoeDamageReducedByStomp": [
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].bonus",
+    "old": null,
+    "new": -40
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].type",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_FIREARM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].bonus",
+    "old": null,
+    "new": -40
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].type",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_MELEE"
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.duration",
+    "old": null,
+    "new": 8
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.type",
+    "old": null,
+    "new": "REFRESH"
+   }
+  ],
+  "perkType:PveMeleeCombatKnifeFoeDamageReducedByHeavy4": [
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].bonus",
+    "old": null,
+    "new": -40
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].type",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_FIREARM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].bonus",
+    "old": null,
+    "new": -40
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].type",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_MELEE"
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.duration",
+    "old": null,
+    "new": 8
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.type",
+    "old": null,
+    "new": "REFRESH"
+   }
+  ],
   "perkType:PveMeleePowerAxeWiderBackstepWave": [
    {
     "kind": "value",
@@ -782,6 +1198,88 @@
     "field": "linked.MoreTargetsPerk.deactivationTrigger.strikeUids",
     "old": null,
     "new": "PowerBackstep"
+   }
+  ],
+  "perkType:PveMeleePowerFistFoeDamageReducedByCannonPunch": [
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].bonus",
+    "old": null,
+    "new": -40
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].type",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_FIREARM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].bonus",
+    "old": null,
+    "new": -40
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].type",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_MELEE"
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.duration",
+    "old": null,
+    "new": 8
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.type",
+    "old": null,
+    "new": "REFRESH"
+   }
+  ],
+  "perkType:PveMeleePowerHalberdLungeDebuff": [
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDamageSensivityDebuff.appliedModifiers[DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDamageSensivityDebuff.appliedModifiers[DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 15
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDamageSensivityDebuff.appliedModifiers[DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDamageSensivityDebuff.duration",
+    "old": null,
+    "new": 5
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDamageSensivityDebuff.type",
+    "old": null,
+    "new": "REFRESH"
    }
   ],
   "perkType:PveMeleePowerHalberdRelicExplosiveLunge": [
@@ -876,7 +1374,143 @@
     "new": "MELEE_BOOST"
    }
   ],
+  "perkType:PveMeleePowerSwordFoeDamageReducedByPowerRake": [
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].bonus",
+    "old": null,
+    "new": -40
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].type",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_FIREARM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].bonus",
+    "old": null,
+    "new": -40
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].type",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_MELEE"
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.duration",
+    "old": null,
+    "new": 8
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.type",
+    "old": null,
+    "new": "REFRESH"
+   }
+  ],
+  "perkType:PveMeleeThunderHammerFoeDamageReducedByPommelSmash": [
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].bonus",
+    "old": null,
+    "new": -40
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].type",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_FIREARM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].bonus",
+    "old": null,
+    "new": -40
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].type",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_MELEE"
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.duration",
+    "old": null,
+    "new": 8
+   },
+   {
+    "kind": "value",
+    "field": "effect.MeleePerkDebuffReduceFoeDamage.type",
+    "old": null,
+    "new": "REFRESH"
+   }
+  ],
   "perkType:PveRaiderDebuffEnemyOnHit": [
+   {
+    "kind": "value",
+    "field": "effect.RaiderDebuff.appliedModifiers[DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.RaiderDebuff.appliedModifiers[DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 25
+   },
+   {
+    "kind": "value",
+    "field": "effect.RaiderDebuff.appliedModifiers[DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.RaiderDebuff.duration",
+    "old": null,
+    "new": 5
+   },
+   {
+    "kind": "value",
+    "field": "effect.RaiderDebuff.tps",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "effect.RaiderDebuff.type",
+    "old": null,
+    "new": "REFRESH"
+   },
    {
     "kind": "value",
     "field": "linked.activationTrigger.hitCondition.conditions.hitCondition_1.strikeUids",
@@ -1148,6 +1782,200 @@
     "new": "LightLongDash, LongDashAttack, LongDashAttack, LongDashAttackCharged, PowerLongDashSlash, SpeedLongDashSlash, ThunderHammerLongDashAttack"
    }
   ],
+  "perkType:PveSniperActivateCamouflageAndInvulnerabilityOnLethalDamage": [
+   {
+    "kind": "value",
+    "field": "effect.CamouflageMedium.duration",
+    "old": null,
+    "new": 5
+   },
+   {
+    "kind": "value",
+    "field": "effect.CamouflageMedium.presetType",
+    "old": null,
+    "new": "TRANSITION"
+   },
+   {
+    "kind": "value",
+    "field": "effect.CamouflageMedium.shouldProlongTimeOnRefresh",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "effect.CamouflageMedium.type",
+    "old": null,
+    "new": "REFRESH"
+   },
+   {
+    "kind": "value",
+    "field": "effect.CamouflageMedium.vpInTransitionTime",
+    "old": null,
+    "new": 0.33
+   },
+   {
+    "kind": "value",
+    "field": "effect.CamouflageMedium.vpOutTransitionTime",
+    "old": null,
+    "new": 0.33
+   },
+   {
+    "kind": "value",
+    "field": "effect.InvulnerabilityMedium.duration",
+    "old": null,
+    "new": 5
+   },
+   {
+    "kind": "value",
+    "field": "effect.InvulnerabilityMedium.type",
+    "old": null,
+    "new": "REFRESH"
+   }
+  ],
+  "perkType:PveSniperActivateCamouflageForPerfectDodge": [
+   {
+    "kind": "value",
+    "field": "effect.CamouflageMedium.duration",
+    "old": null,
+    "new": 5
+   },
+   {
+    "kind": "value",
+    "field": "effect.CamouflageMedium.presetType",
+    "old": null,
+    "new": "TRANSITION"
+   },
+   {
+    "kind": "value",
+    "field": "effect.CamouflageMedium.shouldProlongTimeOnRefresh",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "effect.CamouflageMedium.type",
+    "old": null,
+    "new": "REFRESH"
+   },
+   {
+    "kind": "value",
+    "field": "effect.CamouflageMedium.vpInTransitionTime",
+    "old": null,
+    "new": 0.33
+   },
+   {
+    "kind": "value",
+    "field": "effect.CamouflageMedium.vpOutTransitionTime",
+    "old": null,
+    "new": 0.33
+   }
+  ],
+  "perkType:PveSniperInvulnerabilityWhenActivatingCamouflage": [
+   {
+    "kind": "value",
+    "field": "effect.Invulnerability.duration",
+    "old": null,
+    "new": 99999
+   },
+   {
+    "kind": "value",
+    "field": "effect.Invulnerability.type",
+    "old": null,
+    "new": "REFRESH"
+   }
+  ],
+  "perkType:PveSniperKnockbackEnemiesAfterCamouflageDeactivate": [
+   {
+    "kind": "value",
+    "field": "effect.Camouflage.presetType",
+    "old": null,
+    "new": "TRANSITION"
+   },
+   {
+    "kind": "value",
+    "field": "effect.Camouflage.shouldProlongTimeOnRefresh",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "effect.Camouflage.type",
+    "old": null,
+    "new": "REFRESH"
+   },
+   {
+    "kind": "value",
+    "field": "effect.Camouflage.vpInTransitionTime",
+    "old": null,
+    "new": 0.33
+   },
+   {
+    "kind": "value",
+    "field": "effect.Camouflage.vpOutTransitionTime",
+    "old": null,
+    "new": 0.33
+   },
+   {
+    "kind": "value",
+    "field": "effect.CamouflageMedium.duration",
+    "old": null,
+    "new": 5
+   },
+   {
+    "kind": "value",
+    "field": "effect.CamouflageMedium.presetType",
+    "old": null,
+    "new": "TRANSITION"
+   },
+   {
+    "kind": "value",
+    "field": "effect.CamouflageMedium.shouldProlongTimeOnRefresh",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "effect.CamouflageMedium.type",
+    "old": null,
+    "new": "REFRESH"
+   },
+   {
+    "kind": "value",
+    "field": "effect.CamouflageMedium.vpInTransitionTime",
+    "old": null,
+    "new": 0.33
+   },
+   {
+    "kind": "value",
+    "field": "effect.CamouflageMedium.vpOutTransitionTime",
+    "old": null,
+    "new": 0.33
+   },
+   {
+    "kind": "value",
+    "field": "effect.SniperPerkStatusEffectSlow.duration",
+    "old": null,
+    "new": 10
+   },
+   {
+    "kind": "value",
+    "field": "effect.SniperPerkStatusEffectSlow.movementSpeedDecreasePercent",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "effect.SniperPerkStatusEffectSlow.shouldProlongTimeOnRefresh",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "effect.SniperPerkStatusEffectSlow.type",
+    "old": null,
+    "new": "REFRESH"
+   }
+  ],
   "perkType:PveSniperReloadingFirearmForFinisher": [
    {
     "kind": "value",
@@ -1243,6 +2071,642 @@
   "perkType:PveSniperRemoveNegativeStatusEffectsAndReloadFirearm": [
    {
     "kind": "value",
+    "field": "effect.Corruption.duration",
+    "old": null,
+    "new": 99999
+   },
+   {
+    "kind": "value",
+    "field": "effect.CorruptionDamager.damageModByTime.spline[0]",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.CorruptionDamager.damageModByTime.spline[1]",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "effect.CorruptionDamager.damageModByTime.spline[2]",
+    "old": null,
+    "new": 3
+   },
+   {
+    "kind": "value",
+    "field": "effect.CorruptionDamager.damageModByTime.spline[3]",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "effect.CorruptionDamager.damagePerSecond",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.CorruptionDamager.duration",
+    "old": null,
+    "new": 0.5
+   },
+   {
+    "kind": "value",
+    "field": "effect.CorruptionDamager.presetType",
+    "old": null,
+    "new": "TRANSITION"
+   },
+   {
+    "kind": "value",
+    "field": "effect.CorruptionDamager.shouldProlongTimeOnRefresh",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "effect.CorruptionDamager.tps",
+    "old": null,
+    "new": 3
+   },
+   {
+    "kind": "value",
+    "field": "effect.CorruptionDamager.type",
+    "old": null,
+    "new": "STACKABLE"
+   },
+   {
+    "kind": "value",
+    "field": "effect.CorruptionDamager.vpInTransitionTime",
+    "old": null,
+    "new": 0.33
+   },
+   {
+    "kind": "value",
+    "field": "effect.CorruptionDamager.vpOutTransitionTime",
+    "old": null,
+    "new": 0.33
+   },
+   {
+    "kind": "value",
+    "field": "effect.FlamerFlame.duration",
+    "old": null,
+    "new": 0.2
+   },
+   {
+    "kind": "value",
+    "field": "effect.FlamerFlame.tps",
+    "old": null,
+    "new": 2
+   },
+   {
+    "kind": "value",
+    "field": "effect.FlamerFlame.type",
+    "old": null,
+    "new": "REFRESH"
+   },
+   {
+    "kind": "value",
+    "field": "effect.FlamerFlameBurning.duration",
+    "old": null,
+    "new": 99999
+   },
+   {
+    "kind": "value",
+    "field": "effect.FlamerFlameBurning.tps",
+    "old": null,
+    "new": 2
+   },
+   {
+    "kind": "value",
+    "field": "effect.FlamerFlameBurning.type",
+    "old": null,
+    "new": "PRIORITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.PsionicDeafness.duration",
+    "old": null,
+    "new": 10
+   },
+   {
+    "kind": "value",
+    "field": "effect.PsionicDeafness.presetType",
+    "old": null,
+    "new": "TRANSITION"
+   },
+   {
+    "kind": "value",
+    "field": "effect.PsionicDeafness.priority",
+    "old": null,
+    "new": 10
+   },
+   {
+    "kind": "value",
+    "field": "effect.PsionicDeafness.type",
+    "old": null,
+    "new": "PRIORITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.PsionicDeafness.vpInTransitionTime",
+    "old": null,
+    "new": 0.1
+   },
+   {
+    "kind": "value",
+    "field": "effect.PsionicDeafness.vpOutTransitionTime",
+    "old": null,
+    "new": 3
+   },
+   {
+    "kind": "value",
+    "field": "effect.ShockDamage.duration",
+    "old": null,
+    "new": 0.3
+   },
+   {
+    "kind": "value",
+    "field": "effect.ShockDamage.initiatorDamageAmountModifierStackDesc.type.ownerModifierTypes[0]",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_ABILITY_GEAR"
+   },
+   {
+    "kind": "value",
+    "field": "effect.ShockDamage.tps",
+    "old": null,
+    "new": 4
+   },
+   {
+    "kind": "value",
+    "field": "effect.ShockDamage.type",
+    "old": null,
+    "new": "REFRESH"
+   },
+   {
+    "kind": "value",
+    "field": "effect.ShockZoneSlow.duration",
+    "old": null,
+    "new": 0.5
+   },
+   {
+    "kind": "value",
+    "field": "effect.ShockZoneSlow.inputSenseFovGamepad.spline[0]",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.ShockZoneSlow.inputSenseFovGamepad.spline[1]",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.ShockZoneSlow.inputSenseFovGamepad.spline[2]",
+    "old": null,
+    "new": 39.76851
+   },
+   {
+    "kind": "value",
+    "field": "effect.ShockZoneSlow.inputSenseFovGamepad.spline[3]",
+    "old": null,
+    "new": 0.0721053
+   },
+   {
+    "kind": "value",
+    "field": "effect.ShockZoneSlow.inputSenseFovGamepad.spline[4]",
+    "old": null,
+    "new": 64.70525
+   },
+   {
+    "kind": "value",
+    "field": "effect.ShockZoneSlow.inputSenseFovGamepad.spline[5]",
+    "old": null,
+    "new": 0.1636842
+   },
+   {
+    "kind": "value",
+    "field": "effect.ShockZoneSlow.inputSenseFovGamepad.spline[6]",
+    "old": null,
+    "new": 76.70525
+   },
+   {
+    "kind": "value",
+    "field": "effect.ShockZoneSlow.inputSenseFovGamepad.spline[7]",
+    "old": null,
+    "new": 0.311579
+   },
+   {
+    "kind": "value",
+    "field": "effect.ShockZoneSlow.inputSenseFovGamepad.spline[8]",
+    "old": null,
+    "new": 100
+   },
+   {
+    "kind": "value",
+    "field": "effect.ShockZoneSlow.inputSenseFovGamepad.spline[9]",
+    "old": null,
+    "new": 0.311579
+   },
+   {
+    "kind": "value",
+    "field": "effect.ShockZoneSlow.inputSenseFovMouse.spline[0]",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.ShockZoneSlow.inputSenseFovMouse.spline[1]",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.ShockZoneSlow.inputSenseFovMouse.spline[2]",
+    "old": null,
+    "new": 0.006
+   },
+   {
+    "kind": "value",
+    "field": "effect.ShockZoneSlow.inputSenseFovMouse.spline[3]",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.ShockZoneSlow.inputSenseFovMouse.spline[4]",
+    "old": null,
+    "new": 90
+   },
+   {
+    "kind": "value",
+    "field": "effect.ShockZoneSlow.inputSenseFovMouse.spline[5]",
+    "old": null,
+    "new": 0.3
+   },
+   {
+    "kind": "value",
+    "field": "effect.ShockZoneSlow.movementSpeedDecreasePercent",
+    "old": null,
+    "new": 70
+   },
+   {
+    "kind": "value",
+    "field": "effect.ShockZoneSlow.priority",
+    "old": null,
+    "new": 10
+   },
+   {
+    "kind": "value",
+    "field": "effect.ShockZoneSlow.shouldProlongTimeOnRefresh",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "effect.ShockZoneSlow.type",
+    "old": null,
+    "new": "PRIORITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.Toxic.appliedModifiers[MELEE_COMBO_SLOWDOWN].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.Toxic.appliedModifiers[MELEE_COMBO_SLOWDOWN].bonus",
+    "old": null,
+    "new": 100
+   },
+   {
+    "kind": "value",
+    "field": "effect.Toxic.appliedModifiers[MELEE_COMBO_SLOWDOWN].type",
+    "old": null,
+    "new": "MELEE_COMBO_SLOWDOWN"
+   },
+   {
+    "kind": "value",
+    "field": "effect.Toxic.duration",
+    "old": null,
+    "new": 99999
+   },
+   {
+    "kind": "value",
+    "field": "effect.Toxic.presetType",
+    "old": null,
+    "new": "TRANSITION"
+   },
+   {
+    "kind": "value",
+    "field": "effect.Toxic.vpInTransitionTime",
+    "old": null,
+    "new": 0.33
+   },
+   {
+    "kind": "value",
+    "field": "effect.Toxic.vpOutTransitionTime",
+    "old": null,
+    "new": 0.33
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeDamager.damageModByTime.spline[0]",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeDamager.damageModByTime.spline[1]",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeDamager.damageModByTime.spline[2]",
+    "old": null,
+    "new": 3
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeDamager.damageModByTime.spline[3]",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeDamager.damagePerSecond",
+    "old": null,
+    "new": 3.8
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeDamager.duration",
+    "old": null,
+    "new": 0.5
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeDamager.presetType",
+    "old": null,
+    "new": "TRANSITION"
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeDamager.shouldProlongTimeOnRefresh",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeDamager.tps",
+    "old": null,
+    "new": 3
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeDamager.type",
+    "old": null,
+    "new": "STACKABLE"
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeDamager.vpInTransitionTime",
+    "old": null,
+    "new": 0.33
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeDamager.vpOutTransitionTime",
+    "old": null,
+    "new": 0.33
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeSlowdown.duration",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeSlowdown.inputSenseFovGamepad.spline[0]",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeSlowdown.inputSenseFovGamepad.spline[1]",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeSlowdown.inputSenseFovGamepad.spline[2]",
+    "old": null,
+    "new": 39.76851
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeSlowdown.inputSenseFovGamepad.spline[3]",
+    "old": null,
+    "new": 0.0721053
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeSlowdown.inputSenseFovGamepad.spline[4]",
+    "old": null,
+    "new": 64.70525
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeSlowdown.inputSenseFovGamepad.spline[5]",
+    "old": null,
+    "new": 0.1636842
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeSlowdown.inputSenseFovGamepad.spline[6]",
+    "old": null,
+    "new": 76.70525
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeSlowdown.inputSenseFovGamepad.spline[7]",
+    "old": null,
+    "new": 0.311579
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeSlowdown.inputSenseFovGamepad.spline[8]",
+    "old": null,
+    "new": 100
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeSlowdown.inputSenseFovGamepad.spline[9]",
+    "old": null,
+    "new": 0.311579
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeSlowdown.inputSenseFovMouse.spline[0]",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeSlowdown.inputSenseFovMouse.spline[1]",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeSlowdown.inputSenseFovMouse.spline[2]",
+    "old": null,
+    "new": 0.006
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeSlowdown.inputSenseFovMouse.spline[3]",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeSlowdown.inputSenseFovMouse.spline[4]",
+    "old": null,
+    "new": 90
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeSlowdown.inputSenseFovMouse.spline[5]",
+    "old": null,
+    "new": 0.3
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeSlowdown.movementSpeedDecreasePercent",
+    "old": null,
+    "new": 10
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeSlowdown.rootingCapPercent",
+    "old": null,
+    "new": 100
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidSlimeSlowdown.type",
+    "old": null,
+    "new": "PRIORITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidToxicZoneSlow.duration",
+    "old": null,
+    "new": 0.5
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidToxicZoneSlow.movementSpeedDecreasePercent",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidToxicZoneSlow.shouldProlongTimeOnRefresh",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "effect.TyranidToxicZoneSlow.type",
+    "old": null,
+    "new": "REFRESH"
+   },
+   {
+    "kind": "value",
+    "field": "effect.ZoanthropeWarpBlastScreenEffectExplode.duration",
+    "old": null,
+    "new": 1.5
+   },
+   {
+    "kind": "value",
+    "field": "effect.ZoanthropeWarpBlastScreenEffectExplode.presetType",
+    "old": null,
+    "new": "NONE"
+   },
+   {
+    "kind": "value",
+    "field": "effect.ZoanthropeWarpBlastScreenEffectExplode.priority",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "effect.ZoanthropeWarpBlastScreenEffectExplode.type",
+    "old": null,
+    "new": "PRIORITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.ZoanthropeWarpBlastScreenEffectExplode.vpInTransitionTime",
+    "old": null,
+    "new": 0.1
+   },
+   {
+    "kind": "value",
+    "field": "effect.ZoanthropeWarpBlastScreenEffectExplode.vpOutTransitionTime",
+    "old": null,
+    "new": 1.4
+   },
+   {
+    "kind": "value",
+    "field": "effect.ZoanthropeWarpBlastScreenEffectPeriodic.duration",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "effect.ZoanthropeWarpBlastScreenEffectPeriodic.presetType",
+    "old": null,
+    "new": "NONE"
+   },
+   {
+    "kind": "value",
+    "field": "effect.ZoanthropeWarpBlastScreenEffectPeriodic.strengthScale.spline[0]",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.ZoanthropeWarpBlastScreenEffectPeriodic.strengthScale.spline[1]",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "effect.ZoanthropeWarpBlastScreenEffectPeriodic.strengthScale.spline[2]",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "effect.ZoanthropeWarpBlastScreenEffectPeriodic.strengthScale.spline[3]",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.ZoanthropeWarpBlastScreenEffectPeriodic.type",
+    "old": null,
+    "new": "REFRESH"
+   },
+   {
+    "kind": "value",
     "field": "linked.AttachPveSniperPurificationRemoveNegativeStatusEffects.activationController.delayedResetSec",
     "old": null,
     "new": 0
@@ -1294,12 +2758,1190 @@
     "new": "05"
    }
   ],
+  "perkType:PveSoldierApplyAuspexMarkOnFoeAfterRiposte": [
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.duration",
+    "old": null,
+    "new": 8
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.durationModifier",
+    "old": null,
+    "new": "ABILITY_AUSPEX_MARK_STATUS_EFFECT_DURATION"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.initiatorModifierModifiers.EQUIPMENT_DAMAGE_SENSITIVITY.__value",
+    "old": null,
+    "new": "ABILITY_AUSPEX_MARK_MARKED_DAMAGE_FROM_EQUIPMENT_SENSITIVITY_BY_INITIATOR"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.initiatorModifierModifiers.FIREARM_ABILITY_DAMAGE_SENSITIVITY.__value",
+    "old": null,
+    "new": "ABILITY_AUSPEX_MARK_MARKED_DAMAGE_FROM_FIREARM_ABILITY_SENSITIVITY_BY_INITIATOR"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.initiatorModifierModifiers.FIREARM_DAMAGE_SENSITIVITY.__value",
+    "old": null,
+    "new": "ABILITY_AUSPEX_MARK_MARKED_DAMAGE_FROM_FIREARM_SENSITIVITY_BY_INITIATOR"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.initiatorModifierModifiers.GUNSTRIKE_DAMAGE_SENSITIVITY.__value",
+    "old": null,
+    "new": "ABILITY_AUSPEX_MARK_MARKED_DAMAGE_FROM_GUNSTRIKE_SENSITIVITY_BY_INITIATOR"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.initiatorModifierModifiers.MELEE_DAMAGE_SENSITIVITY.__value",
+    "old": null,
+    "new": "ABILITY_AUSPEX_MARK_MARKED_DAMAGE_FROM_MELEE_SENSITIVITY_BY_INITIATOR"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.BOSS.__value[EQUIPMENT_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.BOSS.__value[EQUIPMENT_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "EQUIPMENT_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.BOSS.__value[FIREARM_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.BOSS.__value[FIREARM_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 20
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.BOSS.__value[FIREARM_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "FIREARM_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.BOSS.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.BOSS.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.BOSS.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "GUNSTRIKE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.BOSS.__value[MELEE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.BOSS.__value[MELEE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 20
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.BOSS.__value[MELEE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "MELEE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.COMMON.__value[EQUIPMENT_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.COMMON.__value[EQUIPMENT_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "EQUIPMENT_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.COMMON.__value[FIREARM_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.COMMON.__value[FIREARM_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.COMMON.__value[FIREARM_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "FIREARM_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.COMMON.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.COMMON.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.COMMON.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "GUNSTRIKE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.COMMON.__value[MELEE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.COMMON.__value[MELEE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.COMMON.__value[MELEE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "MELEE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.ELITE.__value[EQUIPMENT_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.ELITE.__value[EQUIPMENT_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "EQUIPMENT_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.ELITE.__value[FIREARM_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.ELITE.__value[FIREARM_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.ELITE.__value[FIREARM_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "FIREARM_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.ELITE.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.ELITE.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.ELITE.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "GUNSTRIKE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.ELITE.__value[MELEE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.ELITE.__value[MELEE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.ELITE.__value[MELEE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "MELEE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.FODDER.__value[EQUIPMENT_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.FODDER.__value[EQUIPMENT_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "EQUIPMENT_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.FODDER.__value[FIREARM_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.FODDER.__value[FIREARM_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.FODDER.__value[FIREARM_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "FIREARM_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.FODDER.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.FODDER.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.FODDER.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "GUNSTRIKE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.FODDER.__value[MELEE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.FODDER.__value[MELEE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.FODDER.__value[MELEE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "MELEE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.MINIBOSS.__value[EQUIPMENT_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.MINIBOSS.__value[EQUIPMENT_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "EQUIPMENT_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.MINIBOSS.__value[FIREARM_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.MINIBOSS.__value[FIREARM_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 20
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.MINIBOSS.__value[FIREARM_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "FIREARM_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.MINIBOSS.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.MINIBOSS.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.MINIBOSS.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "GUNSTRIKE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.MINIBOSS.__value[MELEE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.MINIBOSS.__value[MELEE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 20
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.MINIBOSS.__value[MELEE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "MELEE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.SPECIAL.__value[EQUIPMENT_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.SPECIAL.__value[EQUIPMENT_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "EQUIPMENT_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.SPECIAL.__value[FIREARM_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.SPECIAL.__value[FIREARM_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.SPECIAL.__value[FIREARM_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "FIREARM_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.SPECIAL.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.SPECIAL.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.SPECIAL.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "GUNSTRIKE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.SPECIAL.__value[MELEE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.SPECIAL.__value[MELEE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.SPECIAL.__value[MELEE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "MELEE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.shouldModifyDuration",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.targetModifierModifiers.EQUIPMENT_DAMAGE_SENSITIVITY.__value",
+    "old": null,
+    "new": "ABILITY_AUSPEX_MARK_MARKED_DAMAGE_FROM_EQUIPMENT_SENSITIVITY_BY_TARGET"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.targetModifierModifiers.FIREARM_ABILITY_DAMAGE_SENSITIVITY.__value",
+    "old": null,
+    "new": "ABILITY_AUSPEX_MARK_MARKED_DAMAGE_FROM_FIREARM_ABILITY_SENSITIVITY_BY_TARGET"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.targetModifierModifiers.FIREARM_DAMAGE_SENSITIVITY.__value",
+    "old": null,
+    "new": "ABILITY_AUSPEX_MARK_MARKED_DAMAGE_FROM_FIREARM_SENSITIVITY_BY_TARGET"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.targetModifierModifiers.GUNSTRIKE_DAMAGE_SENSITIVITY.__value",
+    "old": null,
+    "new": "ABILITY_AUSPEX_MARK_MARKED_DAMAGE_FROM_GUNSTRIKE_SENSITIVITY_BY_TARGET"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.targetModifierModifiers.MELEE_DAMAGE_SENSITIVITY.__value",
+    "old": null,
+    "new": "ABILITY_AUSPEX_MARK_MARKED_DAMAGE_FROM_MELEE_SENSITIVITY_BY_TARGET"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.type",
+    "old": null,
+    "new": "REFRESH"
+   },
+   {
+    "kind": "value",
+    "field": "effect.MuteScream.duration",
+    "old": null,
+    "new": 8
+   },
+   {
+    "kind": "value",
+    "field": "effect.MuteScream.durationModifier",
+    "old": null,
+    "new": "STATUS_EFFECT_MUTE_SCREAM_DURATION"
+   },
+   {
+    "kind": "value",
+    "field": "effect.MuteScream.shouldModifyDuration",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "effect.MuteScream.type",
+    "old": null,
+    "new": "REFRESH"
+   }
+  ],
+  "perkType:PveSoldierAuspexBuffBonusDebuffDuration": [
+   {
+    "kind": "value",
+    "field": "effect.AuspexZoneSquadBuff.appliedModifiers[HEALTH_ONLY_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexZoneSquadBuff.appliedModifiers[HEALTH_ONLY_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": -20
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexZoneSquadBuff.appliedModifiers[HEALTH_ONLY_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "HEALTH_ONLY_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexZoneSquadBuff.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexZoneSquadBuff.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].bonus",
+    "old": null,
+    "new": 20
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexZoneSquadBuff.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].type",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_MELEE"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexZoneSquadBuff.duration",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexZoneSquadBuff.priority",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexZoneSquadBuff.type",
+    "old": null,
+    "new": "REFRESH"
+   }
+  ],
   "perkType:PveSoldierBuffSecondaryDamageAfterSwitching": [
    {
     "kind": "value",
     "field": "activationTrigger.requiredFirearmSlot",
     "old": null,
     "new": "PRIMARY"
+   }
+  ],
+  "perkType:PveSoldierHeadshotImmediatelyKillScannedTarget": [
+   {
+    "kind": "value",
+    "field": "effect.AuspexMarkForDeath.duration",
+    "old": null,
+    "new": 8
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMarkForDeath.durationModifier",
+    "old": null,
+    "new": "ABILITY_AUSPEX_MARK_STATUS_EFFECT_DURATION"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMarkForDeath.modifiersPerThreatClass.ELITE.__value[FIREARM_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMarkForDeath.modifiersPerThreatClass.ELITE.__value[FIREARM_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMarkForDeath.modifiersPerThreatClass.ELITE.__value[FIREARM_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "FIREARM_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMarkForDeath.modifiersPerThreatClass.ELITE.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMarkForDeath.modifiersPerThreatClass.ELITE.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMarkForDeath.modifiersPerThreatClass.ELITE.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "GUNSTRIKE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMarkForDeath.modifiersPerThreatClass.ELITE.__value[MELEE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMarkForDeath.modifiersPerThreatClass.ELITE.__value[MELEE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMarkForDeath.modifiersPerThreatClass.ELITE.__value[MELEE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "MELEE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMarkForDeath.modifiersPerThreatClass.SPECIAL.__value[FIREARM_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMarkForDeath.modifiersPerThreatClass.SPECIAL.__value[FIREARM_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMarkForDeath.modifiersPerThreatClass.SPECIAL.__value[FIREARM_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "FIREARM_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMarkForDeath.modifiersPerThreatClass.SPECIAL.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMarkForDeath.modifiersPerThreatClass.SPECIAL.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMarkForDeath.modifiersPerThreatClass.SPECIAL.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "GUNSTRIKE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMarkForDeath.modifiersPerThreatClass.SPECIAL.__value[MELEE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMarkForDeath.modifiersPerThreatClass.SPECIAL.__value[MELEE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMarkForDeath.modifiersPerThreatClass.SPECIAL.__value[MELEE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "MELEE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMarkForDeath.shouldModifyDuration",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMarkForDeath.type",
+    "old": null,
+    "new": "REFRESH"
+   }
+  ],
+  "perkType:PveSoldierIncreaseMeleeDamageAgainstThreatClassDependsOnAmmo": [
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.duration",
+    "old": null,
+    "new": 8
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.durationModifier",
+    "old": null,
+    "new": "ABILITY_AUSPEX_MARK_STATUS_EFFECT_DURATION"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.initiatorModifierModifiers.EQUIPMENT_DAMAGE_SENSITIVITY.__value",
+    "old": null,
+    "new": "ABILITY_AUSPEX_MARK_MARKED_DAMAGE_FROM_EQUIPMENT_SENSITIVITY_BY_INITIATOR"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.initiatorModifierModifiers.FIREARM_ABILITY_DAMAGE_SENSITIVITY.__value",
+    "old": null,
+    "new": "ABILITY_AUSPEX_MARK_MARKED_DAMAGE_FROM_FIREARM_ABILITY_SENSITIVITY_BY_INITIATOR"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.initiatorModifierModifiers.FIREARM_DAMAGE_SENSITIVITY.__value",
+    "old": null,
+    "new": "ABILITY_AUSPEX_MARK_MARKED_DAMAGE_FROM_FIREARM_SENSITIVITY_BY_INITIATOR"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.initiatorModifierModifiers.GUNSTRIKE_DAMAGE_SENSITIVITY.__value",
+    "old": null,
+    "new": "ABILITY_AUSPEX_MARK_MARKED_DAMAGE_FROM_GUNSTRIKE_SENSITIVITY_BY_INITIATOR"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.initiatorModifierModifiers.MELEE_DAMAGE_SENSITIVITY.__value",
+    "old": null,
+    "new": "ABILITY_AUSPEX_MARK_MARKED_DAMAGE_FROM_MELEE_SENSITIVITY_BY_INITIATOR"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.BOSS.__value[EQUIPMENT_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.BOSS.__value[EQUIPMENT_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "EQUIPMENT_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.BOSS.__value[FIREARM_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.BOSS.__value[FIREARM_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 20
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.BOSS.__value[FIREARM_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "FIREARM_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.BOSS.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.BOSS.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.BOSS.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "GUNSTRIKE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.BOSS.__value[MELEE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.BOSS.__value[MELEE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 20
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.BOSS.__value[MELEE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "MELEE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.COMMON.__value[EQUIPMENT_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.COMMON.__value[EQUIPMENT_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "EQUIPMENT_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.COMMON.__value[FIREARM_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.COMMON.__value[FIREARM_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.COMMON.__value[FIREARM_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "FIREARM_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.COMMON.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.COMMON.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.COMMON.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "GUNSTRIKE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.COMMON.__value[MELEE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.COMMON.__value[MELEE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.COMMON.__value[MELEE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "MELEE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.ELITE.__value[EQUIPMENT_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.ELITE.__value[EQUIPMENT_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "EQUIPMENT_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.ELITE.__value[FIREARM_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.ELITE.__value[FIREARM_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.ELITE.__value[FIREARM_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "FIREARM_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.ELITE.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.ELITE.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.ELITE.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "GUNSTRIKE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.ELITE.__value[MELEE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.ELITE.__value[MELEE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.ELITE.__value[MELEE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "MELEE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.FODDER.__value[EQUIPMENT_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.FODDER.__value[EQUIPMENT_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "EQUIPMENT_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.FODDER.__value[FIREARM_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.FODDER.__value[FIREARM_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.FODDER.__value[FIREARM_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "FIREARM_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.FODDER.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.FODDER.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.FODDER.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "GUNSTRIKE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.FODDER.__value[MELEE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.FODDER.__value[MELEE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.FODDER.__value[MELEE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "MELEE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.MINIBOSS.__value[EQUIPMENT_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.MINIBOSS.__value[EQUIPMENT_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "EQUIPMENT_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.MINIBOSS.__value[FIREARM_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.MINIBOSS.__value[FIREARM_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 20
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.MINIBOSS.__value[FIREARM_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "FIREARM_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.MINIBOSS.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.MINIBOSS.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.MINIBOSS.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "GUNSTRIKE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.MINIBOSS.__value[MELEE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.MINIBOSS.__value[MELEE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 20
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.MINIBOSS.__value[MELEE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "MELEE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.SPECIAL.__value[EQUIPMENT_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.SPECIAL.__value[EQUIPMENT_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "EQUIPMENT_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.SPECIAL.__value[FIREARM_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.SPECIAL.__value[FIREARM_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.SPECIAL.__value[FIREARM_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "FIREARM_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.SPECIAL.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.SPECIAL.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.SPECIAL.__value[GUNSTRIKE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "GUNSTRIKE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.SPECIAL.__value[MELEE_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.SPECIAL.__value[MELEE_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.modifiersPerThreatClass.SPECIAL.__value[MELEE_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "MELEE_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.shouldModifyDuration",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.targetModifierModifiers.EQUIPMENT_DAMAGE_SENSITIVITY.__value",
+    "old": null,
+    "new": "ABILITY_AUSPEX_MARK_MARKED_DAMAGE_FROM_EQUIPMENT_SENSITIVITY_BY_TARGET"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.targetModifierModifiers.FIREARM_ABILITY_DAMAGE_SENSITIVITY.__value",
+    "old": null,
+    "new": "ABILITY_AUSPEX_MARK_MARKED_DAMAGE_FROM_FIREARM_ABILITY_SENSITIVITY_BY_TARGET"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.targetModifierModifiers.FIREARM_DAMAGE_SENSITIVITY.__value",
+    "old": null,
+    "new": "ABILITY_AUSPEX_MARK_MARKED_DAMAGE_FROM_FIREARM_SENSITIVITY_BY_TARGET"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.targetModifierModifiers.GUNSTRIKE_DAMAGE_SENSITIVITY.__value",
+    "old": null,
+    "new": "ABILITY_AUSPEX_MARK_MARKED_DAMAGE_FROM_GUNSTRIKE_SENSITIVITY_BY_TARGET"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.targetModifierModifiers.MELEE_DAMAGE_SENSITIVITY.__value",
+    "old": null,
+    "new": "ABILITY_AUSPEX_MARK_MARKED_DAMAGE_FROM_MELEE_SENSITIVITY_BY_TARGET"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexMark.type",
+    "old": null,
+    "new": "REFRESH"
    }
   ],
   "perkType:PveSupportIncreaseAmmoCapacityToTeam": [
@@ -1396,7 +4038,119 @@
     "new": "hwpn_support_heavy_meltagun"
    }
   ],
+  "perkType:PveTankBannerGivesArmor": [
+   {
+    "kind": "value",
+    "field": "effect.UltramarDefence.appliedModifiers[DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.UltramarDefence.appliedModifiers[DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": -20
+   },
+   {
+    "kind": "value",
+    "field": "effect.UltramarDefence.appliedModifiers[DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.UltramarDefence.duration",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "effect.UltramarDefence.type",
+    "old": null,
+    "new": "REFRESH"
+   }
+  ],
+  "perkType:PveTankBannerIncreasesDamage": [
+   {
+    "kind": "value",
+    "field": "effect.UltramarBuffTeamDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.UltramarBuffTeamDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].bonus",
+    "old": null,
+    "new": 20
+   },
+   {
+    "kind": "value",
+    "field": "effect.UltramarBuffTeamDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].type",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_FIREARM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.UltramarBuffTeamDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.UltramarBuffTeamDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].bonus",
+    "old": null,
+    "new": 20
+   },
+   {
+    "kind": "value",
+    "field": "effect.UltramarBuffTeamDamage.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].type",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_MELEE"
+   },
+   {
+    "kind": "value",
+    "field": "effect.UltramarBuffTeamDamage.duration",
+    "old": null,
+    "new": 20
+   },
+   {
+    "kind": "value",
+    "field": "effect.UltramarBuffTeamDamage.priority",
+    "old": null,
+    "new": 100
+   },
+   {
+    "kind": "value",
+    "field": "effect.UltramarBuffTeamDamage.shouldProlongTimeOnRefresh",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "effect.UltramarBuffTeamDamage.type",
+    "old": null,
+    "new": "REFRESH"
+   }
+  ],
   "perkType:PveTankBannerRisesFromIncapacitation": [
+   {
+    "kind": "value",
+    "field": "effect.UltramarBuffActivation.duration",
+    "old": null,
+    "new": 0.1
+   },
+   {
+    "kind": "value",
+    "field": "effect.UltramarBuffActivation.priority",
+    "old": null,
+    "new": 100
+   },
+   {
+    "kind": "value",
+    "field": "effect.UltramarBuffActivation.type",
+    "old": null,
+    "new": "REFRESH"
+   },
    {
     "kind": "value",
     "field": "linked.AttachPerkToPlayers.activationTrigger.needTriggerOnAddEffect",
@@ -1420,6 +4174,108 @@
     "field": "linked.AttachPerkToPlayers.deactivationTrigger.needTriggerOnRemoveEffect",
     "old": null,
     "new": true
+   }
+  ],
+  "perkType:PveTankDotAreaFromBanner": [
+   {
+    "kind": "value",
+    "field": "effect.UltramarDamage.duration",
+    "old": null,
+    "new": 0.3
+   },
+   {
+    "kind": "value",
+    "field": "effect.UltramarDamage.initiatorDamageAmountModifierStackDesc.type.ownerModifierTypes[0]",
+    "old": null,
+    "new": "SCALE_PERK_DAMAGE_AMOUNT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.UltramarDamage.initiatorDamageAmountModifierStackDesc.type.ownerModifierTypes[1]",
+    "old": null,
+    "new": "SCALE_PERK_DOT_DAMAGE_FROM_BANNER"
+   },
+   {
+    "kind": "value",
+    "field": "effect.UltramarDamage.tps",
+    "old": null,
+    "new": 3
+   },
+   {
+    "kind": "value",
+    "field": "effect.UltramarDamage.type",
+    "old": null,
+    "new": "REFRESH"
+   }
+  ],
+  "perkType:PveTankInvulnerabilityWhenActivatingBanner": [
+   {
+    "kind": "value",
+    "field": "effect.Invulnerability.duration",
+    "old": null,
+    "new": 99999
+   },
+   {
+    "kind": "value",
+    "field": "effect.Invulnerability.type",
+    "old": null,
+    "new": "REFRESH"
+   }
+  ],
+  "perkType:PveTankOnBannerEndurance": [
+   {
+    "kind": "value",
+    "field": "effect.TankStatusEffectEndurance.appliedModifiers[HEAVY_HIT_INSTEAD_KNOCKBACK_PROBABILITY].bonus",
+    "old": null,
+    "new": 100
+   },
+   {
+    "kind": "value",
+    "field": "effect.TankStatusEffectEndurance.appliedModifiers[HEAVY_HIT_INSTEAD_KNOCKBACK_PROBABILITY].type",
+    "old": null,
+    "new": "HEAVY_HIT_INSTEAD_KNOCKBACK_PROBABILITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.TankStatusEffectEndurance.appliedModifiers[HEAVY_HIT_POISE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.TankStatusEffectEndurance.appliedModifiers[HEAVY_HIT_POISE_SENSITIVITY].bonus",
+    "old": null,
+    "new": -100
+   },
+   {
+    "kind": "value",
+    "field": "effect.TankStatusEffectEndurance.appliedModifiers[HEAVY_HIT_POISE_SENSITIVITY].type",
+    "old": null,
+    "new": "HEAVY_HIT_POISE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.TankStatusEffectEndurance.duration",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "effect.TankStatusEffectEndurance.priority",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.TankStatusEffectEndurance.shouldProlongTimeOnRefresh",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "effect.TankStatusEffectEndurance.type",
+    "old": null,
+    "new": "REFRESH"
    }
   ],
   "perkType:PveTankShieldBashDealSmallDamage": [
@@ -1893,6 +4749,6 @@
  },
  "extractorMismatch": {
   "15.1": 4,
-  "15.2": 5
+  "15.2": 6
  }
 }

@@ -1920,6 +1920,36 @@
     "field": "activationController.delayedResetSec",
     "old": null,
     "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "effect.ChainLightning.duration",
+    "old": null,
+    "new": 10
+   },
+   {
+    "kind": "value",
+    "field": "effect.ChainLightning.initiatorDamageAmountModifierStackDesc.type.ownerModifierTypes[0]",
+    "old": null,
+    "new": "SCALE_PERK_DAMAGE_FROM_CHAIN_LIGHTNING"
+   },
+   {
+    "kind": "value",
+    "field": "effect.ChainLightning.maxTargets",
+    "old": null,
+    "new": 6
+   },
+   {
+    "kind": "value",
+    "field": "effect.ChainLightning.radius",
+    "old": null,
+    "new": 12
+   },
+   {
+    "kind": "value",
+    "field": "effect.ChainLightning.triggerType",
+    "old": null,
+    "new": "MELEE"
    }
   ],
   "perkType:PveBerserkApplyRevengeOnFirearmHit": [
@@ -1970,6 +2000,36 @@
     "field": "application.targetProvider.shouldSetAfterDealDamage",
     "old": null,
     "new": false
+   },
+   {
+    "kind": "value",
+    "field": "effect.ChainLightning.duration",
+    "old": null,
+    "new": 10
+   },
+   {
+    "kind": "value",
+    "field": "effect.ChainLightning.initiatorDamageAmountModifierStackDesc.type.ownerModifierTypes[0]",
+    "old": null,
+    "new": "SCALE_PERK_DAMAGE_FROM_CHAIN_LIGHTNING"
+   },
+   {
+    "kind": "value",
+    "field": "effect.ChainLightning.maxTargets",
+    "old": null,
+    "new": 6
+   },
+   {
+    "kind": "value",
+    "field": "effect.ChainLightning.radius",
+    "old": null,
+    "new": 12
+   },
+   {
+    "kind": "value",
+    "field": "effect.ChainLightning.triggerType",
+    "old": null,
+    "new": "MELEE"
    }
   ],
   "perkType:PveBerserkDecreaseDamageSensitivityAfterRiposteAndPerfectDodge": [
@@ -2052,6 +2112,36 @@
     "field": "application.applications.GiveGrapplingGunstrikeLoyalist.perkApplication.firearmSlot",
     "old": null,
     "new": "ADDITIONAL"
+   },
+   {
+    "kind": "value",
+    "field": "effect.RiposteVictimDebuff.appliedModifiers[DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.RiposteVictimDebuff.appliedModifiers[DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "effect.RiposteVictimDebuff.appliedModifiers[DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.RiposteVictimDebuff.duration",
+    "old": null,
+    "new": 2.2
+   },
+   {
+    "kind": "value",
+    "field": "effect.RiposteVictimDebuff.type",
+    "old": null,
+    "new": "REFRESH"
    },
    {
     "kind": "value",
@@ -2197,6 +2287,30 @@
     "field": "deactivationTrigger.needTriggerOnUpperHp",
     "old": true,
     "new": null
+   },
+   {
+    "kind": "value",
+    "field": "effect.FirearmDamageSensivityDebuff.appliedModifiers[FIREARM_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "effect.FirearmDamageSensivityDebuff.appliedModifiers[FIREARM_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": 15
+   },
+   {
+    "kind": "value",
+    "field": "effect.FirearmDamageSensivityDebuff.appliedModifiers[FIREARM_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "FIREARM_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "effect.FirearmDamageSensivityDebuff.duration",
+    "old": null,
+    "new": 10
    }
   ],
   "perkType:PveBerserkIncreaseDamageWhenAbilityOnCooldown": [
@@ -2357,6 +2471,30 @@
     "field": "application.applications.PerkApplicationModifiers.permanentModifiers[ABILITY_TARGET_FINDER_PIORITY_FODDER].type",
     "old": null,
     "new": "ABILITY_TARGET_FINDER_PIORITY_FODDER"
+   },
+   {
+    "kind": "value",
+    "field": "effect.FirearmDamageSensivityDebuff.appliedModifiers[FIREARM_DAMAGE_SENSITIVITY].applyType",
+    "old": "PERCENT_SUM",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "effect.FirearmDamageSensivityDebuff.appliedModifiers[FIREARM_DAMAGE_SENSITIVITY].bonus",
+    "old": 15,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "effect.FirearmDamageSensivityDebuff.appliedModifiers[FIREARM_DAMAGE_SENSITIVITY].type",
+    "old": "FIREARM_DAMAGE_SENSITIVITY",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "effect.FirearmDamageSensivityDebuff.duration",
+    "old": 10,
+    "new": null
    },
    {
     "kind": "value",
@@ -3160,6 +3298,21 @@
     "field": "application.flags[0]",
     "old": "ENABLE_GUN_STRIKE_MARK_BY_AUSPEX_SCAN",
     "new": null
+   }
+  ],
+  "perkType:PveSoldierAuspexBuffBonusDebuffDuration": [
+   {
+    "kind": "value",
+    "field": "effect.AuspexZoneSquadBuff.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].applyType",
+    "old": "PERCENT_SUM",
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "effect.AuspexZoneSquadBuff.appliedModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].bonus",
+    "old": 20,
+    "new": 15,
+    "pct": -25.0
    }
   ],
   "perkType:PveSoldierAuspexBuffDamageSensitivityFromEquipment": [

@@ -113,8 +113,20 @@ function capitalize(s: string): string {
 
 const MODIFIER = /^(.*)\[([A-Z][A-Z0-9_]+)\]\.(type|applyType|bonus)$/;
 
+/** "AuspexZoneSquadBuff" -> "Auspex Zone Squad Buff" */
+function spaced(id: string): string {
+  return id
+    .replace(/^Attach(?=[A-Z])/, "")
+    .replace(/([A-Z])by(?=[A-Z])/g, "$1 By") // "HPbyFinisher"
+    .replace(/([a-z0-9])([A-Z])/g, "$1 $2")
+    .replace(/([A-Z]+)([A-Z][a-z])/g, "$1 $2");
+}
+
 /** "permanentModifiers" -> "permanent bonus" */
 function containerLabel(prefix: string): string {
+  // Status effect the perk applies (extractor: "effect.<name>.appliedModifiers").
+  const effect = prefix.match(/^effect\.([A-Za-z0-9_]+)\./);
+  if (effect) return `status effect ${spaced(effect[1])}`;
   const last = prefix.split(".").pop()!.replace(/\[.*$/, "");
   if (last === "permanentModifiers") return "permanent bonus";
   if (last === "modifiers") return "temporary bonus";
@@ -291,14 +303,9 @@ export function prettyPath(path: string): string {
   // Values of a helper perk attached from a composite: "linked.<application name>.…". Name the helper so
   // sibling helpers (Unmatched Zeal 16.0: one per enemy tier) stay distinguishable.
   const helper = path.match(/^linked\.([A-Z][A-Za-z0-9_]*)\.(.+)$/);
-  if (helper) {
-    const name = helper[1]
-      .replace(/^Attach(?=[A-Z])/, "")
-      .replace(/([A-Z])by(?=[A-Z])/g, "$1 By") // "HPbyFinisher"
-      .replace(/([a-z0-9])([A-Z])/g, "$1 $2")
-      .replace(/([A-Z]+)([A-Z][a-z])/g, "$1 $2");
-    return `linked (${name}) · ${prettyPath(`linked.${helper[2]}`).replace(/^linked · /, "")}`;
-  }
+  if (helper) return `linked (${spaced(helper[1])}) · ${prettyPath(`linked.${helper[2]}`).replace(/^linked · /, "")}`;
+  const effect = path.match(/^effect\.([A-Za-z0-9_]+)\.(.+)$/);
+  if (effect) return `status effect ${spaced(effect[1])} · ${prettyPath(effect[2])}`;
   // A negated condition ("HitConditionNot": not a Spore Mine) must not lose its NOT when the segment is dropped.
   const not = path.match(/\.(?:(?:HitCondition|Condition)?Not(?:_\d+)?|Invert[A-Za-z0-9_]*)\./);
   if (not) return `NOT · ${prettyPath(path.replace(not[0], "."))}`;
