@@ -3,10 +3,10 @@
 // mechanical word splitting for everything else.
 
 /** How a modifier's bonus combines with others. */
-export const APPLY_TYPES: Record<string, { unit: string; note: string }> = {
-  PERCENT_SUM: { unit: "%", note: "adds up with other % bonuses" },
-  PERCENT_MULT: { unit: "%", note: "multiplies with other bonuses" },
-  ABSOLUTE: { unit: "", note: "flat amount" },
+export const APPLY_TYPES: Record<string, { unit: string; note: string; short: string }> = {
+  PERCENT_SUM: { unit: "%", note: "adds up with other % bonuses", short: "adds up" },
+  PERCENT_MULT: { unit: "%", note: "multiplies with other bonuses", short: "multiplies" },
+  ABSOLUTE: { unit: "", note: "flat amount", short: "flat" },
 };
 
 /** Whole-identifier overrides where word splitting reads badly. */

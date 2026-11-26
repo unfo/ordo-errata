@@ -14,6 +14,8 @@ export interface DiffChange {
   pct?: number;
   name?: string;
   where?: string;
+  /** Unchanged value included only to give a neighbouring change its number (e.g. a bonus whose stacking rule changed). */
+  context?: boolean;
 }
 
 export interface GameDiff {
@@ -165,10 +167,19 @@ function describeLines(changes: DiffChange[]): Line[] {
       const n = Number(bonus);
       return `${n > 0 && a?.unit ? "+" : ""}${n}${a?.unit ?? ""}`;
     };
-    const old = val("old");
-    const nu = val("new");
-    const apply = String(g.fields.applyType?.new ?? g.fields.applyType?.old ?? "");
-    const note = APPLY_TYPES[apply]?.note;
+    const at = g.fields.applyType;
+    // Only the stacking rule changed ("bonus is now multiplicative"): say so on each side.
+    const ruleChanged = !!at && at.old != null && at.new != null && at.old !== at.new;
+    const side = (s: "old" | "new") => {
+      const v = val(s);
+      const rule = APPLY_TYPES[String(at?.[s] ?? "")]?.short;
+      if (!ruleChanged || !rule) return v;
+      return v === undefined ? rule : `${v} (${rule})`;
+    };
+    const old = side("old");
+    const nu = side("new");
+    const apply = String(at?.new ?? at?.old ?? "");
+    const note = ruleChanged ? undefined : APPLY_TYPES[apply]?.note;
     const item = `${humanize(g.type)} (${containerLabel(g.prefix)})`;
     const effect: Effect = old === undefined ? "added" : nu === undefined ? "removed" : "changed";
     const text = `${item}: ${old ?? "—"} → ${nu ?? "—"}${note ? ` (${note})` : ""}`;

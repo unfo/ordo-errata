@@ -2296,9 +2296,23 @@
    },
    {
     "kind": "value",
+    "field": "application.permanentModifiers[SCALE_MELEE_DAMAGE_TO_BOSS].bonus",
+    "old": 10,
+    "new": 10,
+    "context": true
+   },
+   {
+    "kind": "value",
     "field": "application.permanentModifiers[SCALE_MELEE_DAMAGE_TO_ELITE].applyType",
     "old": "PERCENT_SUM",
     "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_MELEE_DAMAGE_TO_ELITE].bonus",
+    "old": 10,
+    "new": 10,
+    "context": true
    },
    {
     "kind": "value",
@@ -2308,9 +2322,23 @@
    },
    {
     "kind": "value",
+    "field": "application.permanentModifiers[SCALE_MELEE_DAMAGE_TO_MINIBOSS].bonus",
+    "old": 10,
+    "new": 10,
+    "context": true
+   },
+   {
+    "kind": "value",
     "field": "application.permanentModifiers[SCALE_MELEE_DAMAGE_TO_SPECIAL].applyType",
     "old": "PERCENT_SUM",
     "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_MELEE_DAMAGE_TO_SPECIAL].bonus",
+    "old": 10,
+    "new": 10,
+    "context": true
    }
   ],
   "perkType:PveBerserkIncreaseMeleeDamageToTeam": [

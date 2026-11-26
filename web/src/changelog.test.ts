@@ -168,6 +168,18 @@ describe("diff modifier grouping", async () => {
     ]);
   });
 
+  it("shows a stacking-rule change with its unchanged bonus (Melee Mastery 16.0)", () => {
+    const base = "application.permanentModifiers[SCALE_MELEE_DAMAGE_TO_ELITE]";
+    const [l] = describeAll([
+      { kind: "value", field: `${base}.applyType`, old: "PERCENT_SUM", new: "PERCENT_MULT" },
+      { kind: "value", field: `${base}.bonus`, old: 10, new: 10, context: true },
+    ]);
+    expect([l.old, l.new, l.effect, l.note]).toEqual(["+10% (adds up)", "+10% (multiplies)", "changed", undefined]);
+    // Diffs written before the bonus was kept as context still say what changed.
+    const [l2] = describeAll([{ kind: "value", field: `${base}.applyType`, old: "PERCENT_SUM", new: "PERCENT_MULT" }]);
+    expect([l2.old, l2.new, l2.effect]).toEqual(["adds up", "multiplies", "changed"]);
+  });
+
   it("tells temporary and permanent bonuses apart (Perfect Reprisal)", () => {
     const lines = describeAll([
       { kind: "value", field: "application.modifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].bonus", old: 25 },

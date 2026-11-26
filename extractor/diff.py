@@ -163,6 +163,14 @@ def diff_values(old: dict, new: dict) -> dict[str, list[dict]]:
             if isinstance(o, (int, float)) and isinstance(n, (int, float)) and not isinstance(o, bool) and o:
                 c["pct"] = round((n - o) / abs(o) * 100, 2)
             ch.append(c)
+        # A modifier whose stacking rule changed but whose bonus didn't ("now multiplicative"): keep the
+        # unchanged bonus as context so the change can be shown with its number.
+        for c in list(ch):
+            if c["field"].endswith(".applyType"):
+                bonus = c["field"][: -len("applyType")] + "bonus"
+                if bonus in av and av.get(bonus) == bv.get(bonus):
+                    ch.append({"kind": "value", "field": bonus, "old": av[bonus], "new": bv[bonus], "context": True})
+        ch.sort(key=lambda c: c["field"])
         if ch:
             # Server perk values are keyed by perk type, shared by every perk of that type.
             key = ent.replace("perk:", "perkType:", 1) if ent.startswith("perk:") else ent

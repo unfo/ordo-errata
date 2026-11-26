@@ -65,3 +65,13 @@ def test_variant_stat_change(snaps):
     assert diffmod.diff_weapons(old, new) == {
         "variant:hgun_plasma_pistol/01": [{"kind": "stat", "field": "firePower", "old": 3.5, "new": 4}]
     }
+
+
+def test_apply_type_change_keeps_bonus_as_context():
+    m = "application.permanentModifiers[SCALE_MELEE_DAMAGE_TO_ELITE]"
+    old = {"values": {"perk:X": {f"{m}.applyType": "PERCENT_SUM", f"{m}.bonus": 10}}}
+    new = {"values": {"perk:X": {f"{m}.applyType": "PERCENT_MULT", f"{m}.bonus": 10}}}
+    assert diffmod.diff_values(old, new)["perkType:X"] == [
+        {"kind": "value", "field": f"{m}.applyType", "old": "PERCENT_SUM", "new": "PERCENT_MULT"},
+        {"kind": "value", "field": f"{m}.bonus", "old": 10, "new": 10, "context": True},
+    ]
