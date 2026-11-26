@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import type { Perk } from "./data";
-import { tooltipNote, tooltipNotes } from "./tooltip-notes";
+import { errata, tooltipNote, tooltipNotes } from "./tooltip-notes";
 
 const root = new URL("../../", import.meta.url);
 const builds = JSON.parse(readFileSync(new URL("data/builds.json", root), "utf8"));
@@ -41,5 +41,12 @@ describe("tooltip notes", () => {
   it("hides a note once the tooltip values change", () => {
     const p = { id: "x", type: "PveBerserkIncreaseMeleeDamageWhenClipOut", params: [{ text: "20%" }, { text: "50%" }] };
     expect(tooltipNote(p)).toBeUndefined();
+  });
+
+  it("lists each known bug once for the front-page Errata", () => {
+    expect(errata(perks).map((e) => [e.perk.id, e.note.kind])).toEqual([
+      ["PveBerserkIncreaseMeleeDamageWhenClipOut", "tooltip"],
+      ["brifle_bolt_sniper_rifle_relic_2_2", "broken"],
+    ]);
   });
 });
