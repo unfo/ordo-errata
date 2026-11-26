@@ -1,0 +1,4197 @@
+{
+ "from": "15.2",
+ "to": "16.0",
+ "entities": {
+  "perk:PerkHeroicHeavyBoltPistolAutoFire": [
+   {
+    "kind": "added",
+    "name": "Lethal Idiom",
+    "where": "Heavy Bolt Pistol · heroic (05_a)"
+   }
+  ],
+  "perk:PerkHeroicInfernoHeavyBolter": [
+   {
+    "kind": "added",
+    "name": "Combi-Weapon",
+    "where": "Heavy Bolter · heroic (05_a)"
+   }
+  ],
+  "perk:PerkHeroicLasFusil": [
+   {
+    "kind": "added",
+    "name": "Infinite Pike",
+    "where": "Las Fusil · heroic (05)"
+   }
+  ],
+  "perk:PerkHeroicPlasmaExterminator": [
+   {
+    "kind": "added",
+    "name": "Critical Margin",
+    "where": "Plasma Incinerator · heroic (05)"
+   }
+  ],
+  "perk:PerkHeroikBoltRifle": [
+   {
+    "kind": "added",
+    "name": "Drumbeat of War",
+    "where": "Bolt Rifle · heroic (05_a)"
+   }
+  ],
+  "perk:PveBerserkApplyRevengeOnAbilityHit": [
+   {
+    "kind": "added",
+    "name": "Vengeful Kick",
+    "where": "Vanguard · column 6 · level 16"
+   }
+  ],
+  "perk:PveBerserkApplyRevengeOnFirearmHit": [
+   {
+    "kind": "added",
+    "name": "Vengeful Sidearm",
+    "where": "Vanguard · column 7 · level 17"
+   }
+  ],
+  "perk:PveBerserkDecreaseDamageSensitivityAfterRiposteAndPerfectDodge": [
+   {
+    "kind": "removed",
+    "name": "Thrill of the Fight",
+    "where": "Vanguard · column 6 · level 8"
+   }
+  ],
+  "perk:PveBerserkGrapplingGunstrike": [
+   {
+    "kind": "added",
+    "name": "Grapnel Strike",
+    "where": "Vanguard · column 6 · level 8"
+   }
+  ],
+  "perk:PveBerserkIncreaseAbilityDamageAfterKillMajoris": [
+   {
+    "kind": "tooltip",
+    "old": {
+     "text": "After a Ranged kill of a Majoris-level or higher enemy, Diving Kick's Damage increases by 130%. Cooldown is 15 seconds.",
+     "parts": [
+      {
+       "t": "After a Ranged kill of a "
+      },
+      {
+       "enemy": "MAJORIS"
+      },
+      {
+       "tag": "majoris",
+       "t": "Majoris"
+      },
+      {
+       "t": "-level or higher enemy, Diving Kick's Damage increases by "
+      },
+      {
+       "v": "130%",
+       "kind": null
+      },
+      {
+       "t": ". Cooldown is "
+      },
+      {
+       "v": "15",
+       "kind": null
+      },
+      {
+       "t": " seconds."
+      }
+     ]
+    },
+    "new": {
+     "text": "After a Ranged kill of a Majoris-level or higher enemy, Diving Kick's Damage increases by 130%. Cooldown is 10 seconds.",
+     "parts": [
+      {
+       "t": "After a Ranged kill of a "
+      },
+      {
+       "enemy": "MAJORIS"
+      },
+      {
+       "tag": "majoris",
+       "t": "Majoris"
+      },
+      {
+       "t": "-level or higher enemy, Diving Kick's Damage increases by "
+      },
+      {
+       "v": "130%",
+       "kind": null
+      },
+      {
+       "t": ". Cooldown is "
+      },
+      {
+       "v": "10",
+       "kind": null
+      },
+      {
+       "t": " seconds."
+      }
+     ]
+    }
+   }
+  ],
+  "perk:PveBerserkIncreaseAbilityRegenSpeed": [
+   {
+    "kind": "field",
+    "field": "name",
+    "old": "Combat Readiness",
+    "new": "Taste for Blood"
+   },
+   {
+    "kind": "field",
+    "field": "icon",
+    "old": "perk_berserk_19",
+    "new": "perk_vangard_19_rework"
+   },
+   {
+    "kind": "tooltip",
+    "old": {
+     "text": "Grapnel Launcher recharges 20% faster",
+     "parts": [
+      {
+       "t": "Grapnel Launcher recharges "
+      },
+      {
+       "v": "20%",
+       "kind": null
+      },
+      {
+       "t": " faster"
+      }
+     ]
+    },
+    "new": {
+     "text": "Ranged Damage increases by 25% for 10 second(s) after performing a Finisher with the Grapnel Launcher",
+     "parts": [
+      {
+       "t": "Ranged Damage increases by "
+      },
+      {
+       "v": "25%",
+       "kind": null
+      },
+      {
+       "t": " for "
+      },
+      {
+       "v": "10",
+       "kind": null
+      },
+      {
+       "t": " second(s) after performing a Finisher with the Grapnel Launcher"
+      }
+     ]
+    }
+   }
+  ],
+  "perk:PveBerserkIncreaseDamageAndAbilityRestoreWhenLowHp": [
+   {
+    "kind": "field",
+    "field": "name",
+    "old": "Exigency Charge",
+    "new": "Tip of the Spear"
+   },
+   {
+    "kind": "field",
+    "field": "icon",
+    "old": "prestige_perk_berserk_02",
+    "new": "perk_berserk_16"
+   },
+   {
+    "kind": "tooltip",
+    "old": {
+     "text": "When your Health is less than 25%, Ability Charge regenerates 15% faster",
+     "parts": [
+      {
+       "t": "When your Health is less than "
+      },
+      {
+       "v": "25%",
+       "kind": null
+      },
+      {
+       "t": ", Ability Charge regenerates "
+      },
+      {
+       "v": "15%",
+       "kind": null
+      },
+      {
+       "t": " faster"
+      }
+     ]
+    },
+    "new": {
+     "text": "Enemies hit by Diving Kick take 15% more Ranged Damage for 10 seconds",
+     "parts": [
+      {
+       "t": "Enemies hit by Diving Kick take "
+      },
+      {
+       "v": "15%",
+       "kind": null
+      },
+      {
+       "t": " more Ranged Damage for "
+      },
+      {
+       "v": "10",
+       "kind": null
+      },
+      {
+       "t": " seconds"
+      }
+     ]
+    }
+   }
+  ],
+  "perk:PveBerserkIncreaseDamageWhenAbilityOnCooldown": [
+   {
+    "kind": "removed",
+    "name": "Grim Determination",
+    "where": "Vanguard · column 6 · level 16"
+   }
+  ],
+  "perk:PveBerserkIncreaseFirearmSensivityForHookTarget": [
+   {
+    "kind": "field",
+    "field": "name",
+    "old": "Tip of the Spear",
+    "new": "Stunning Grapnel"
+   },
+   {
+    "kind": "field",
+    "field": "icon",
+    "old": "perk_berserk_16",
+    "new": "perk_vangard_16_rework"
+   },
+   {
+    "kind": "tooltip",
+    "old": {
+     "text": "Enemies hit by Diving Kick take 15% more Ranged Damage for 10 seconds",
+     "parts": [
+      {
+       "t": "Enemies hit by Diving Kick take "
+      },
+      {
+       "v": "15%",
+       "kind": null
+      },
+      {
+       "t": " more Ranged Damage for "
+      },
+      {
+       "v": "10",
+       "kind": null
+      },
+      {
+       "t": " seconds"
+      }
+     ]
+    },
+    "new": {
+     "text": "Grapnel Launcher can be charged but cannot target Minoris-level enemies. A fully charged Grapnel Launcher Stuns Majoris- and Extremis-level enemies but does not propel you to them",
+     "parts": [
+      {
+       "t": "Grapnel Launcher can be charged but cannot target "
+      },
+      {
+       "enemy": "MINORIS"
+      },
+      {
+       "tag": "minoris",
+       "t": "Minoris"
+      },
+      {
+       "t": "-level enemies. A fully charged Grapnel Launcher Stuns "
+      },
+      {
+       "enemy": "MAJORIS"
+      },
+      {
+       "tag": "majoris",
+       "t": "Majoris"
+      },
+      {
+       "t": "- and "
+      },
+      {
+       "enemy": "EXTREMIS"
+      },
+      {
+       "tag": "extremis",
+       "t": "Extremis"
+      },
+      {
+       "t": "-level enemies but does not propel you to them"
+      }
+     ]
+    }
+   }
+  ],
+  "perk:PveBerserkIncreaseMeleeDamageToTeam": [
+   {
+    "kind": "tooltip",
+    "old": {
+     "text": "All Squad Members deal 15% more Melee Damage",
+     "parts": [
+      {
+       "t": "All Squad Members deal "
+      },
+      {
+       "v": "15%",
+       "kind": null
+      },
+      {
+       "t": " more Melee Damage"
+      }
+     ]
+    },
+    "new": {
+     "text": "All Squad Members deal 10% more Melee Damage",
+     "parts": [
+      {
+       "t": "All Squad Members deal "
+      },
+      {
+       "v": "10%",
+       "kind": null
+      },
+      {
+       "t": " more Melee Damage"
+      }
+     ]
+    }
+   }
+  ],
+  "perk:PveBerserkIncreaseMeleeDamageWhenClipOut": [
+   {
+    "kind": "tooltip",
+    "old": {
+     "text": "When your Ranged Weapon's magazine is empty, Melee Damage increases by 30%",
+     "parts": [
+      {
+       "t": "When your Ranged Weapon's magazine is empty, Melee Damage increases by "
+      },
+      {
+       "v": "30%",
+       "kind": null
+      }
+     ]
+    },
+    "new": {
+     "text": "Melee Damage increases by 50% when a Ranged Weapon has less than 20% Ammo",
+     "parts": [
+      {
+       "t": "Melee Damage increases by "
+      },
+      {
+       "v": "50%",
+       "kind": null
+      },
+      {
+       "t": " when a Ranged Weapon has less than "
+      },
+      {
+       "v": "20%",
+       "kind": null
+      },
+      {
+       "t": " Ammo"
+      }
+     ]
+    }
+   }
+  ],
+  "perk:PveBerserkIncreasePerfectDodgeWindowOnLowHealth": [
+   {
+    "kind": "field",
+    "field": "name",
+    "old": "Honed Reactions",
+    "new": "Thrill of the Fight"
+   },
+   {
+    "kind": "field",
+    "field": "icon",
+    "old": "perk_berserk_22",
+    "new": "perk_berserk_23"
+   },
+   {
+    "kind": "tooltip",
+    "old": {
+     "text": "When your Health is less than 50%, your Perfect Dodge window is doubled",
+     "parts": [
+      {
+       "t": "When your Health is less than "
+      },
+      {
+       "v": "50%",
+       "kind": null
+      },
+      {
+       "t": ", your Perfect Dodge window is doubled"
+      }
+     ]
+    },
+    "new": {
+     "text": "Take 20% less Health Damage for 5 seconds after a Perfect Parry, Block, or Dodge",
+     "parts": [
+      {
+       "t": "Take "
+      },
+      {
+       "v": "20%",
+       "kind": null
+      },
+      {
+       "t": " less Health Damage for "
+      },
+      {
+       "v": "5",
+       "kind": null
+      },
+      {
+       "t": " seconds after a Perfect Parry, Block, or Dodge"
+      }
+     ]
+    }
+   }
+  ],
+  "perk:PveBerserkModifyIncomingMeleeAndFirearmDamage": [
+   {
+    "kind": "tooltip",
+    "old": {
+     "text": "You take 20% less Ranged Damage",
+     "parts": [
+      {
+       "t": "You take "
+      },
+      {
+       "v": "20%",
+       "kind": "POSITIVE"
+      },
+      {
+       "t": " less Ranged Damage"
+      }
+     ]
+    },
+    "new": {
+     "text": "You take 25% less Ranged Damage",
+     "parts": [
+      {
+       "t": "You take "
+      },
+      {
+       "v": "25%",
+       "kind": "POSITIVE"
+      },
+      {
+       "t": " less Ranged Damage"
+      }
+     ]
+    }
+   }
+  ],
+  "perk:PveBerserkReduceDamageAfterHookAttack": [
+   {
+    "kind": "field",
+    "field": "name",
+    "old": "Restless Fortitude",
+    "new": "Kinetic Momentum"
+   },
+   {
+    "kind": "field",
+    "field": "icon",
+    "old": "perk_berserk_08",
+    "new": "perk_vangard_08_rework"
+   },
+   {
+    "kind": "tooltip",
+    "old": {
+     "text": "After a Diving Kick, you take 40% less Ranged Damage for 10 seconds",
+     "parts": [
+      {
+       "t": "After a Diving Kick, you take "
+      },
+      {
+       "v": "40%",
+       "kind": null
+      },
+      {
+       "t": " less Ranged Damage for "
+      },
+      {
+       "v": "10",
+       "kind": null
+      },
+      {
+       "t": " seconds"
+      }
+     ]
+    },
+    "new": {
+     "text": "Deal 20% more Damage for 10 second(s) after using Grapnel Launcher",
+     "parts": [
+      {
+       "t": "Deal "
+      },
+      {
+       "v": "20%",
+       "kind": null
+      },
+      {
+       "t": " more Damage for "
+      },
+      {
+       "v": "10",
+       "kind": null
+      },
+      {
+       "t": " second(s) after using Grapnel Launcher"
+      }
+     ]
+    }
+   }
+  ],
+  "perk:PveBerserkRestoreAblilityByKillOnDistance": [
+   {
+    "kind": "tooltip",
+    "old": {
+     "text": "Killing an enemy from a distance of more than metres restores Ability Charge by 30",
+     "parts": [
+      {
+       "t": "Killing an enemy from a distance of more than "
+      },
+      {
+       "enemy": "MAJORIS"
+      },
+      {
+       "t": " metres restores Ability Charge by "
+      },
+      {
+       "v": "30",
+       "kind": null
+      }
+     ]
+    },
+    "new": {
+     "text": "Restore Ability Charge by after killing an Enemy with a Ranged Weapon",
+     "parts": [
+      {
+       "t": "Restore Ability Charge by "
+      },
+      {
+       "enemy": "MAJORIS"
+      },
+      {
+       "t": " after killing an Enemy with a Ranged Weapon"
+      }
+     ]
+    }
+   }
+  ],
+  "perk:PveBerserkRestoreArmorOnLethalDamage": [
+   {
+    "kind": "removed",
+    "name": "Emperor's Blessing",
+    "where": "Vanguard · column 7 · level 17"
+   }
+  ],
+  "perk:PveMeleePowerHalberdContinuousShockZone": [
+   {
+    "kind": "added",
+    "name": "Galvanic Verdict",
+    "where": "Omnissian Axe · heroic (05_a)"
+   }
+  ],
+  "perk:PveRaiderRetoreChargeAfterHitDash": [
+   {
+    "kind": "tooltip",
+    "old": {
+     "text": "Hitting an enemy with an attack after a Jump Pack Dash restores Jump Pack Ability Charge by 1. Cooldown 10 seconds.",
+     "parts": [
+      {
+       "t": "Hitting an enemy with an attack after a Jump Pack Dash restores Jump Pack Ability Charge by "
+      },
+      {
+       "v": "1",
+       "kind": null
+      },
+      {
+       "t": ". Cooldown "
+      },
+      {
+       "v": "10",
+       "kind": null
+      },
+      {
+       "t": " seconds."
+      }
+     ]
+    },
+    "new": {
+     "text": "Hitting an enemy with a Jump Pack Dash Attack restores 1 Jump Pack Ability Charge(s). Cooldown is 10 seconds",
+     "parts": [
+      {
+       "t": "Hitting an enemy with a Jump Pack Dash Attack restores "
+      },
+      {
+       "v": "1",
+       "kind": null
+      },
+      {
+       "t": " Jump Pack Ability Charge(s). Cooldown is "
+      },
+      {
+       "v": "10",
+       "kind": null
+      },
+      {
+       "t": " seconds"
+      }
+     ]
+    }
+   }
+  ],
+  "perk:PveSniperReducedSniperRiflesRecoil": [
+   {
+    "kind": "tooltip",
+    "old": {
+     "text": "Weapon Spread and Recoil are reduced by 20% and Ranged Damage against Terminus-level enemies is increased by 15% for Bolt Sniper Rifles and Stalker Bolt Rifles",
+     "parts": [
+      {
+       "t": "Weapon Spread and Recoil are reduced by "
+      },
+      {
+       "v": "20%",
+       "kind": null
+      },
+      {
+       "t": " and Ranged Damage against "
+      },
+      {
+       "enemy": "TERMINUS"
+      },
+      {
+       "tag": "terminus",
+       "t": "Terminus"
+      },
+      {
+       "t": "-level enemies is increased by "
+      },
+      {
+       "v": "15%",
+       "kind": null
+      },
+      {
+       "t": " for Bolt Sniper Rifles and Stalker Bolt Rifles"
+      }
+     ]
+    },
+    "new": {
+     "text": "Weapon Recoil reduced by 20% and Ranged Damaged increased by 15% against Terminus-level enemies for Bolt Sniper Rifles and Stalker Bolt Rifles",
+     "parts": [
+      {
+       "t": "Weapon Recoil reduced by "
+      },
+      {
+       "v": "20%",
+       "kind": null
+      },
+      {
+       "t": " and Ranged Damaged increased by "
+      },
+      {
+       "v": "15%",
+       "kind": null
+      },
+      {
+       "t": " against "
+      },
+      {
+       "enemy": "TERMINUS"
+      },
+      {
+       "tag": "terminus",
+       "t": "Terminus"
+      },
+      {
+       "t": "-level enemies for Bolt Sniper Rifles and Stalker Bolt Rifles"
+      }
+     ]
+    }
+   }
+  ],
+  "perk:PveSoldierAuspexBuffBonusButRemoveEffectOnLeave": [
+   {
+    "kind": "tooltip",
+    "old": {
+     "text": "Auspex Scan applies a Gun Strike mark to the most dangerous enemy within range",
+     "parts": [
+      {
+       "t": "Auspex Scan applies a Gun Strike mark to the most dangerous enemy within range"
+      }
+     ]
+    },
+    "new": {
+     "text": "Activating Auspex Scan applies a Gun Strike mark to the most dangerous enemy within its range. Gun Strike Damage increases by 20%",
+     "parts": [
+      {
+       "t": "Activating Auspex Scan applies a Gun Strike mark to the most dangerous enemy within its range. Gun Strike Damage increases by "
+      },
+      {
+       "v": "20%",
+       "kind": null
+      }
+     ]
+    }
+   }
+  ],
+  "perk:PveSoldierAuspexBuffBonusDebuffDuration": [
+   {
+    "kind": "tooltip",
+    "old": {
+     "text": "While in the Auspex Scan area, you and your Squad deal 20% more Melee Damage and take 20% less Health Damage",
+     "parts": [
+      {
+       "t": "While in the Auspex Scan area, you and your Squad deal "
+      },
+      {
+       "v": "20%",
+       "kind": null
+      },
+      {
+       "t": " more Melee Damage and take "
+      },
+      {
+       "v": "20%",
+       "kind": "POSITIVE"
+      },
+      {
+       "t": " less Health Damage"
+      }
+     ]
+    },
+    "new": {
+     "text": "While in the Auspex Scan area, you and your Squad deal 15% more Melee Damage and take 20% less Health Damage",
+     "parts": [
+      {
+       "t": "While in the Auspex Scan area, you and your Squad deal "
+      },
+      {
+       "v": "15%",
+       "kind": null
+      },
+      {
+       "t": " more Melee Damage and take "
+      },
+      {
+       "v": "20%",
+       "kind": "POSITIVE"
+      },
+      {
+       "t": " less Health Damage"
+      }
+     ]
+    }
+   }
+  ],
+  "perk:PveSoldierAuspexBuffDamageSensitivityFromEquipment": [
+   {
+    "kind": "tooltip",
+    "old": {
+     "text": "Auspex Scan activates around you. Its radius increases by 30% and it lasts 4 seconds longer. (Base Duration: 5 seconds)",
+     "parts": [
+      {
+       "t": "Auspex Scan activates around you. Its radius increases by "
+      },
+      {
+       "v": "30%",
+       "kind": null
+      },
+      {
+       "t": " and it lasts "
+      },
+      {
+       "v": "4",
+       "kind": null
+      },
+      {
+       "t": " seconds longer. (Base Duration: "
+      },
+      {
+       "v": "5",
+       "kind": null
+      },
+      {
+       "t": " seconds)"
+      }
+     ]
+    },
+    "new": {
+     "text": "Auspex Scan activates around you. Its radius increases by 30% and it lasts 7 seconds longer. (Base Duration: 5 seconds)",
+     "parts": [
+      {
+       "t": "Auspex Scan activates around you. Its radius increases by "
+      },
+      {
+       "v": "30%",
+       "kind": null
+      },
+      {
+       "t": " and it lasts "
+      },
+      {
+       "v": "7",
+       "kind": null
+      },
+      {
+       "t": " seconds longer. (Base Duration: "
+      },
+      {
+       "v": "5",
+       "kind": null
+      },
+      {
+       "t": " seconds)"
+      }
+     ]
+    }
+   }
+  ],
+  "perk:PveSoldierReduceAuspexCooldownForTargetArchetype": [
+   {
+    "kind": "tooltip",
+    "old": {
+     "text": "Auspex Scan recharges 25% faster",
+     "parts": [
+      {
+       "t": "Auspex Scan recharges "
+      },
+      {
+       "v": "25%",
+       "kind": null
+      },
+      {
+       "t": " faster"
+      }
+     ]
+    },
+    "new": {
+     "text": "Auspex Scan recharges 30% faster",
+     "parts": [
+      {
+       "t": "Auspex Scan recharges "
+      },
+      {
+       "v": "30%",
+       "kind": null
+      },
+      {
+       "t": " faster"
+      }
+     ]
+    }
+   }
+  ],
+  "perk:hgun_heavy_bolt_pistol_artificer_1_1": [
+   {
+    "kind": "moved",
+    "old": "hgun_absolver_bolt_pistol · Artificer · column 1 · row 1",
+    "new": "Heavy Bolt Pistol · Artificer · column 1 · row 1"
+   }
+  ],
+  "perk:hgun_heavy_bolt_pistol_artificer_1_2": [
+   {
+    "kind": "moved",
+    "old": "hgun_absolver_bolt_pistol · Artificer · column 2 · row 1",
+    "new": "Heavy Bolt Pistol · Artificer · column 2 · row 1"
+   }
+  ],
+  "perk:hgun_heavy_bolt_pistol_artificer_1_3": [
+   {
+    "kind": "moved",
+    "old": "hgun_absolver_bolt_pistol · Artificer · column 3 · row 1",
+    "new": "Heavy Bolt Pistol · Artificer · column 3 · row 1"
+   }
+  ],
+  "perk:hgun_heavy_bolt_pistol_artificer_2_1": [
+   {
+    "kind": "moved",
+    "old": "hgun_absolver_bolt_pistol · Artificer · column 1 · row 2",
+    "new": "Heavy Bolt Pistol · Artificer · column 1 · row 2"
+   }
+  ],
+  "perk:hgun_heavy_bolt_pistol_artificer_2_2": [
+   {
+    "kind": "moved",
+    "old": "hgun_absolver_bolt_pistol · Artificer · column 2 · row 2",
+    "new": "Heavy Bolt Pistol · Artificer · column 2 · row 2"
+   }
+  ],
+  "perk:hgun_heavy_bolt_pistol_artificer_2_3": [
+   {
+    "kind": "moved",
+    "old": "hgun_absolver_bolt_pistol · Artificer · column 3 · row 2",
+    "new": "Heavy Bolt Pistol · Artificer · column 3 · row 2"
+   }
+  ],
+  "perk:hgun_heavy_bolt_pistol_common_1": [
+   {
+    "kind": "moved",
+    "old": "hgun_absolver_bolt_pistol · Standard · column 1 · row 1",
+    "new": "Heavy Bolt Pistol · Standard · column 1 · row 1"
+   }
+  ],
+  "perk:hgun_heavy_bolt_pistol_common_2": [
+   {
+    "kind": "moved",
+    "old": "hgun_absolver_bolt_pistol · Standard · column 1 · row 2",
+    "new": "Heavy Bolt Pistol · Standard · column 1 · row 2"
+   }
+  ],
+  "perk:hgun_heavy_bolt_pistol_mastercrafted_1_1": [
+   {
+    "kind": "moved",
+    "old": "hgun_absolver_bolt_pistol · Master-Crafted · column 1 · row 1",
+    "new": "Heavy Bolt Pistol · Master-Crafted · column 1 · row 1"
+   }
+  ],
+  "perk:hgun_heavy_bolt_pistol_mastercrafted_1_2": [
+   {
+    "kind": "moved",
+    "old": "hgun_absolver_bolt_pistol · Master-Crafted · column 2 · row 1",
+    "new": "Heavy Bolt Pistol · Master-Crafted · column 2 · row 1"
+   }
+  ],
+  "perk:hgun_heavy_bolt_pistol_mastercrafted_1_3": [
+   {
+    "kind": "moved",
+    "old": "hgun_absolver_bolt_pistol · Master-Crafted · column 3 · row 1",
+    "new": "Heavy Bolt Pistol · Master-Crafted · column 3 · row 1"
+   }
+  ],
+  "perk:hgun_heavy_bolt_pistol_mastercrafted_2_1": [
+   {
+    "kind": "moved",
+    "old": "hgun_absolver_bolt_pistol · Master-Crafted · column 1 · row 2",
+    "new": "Heavy Bolt Pistol · Master-Crafted · column 1 · row 2"
+   }
+  ],
+  "perk:hgun_heavy_bolt_pistol_mastercrafted_2_2": [
+   {
+    "kind": "moved",
+    "old": "hgun_absolver_bolt_pistol · Master-Crafted · column 2 · row 2",
+    "new": "Heavy Bolt Pistol · Master-Crafted · column 2 · row 2"
+   }
+  ],
+  "perk:hgun_heavy_bolt_pistol_mastercrafted_2_3": [
+   {
+    "kind": "moved",
+    "old": "hgun_absolver_bolt_pistol · Master-Crafted · column 3 · row 2",
+    "new": "Heavy Bolt Pistol · Master-Crafted · column 3 · row 2"
+   }
+  ],
+  "perk:hgun_heavy_bolt_pistol_relic_1_1": [
+   {
+    "kind": "moved",
+    "old": "hgun_absolver_bolt_pistol · Relic · column 1 · row 1",
+    "new": "Heavy Bolt Pistol · Relic · column 1 · row 1"
+   }
+  ],
+  "perk:hgun_heavy_bolt_pistol_relic_1_2": [
+   {
+    "kind": "moved",
+    "old": "hgun_absolver_bolt_pistol · Relic · column 2 · row 1",
+    "new": "Heavy Bolt Pistol · Relic · column 2 · row 1"
+   }
+  ],
+  "perk:hgun_heavy_bolt_pistol_relic_1_3": [
+   {
+    "kind": "moved",
+    "old": "hgun_absolver_bolt_pistol · Relic · column 3 · row 1",
+    "new": "Heavy Bolt Pistol · Relic · column 3 · row 1"
+   }
+  ],
+  "perk:hgun_heavy_bolt_pistol_relic_2_1": [
+   {
+    "kind": "moved",
+    "old": "hgun_absolver_bolt_pistol · Relic · column 1 · row 2",
+    "new": "Heavy Bolt Pistol · Relic · column 1 · row 2"
+   }
+  ],
+  "perk:hgun_heavy_bolt_pistol_relic_2_2": [
+   {
+    "kind": "moved",
+    "old": "hgun_absolver_bolt_pistol · Relic · column 2 · row 2",
+    "new": "Heavy Bolt Pistol · Relic · column 2 · row 2"
+   }
+  ],
+  "perk:hgun_heavy_bolt_pistol_relic_2_3": [
+   {
+    "kind": "moved",
+    "old": "hgun_absolver_bolt_pistol · Relic · column 3 · row 2",
+    "new": "Heavy Bolt Pistol · Relic · column 3 · row 2"
+   }
+  ],
+  "perk:melee_chainsword_mastercrafted_1_1": [
+   {
+    "kind": "tooltip",
+    "old": {
+     "text": "Enemies hit by Stomp deal 30% less Damage for 4 seconds. Cooldown is 10 seconds.",
+     "parts": [
+      {
+       "t": "Enemies hit by Stomp deal "
+      },
+      {
+       "v": "30%",
+       "kind": null
+      },
+      {
+       "t": " less Damage for "
+      },
+      {
+       "v": "4",
+       "kind": null
+      },
+      {
+       "t": " seconds. Cooldown is "
+      },
+      {
+       "v": "10",
+       "kind": null
+      },
+      {
+       "t": " seconds."
+      }
+     ]
+    },
+    "new": {
+     "text": "Enemies hit by Stomp deal 40% less Damage for 4 seconds. Cooldown is 10 seconds.",
+     "parts": [
+      {
+       "t": "Enemies hit by Stomp deal "
+      },
+      {
+       "v": "40%",
+       "kind": null
+      },
+      {
+       "t": " less Damage for "
+      },
+      {
+       "v": "4",
+       "kind": null
+      },
+      {
+       "t": " seconds. Cooldown is "
+      },
+      {
+       "v": "10",
+       "kind": null
+      },
+      {
+       "t": " seconds."
+      }
+     ]
+    }
+   }
+  ],
+  "perk:melee_power_fist_artificer_1_2": [
+   {
+    "kind": "tooltip",
+    "old": {
+     "text": "Power Wave forward distance increases from 4 to 8 metres. Applies to the following attacks: Thrust Jab, Backfist, Hammer Hook, Backfist 2, Thrust Jab 2.",
+     "parts": [
+      {
+       "t": "Power Wave forward distance increases from "
+      },
+      {
+       "v": "4",
+       "kind": null
+      },
+      {
+       "t": " to "
+      },
+      {
+       "v": "8",
+       "kind": null
+      },
+      {
+       "t": " metres. Applies to the following attacks: Thrust Jab, Backfist, Hammer Hook, Backfist 2, Thrust Jab 2."
+      }
+     ]
+    },
+    "new": {
+     "text": "Power Wave forward distance increases from 10 to 20 metres. Applies to the following attacks: Thrust Jab, Backfist, Hammer Hook, Backfist 2, Thrust Jab 2.",
+     "parts": [
+      {
+       "t": "Power Wave forward distance increases from "
+      },
+      {
+       "v": "10",
+       "kind": null
+      },
+      {
+       "t": " to "
+      },
+      {
+       "v": "20",
+       "kind": null
+      },
+      {
+       "t": " metres. Applies to the following attacks: Thrust Jab, Backfist, Hammer Hook, Backfist 2, Thrust Jab 2."
+      }
+     ]
+    }
+   }
+  ],
+  "perk:melee_power_fist_artificer_2_3_sub": [
+   {
+    "kind": "tooltip",
+    "old": {
+     "text": "Switches Thrust Jab with Ground Shake. Slam the ground to deal area-of-effect Damage in a 10-metre radius.",
+     "parts": [
+      {
+       "t": "Switches Thrust Jab with Ground Shake. Slam the ground to deal area-of-effect Damage in a "
+      },
+      {
+       "v": "10",
+       "kind": null
+      },
+      {
+       "t": "-metre radius."
+      }
+     ]
+    },
+    "new": {
+     "text": "Switches Thrust Jab with Ground Shake. Slam the ground to deal area-of-effect Damage in a 5-metre radius.",
+     "parts": [
+      {
+       "t": "Switches Thrust Jab with Ground Shake. Slam the ground to deal area-of-effect Damage in a "
+      },
+      {
+       "v": "5",
+       "kind": null
+      },
+      {
+       "t": "-metre radius."
+      }
+     ]
+    }
+   }
+  ],
+  "perk:melee_thunder_hammer_relic_1_3": [
+   {
+    "kind": "tooltip",
+    "old": {
+     "text": "Enemies hit by Pommel Smash deal 30% less Damage for 4 seconds. Cooldown is 10 seconds.",
+     "parts": [
+      {
+       "t": "Enemies hit by Pommel Smash deal "
+      },
+      {
+       "v": "30%",
+       "kind": null
+      },
+      {
+       "t": " less Damage for "
+      },
+      {
+       "v": "4",
+       "kind": null
+      },
+      {
+       "t": " seconds. Cooldown is "
+      },
+      {
+       "v": "10",
+       "kind": null
+      },
+      {
+       "t": " seconds."
+      }
+     ]
+    },
+    "new": {
+     "text": "Enemies hit by Pommel Smash deal 40% less Damage for 4 seconds. Cooldown is 10 seconds.",
+     "parts": [
+      {
+       "t": "Enemies hit by Pommel Smash deal "
+      },
+      {
+       "v": "40%",
+       "kind": null
+      },
+      {
+       "t": " less Damage for "
+      },
+      {
+       "v": "4",
+       "kind": null
+      },
+      {
+       "t": " seconds. Cooldown is "
+      },
+      {
+       "v": "10",
+       "kind": null
+      },
+      {
+       "t": " seconds."
+      }
+     ]
+    }
+   }
+  ],
+  "perk:pwpn_plasma_exterminator_mastercrafted_1_1": [
+   {
+    "kind": "tooltip",
+    "old": {
+     "text": "After killing 7 enemies in rapid succession, this Weapon does not heat for 10 seconds. Cooldown is 15 seconds.",
+     "parts": [
+      {
+       "t": "After killing "
+      },
+      {
+       "v": "7",
+       "kind": null
+      },
+      {
+       "t": " enemies in rapid succession, this Weapon does not heat for "
+      },
+      {
+       "v": "10",
+       "kind": null
+      },
+      {
+       "t": " seconds. Cooldown is "
+      },
+      {
+       "v": "15",
+       "kind": null
+      },
+      {
+       "t": " seconds."
+      }
+     ]
+    },
+    "new": {
+     "text": "After killing 7 enemies in rapid succession, this Weapon does not heat for 5 seconds. Cooldown is 15 seconds.",
+     "parts": [
+      {
+       "t": "After killing "
+      },
+      {
+       "v": "7",
+       "kind": null
+      },
+      {
+       "t": " enemies in rapid succession, this Weapon does not heat for "
+      },
+      {
+       "v": "5",
+       "kind": null
+      },
+      {
+       "t": " seconds. Cooldown is "
+      },
+      {
+       "v": "15",
+       "kind": null
+      },
+      {
+       "t": " seconds."
+      }
+     ]
+    }
+   }
+  ],
+  "perk:smg_occulus_bolt_carbine_relic_1_4": [
+   {
+    "kind": "tooltip",
+    "old": {
+     "text": "After using a Class Ability, Headshot Damage increases by 20% for 10 seconds",
+     "parts": [
+      {
+       "t": "After using a Class Ability, Headshot Damage increases by "
+      },
+      {
+       "v": "20%",
+       "kind": null
+      },
+      {
+       "t": " for "
+      },
+      {
+       "v": "10",
+       "kind": null
+      },
+      {
+       "t": " seconds"
+      }
+     ]
+    },
+    "new": {
+     "text": "After using a Class Ability, Headshot Damage increases by 25% for 10 seconds",
+     "parts": [
+      {
+       "t": "After using a Class Ability, Headshot Damage increases by "
+      },
+      {
+       "v": "25%",
+       "kind": null
+      },
+      {
+       "t": " for "
+      },
+      {
+       "v": "10",
+       "kind": null
+      },
+      {
+       "t": " seconds"
+      }
+     ]
+    }
+   }
+  ],
+  "perk:support_plasma_incinerator_mastercrafted_1_1": [
+   {
+    "kind": "tooltip",
+    "old": {
+     "text": "After killing 7 enemies in rapid succession, this Weapon does not heat for 10 seconds. Cooldown is 15 seconds.",
+     "parts": [
+      {
+       "t": "After killing "
+      },
+      {
+       "v": "7",
+       "kind": null
+      },
+      {
+       "t": " enemies in rapid succession, this Weapon does not heat for "
+      },
+      {
+       "v": "10",
+       "kind": null
+      },
+      {
+       "t": " seconds. Cooldown is "
+      },
+      {
+       "v": "15",
+       "kind": null
+      },
+      {
+       "t": " seconds."
+      }
+     ]
+    },
+    "new": {
+     "text": "After killing 7 enemies in rapid succession, this Weapon does not heat for 5 seconds. Cooldown is 15 seconds.",
+     "parts": [
+      {
+       "t": "After killing "
+      },
+      {
+       "v": "7",
+       "kind": null
+      },
+      {
+       "t": " enemies in rapid succession, this Weapon does not heat for "
+      },
+      {
+       "v": "5",
+       "kind": null
+      },
+      {
+       "t": " seconds. Cooldown is "
+      },
+      {
+       "v": "15",
+       "kind": null
+      },
+      {
+       "t": " seconds."
+      }
+     ]
+    }
+   }
+  ],
+  "perkType:FirearmAmmoRestoreAmmoByHitCount": [
+   {
+    "kind": "value",
+    "field": "application.hitCondition.conditions.hitCondition_1.conditions.hitCondition_1.listType",
+    "old": "BLACK",
+    "new": null
+   }
+  ],
+  "perkType:FirearmHeatingDontHeatByRapidKills": [
+   {
+    "kind": "value",
+    "field": "activationController.delayedResetSec",
+    "old": 10,
+    "new": 5,
+    "pct": -50.0
+   }
+  ],
+  "perkType:FirearmSpreadDecreaseMaxSpreadByUsingClassAbility": [
+   {
+    "kind": "value",
+    "field": "activationTrigger.abilitySlot",
+    "old": null,
+    "new": "ULTIMATE"
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.triggerOnSlot",
+    "old": null,
+    "new": true
+   }
+  ],
+  "perkType:PerkHeroicHeavyBoltPistolAutoFire": [
+   {
+    "kind": "value",
+    "field": "activationTrigger.bodyStateConditionObserver.condition.bodyStateArray[0]",
+    "old": null,
+    "new": "AIM_BLIND"
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_FIREARM_DAMAGE_IF_TARGET_CLOSER_THAN_10_M].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_FIREARM_DAMAGE_IF_TARGET_CLOSER_THAN_10_M].bonus",
+    "old": null,
+    "new": 180
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_FIREARM_DAMAGE_IF_TARGET_CLOSER_THAN_10_M].type",
+    "old": null,
+    "new": "SCALE_FIREARM_DAMAGE_IF_TARGET_CLOSER_THAN_10_M"
+   },
+   {
+    "kind": "value",
+    "field": "deactivationTrigger.bodyStateConditionObserver.condition.bodyStateArray[0]",
+    "old": null,
+    "new": "AIM_BLIND"
+   },
+   {
+    "kind": "value",
+    "field": "deactivationTrigger.needTriggerOnEnter",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "deactivationTrigger.needTriggerOnExit",
+    "old": null,
+    "new": true
+   }
+  ],
+  "perkType:PerkHeroicInfernoHeavyBolter": [
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_MELEE_DAMAGE_TO_CHAOS].type",
+    "old": null,
+    "new": "SCALE_MELEE_DAMAGE_TO_CHAOS"
+   }
+  ],
+  "perkType:PerkHeroicLasFusil": [
+   {
+    "kind": "value",
+    "field": "activationTrigger.condition.condition.firearmCondition.ammoPercent",
+    "old": null,
+    "new": 100
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.condition.condition.firearmCondition.ammoSourceType",
+    "old": null,
+    "new": "ACTIVE_CLIP"
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.condition.condition.firearmCondition.compareOperator",
+    "old": null,
+    "new": "SMALLER"
+   },
+   {
+    "kind": "value",
+    "field": "application.shouldWaitUntilFrameEndToFinishAttachedPerkApplication",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "deactivationTrigger.condition.condition.firearmCondition.ammoPercent",
+    "old": null,
+    "new": 100
+   },
+   {
+    "kind": "value",
+    "field": "deactivationTrigger.condition.condition.firearmCondition.ammoSourceType",
+    "old": null,
+    "new": "ACTIVE_CLIP"
+   },
+   {
+    "kind": "value",
+    "field": "deactivationTrigger.condition.condition.firearmCondition.compareOperator",
+    "old": null,
+    "new": "LARGER_OR_EQUAL"
+   },
+   {
+    "kind": "value",
+    "field": "linked.activationController.delayedResetSec",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "linked.activationTrigger.tickTimeSec",
+    "old": null,
+    "new": 8
+   },
+   {
+    "kind": "value",
+    "field": "linked.application.amountToRefillInClip",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "linked.application.amountToRefillInInventory",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "linked.application.clipType",
+    "old": null,
+    "new": "DEFAULT_CLIP"
+   },
+   {
+    "kind": "value",
+    "field": "linked.application.firearmSlot",
+    "old": null,
+    "new": "PRIMARY"
+   },
+   {
+    "kind": "value",
+    "field": "linked.shouldExistWhenFirearmInactive",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "shouldExistWhenFirearmInactive",
+    "old": null,
+    "new": true
+   }
+  ],
+  "perkType:PerkHeroicPlasmaExterminator": [
+   {
+    "kind": "value",
+    "field": "activationController.delayedResetSec",
+    "old": null,
+    "new": 2.6
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.heatThreshold",
+    "old": null,
+    "new": 99
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.needTriggerOnAttach",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.triggerCondition",
+    "old": null,
+    "new": "GREATER_THAN_THRESHOLD"
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[FIREARM_NORMAL_VENTING_RATE].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[FIREARM_NORMAL_VENTING_RATE].bonus",
+    "old": null,
+    "new": -100
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[FIREARM_NORMAL_VENTING_RATE].type",
+    "old": null,
+    "new": "FIREARM_NORMAL_VENTING_RATE"
+   },
+   {
+    "kind": "value",
+    "field": "shouldExistWhenFirearmInactive",
+    "old": null,
+    "new": false
+   }
+  ],
+  "perkType:PerkHeroikBoltRifle": [
+   {
+    "kind": "value",
+    "field": "application.flags[0]",
+    "old": null,
+    "new": "ENABLE_FIREARM_RHYTHM_DAMAGE"
+   }
+  ],
+  "perkType:PvEMeleeCombatKnifeDamageAfterRiposte": [
+   {
+    "kind": "value",
+    "field": "activationTrigger.shouldDelayTrigger",
+    "old": null,
+    "new": true
+   }
+  ],
+  "perkType:PveBerserkAoeDamageOnAutoFinisher": [
+   {
+    "kind": "value",
+    "field": "activationController.delayedResetSec",
+    "old": 0.1,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damageAmountModifierStack.ownerModifierTypes[0]",
+    "old": "SCALE_PERK_DAMAGE_AMOUNT",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damageAmountModifierStack.ownerModifierTypes[1]",
+    "old": "SCALE_PERK_AOE_DAMAGE_AFTER_GRAPNEL_LAUNCHER_FINISHER",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damageInfoDefault.defaultDamageScale",
+    "old": 50,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damageInfoDefault.heavyHitPoiseDamage",
+    "old": 1,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.DMGDSP_ST_IGNORE_SENDER",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.DMGDSP_ST_IGNORE_SHOOTER",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.amount",
+    "old": 1,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.bipedCharCheck",
+    "old": "DMGBCC_INCLUDE_ONLY",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.checkForObstacles",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[0]",
+    "old": 0,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[1]",
+    "old": 1,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[2]",
+    "old": 0.66,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[3]",
+    "old": 1,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[4]",
+    "old": 1,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[5]",
+    "old": 0.5,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.isBoneSelectionEnabled",
+    "old": false,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.isCheckMeleeCollider",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[0]",
+    "old": 0,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[1]",
+    "old": 0,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[2]",
+    "old": 1,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[3]",
+    "old": 0.1,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[4]",
+    "old": 2,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[5]",
+    "old": 0.5,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[6]",
+    "old": 3,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[7]",
+    "old": 1,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[8]",
+    "old": 4,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[9]",
+    "old": 1,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.use",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.useOwnerPos",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.obstacleDetectSettings.originElevation",
+    "old": 0.5,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.radius",
+    "old": 10,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.damagerDesc.type.damages.Spherical.reduceDamageWithDistance",
+    "old": false,
+    "new": null
+   }
+  ],
+  "perkType:PveBerserkApplyRevengeOnAbilityHit": [
+   {
+    "kind": "value",
+    "field": "activationController.delayedResetSec",
+    "old": null,
+    "new": 0
+   }
+  ],
+  "perkType:PveBerserkApplyRevengeOnFirearmHit": [
+   {
+    "kind": "value",
+    "field": "activationController.cooldown.cooldownTime",
+    "old": null,
+    "new": 30
+   },
+   {
+    "kind": "value",
+    "field": "activationController.delayedResetSec",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.hitCondition.isCheckOnlySpecificFirearm",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.hitCondition.passedSlot",
+    "old": null,
+    "new": "SECONDARY"
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.hitCondition.shouldCheckFirearmSlot",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.shouldTriggerAfterDealDamage",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "application.targetProvider.shouldCheckDamageType",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "application.targetProvider.shouldSetAfterDealDamage",
+    "old": null,
+    "new": false
+   }
+  ],
+  "perkType:PveBerserkDecreaseDamageSensitivityAfterRiposteAndPerfectDodge": [
+   {
+    "kind": "value",
+    "field": "activationController.delayedResetSec",
+    "old": 5,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "activationController.shouldIgnoreActivationTriggerIfActive",
+    "old": false,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.triggers.MeleeRiposte.condition.condition.isRiposteOnly",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.triggers.PerfectBlock.shouldTriggerByPerfectBlock",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[HEALTH_ONLY_DAMAGE_SENSITIVITY].applyType",
+    "old": "PERCENT_MULT",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[HEALTH_ONLY_DAMAGE_SENSITIVITY].bonus",
+    "old": -20,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[HEALTH_ONLY_DAMAGE_SENSITIVITY].type",
+    "old": "HEALTH_ONLY_DAMAGE_SENSITIVITY",
+    "new": null
+   }
+  ],
+  "perkType:PveBerserkGrapplingGunstrike": [
+   {
+    "kind": "value",
+    "field": "application.applications.GiveGrapplingGunstrikeChaos.ownerCondition.condition.conditions.TeamChaos.teamName",
+    "old": null,
+    "new": "PLR_CHAOS"
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.GiveGrapplingGunstrikeChaos.ownerCondition.condition.conditions.TeamChaosAlternative.teamName",
+    "old": null,
+    "new": "PLR_CHAOS_ALTERNATIVE"
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.GiveGrapplingGunstrikeChaos.ownerCondition.condition.logicOperator",
+    "old": null,
+    "new": "OR"
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.GiveGrapplingGunstrikeChaos.perkApplication.firearmSlot",
+    "old": null,
+    "new": "ADDITIONAL"
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.GiveGrapplingGunstrikeLoyalist.ownerCondition.condition.teamName",
+    "old": null,
+    "new": "PLR_LOYALIST"
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.GiveGrapplingGunstrikeLoyalist.perkApplication.firearmSlot",
+    "old": null,
+    "new": "ADDITIONAL"
+   }
+  ],
+  "perkType:PveBerserkIncreaseAbilityDamageAfterKillMajoris": [
+   {
+    "kind": "value",
+    "field": "activationController.cooldown.cooldownTime",
+    "old": 15,
+    "new": 10,
+    "pct": -33.33
+   }
+  ],
+  "perkType:PveBerserkIncreaseAbilityRegenSpeed": [
+   {
+    "kind": "value",
+    "field": "activationController.delayedResetSec",
+    "old": null,
+    "new": 10
+   },
+   {
+    "kind": "value",
+    "field": "activationController.shouldIgnoreActivationTriggerIfActive",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[ABILITY_ULTIMATE_REGENERATION].applyType",
+    "old": "PERCENT_SUM",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[ABILITY_ULTIMATE_REGENERATION].bonus",
+    "old": 20,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[ABILITY_ULTIMATE_REGENERATION].type",
+    "old": "ABILITY_ULTIMATE_REGENERATION",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].bonus",
+    "old": null,
+    "new": 25
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].type",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_FIREARM"
+   }
+  ],
+  "perkType:PveBerserkIncreaseDamageAndAbilityRestoreWhenLowHp": [
+   {
+    "kind": "value",
+    "field": "activationController.delayedResetSec",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "activationController.shouldIgnoreActivationTriggerIfActive",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.healthPercent",
+    "old": 25,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.needTriggerOnLowHp",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.needTriggerOnUpperHp",
+    "old": false,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[ABILITY_ULTIMATE_COOLDOWN].applyType",
+    "old": "PERCENT_SUM",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[ABILITY_ULTIMATE_COOLDOWN].bonus",
+    "old": -15,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[ABILITY_ULTIMATE_COOLDOWN].type",
+    "old": "ABILITY_ULTIMATE_COOLDOWN",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "deactivationTrigger.healthPercent",
+    "old": 26,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "deactivationTrigger.needTriggerOnUpperHp",
+    "old": true,
+    "new": null
+   }
+  ],
+  "perkType:PveBerserkIncreaseDamageWhenAbilityOnCooldown": [
+   {
+    "kind": "value",
+    "field": "activationTrigger.condition.condition.abilityProvider.abilitySlot",
+    "old": "ULTIMATE",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.condition.condition.abilityProvider.shouldCheckSlot",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.condition.condition.compareType",
+    "old": "SMALLER",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.condition.condition.energyPercent",
+    "old": 100,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.condition.condition.isAbilityActivated",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.condition.condition.isPercentCheckSingleCharge",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].applyType",
+    "old": "PERCENT_SUM",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].bonus",
+    "old": 15,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].type",
+    "old": "SCALE_DAMAGE_AMOUNT_FROM_FIREARM",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].applyType",
+    "old": "PERCENT_SUM",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].bonus",
+    "old": 15,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].type",
+    "old": "SCALE_DAMAGE_AMOUNT_FROM_MELEE",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "deactivationTrigger.condition.condition.abilityProvider.abilitySlot",
+    "old": "ULTIMATE",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "deactivationTrigger.condition.condition.abilityProvider.shouldCheckSlot",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "deactivationTrigger.condition.condition.compareType",
+    "old": "LARGER_OR_EQUAL",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "deactivationTrigger.condition.condition.energyPercent",
+    "old": 100,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "deactivationTrigger.condition.condition.isPercentCheckSingleCharge",
+    "old": true,
+    "new": null
+   }
+  ],
+  "perkType:PveBerserkIncreaseFirearmSensivityForHookTarget": [
+   {
+    "kind": "value",
+    "field": "activationController.delayedResetSec",
+    "old": 0,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "activationController.shouldIgnoreActivationTriggerIfActive",
+    "old": false,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.PerkApplicationFlags.flags[0]",
+    "old": null,
+    "new": "ABILITY_GRAPPLING_HOOK_CHARGED"
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.PerkApplicationModifiers.permanentModifiers[ABILITY_TARGET_FINDER_PIORITY_COMMON].applyType",
+    "old": null,
+    "new": "UNCAPPABLE_PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.PerkApplicationModifiers.permanentModifiers[ABILITY_TARGET_FINDER_PIORITY_COMMON].bonus",
+    "old": null,
+    "new": -100
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.PerkApplicationModifiers.permanentModifiers[ABILITY_TARGET_FINDER_PIORITY_COMMON].type",
+    "old": null,
+    "new": "ABILITY_TARGET_FINDER_PIORITY_COMMON"
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.PerkApplicationModifiers.permanentModifiers[ABILITY_TARGET_FINDER_PIORITY_FODDER].applyType",
+    "old": null,
+    "new": "UNCAPPABLE_PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.PerkApplicationModifiers.permanentModifiers[ABILITY_TARGET_FINDER_PIORITY_FODDER].bonus",
+    "old": null,
+    "new": -100
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.PerkApplicationModifiers.permanentModifiers[ABILITY_TARGET_FINDER_PIORITY_FODDER].type",
+    "old": null,
+    "new": "ABILITY_TARGET_FINDER_PIORITY_FODDER"
+   }
+  ],
+  "perkType:PveBerserkIncreaseMeleeDamage": [
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_MELEE_DAMAGE_TO_BOSS].applyType",
+    "old": "PERCENT_SUM",
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_MELEE_DAMAGE_TO_ELITE].applyType",
+    "old": "PERCENT_SUM",
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_MELEE_DAMAGE_TO_MINIBOSS].applyType",
+    "old": "PERCENT_SUM",
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_MELEE_DAMAGE_TO_SPECIAL].applyType",
+    "old": "PERCENT_SUM",
+    "new": "PERCENT_MULT"
+   }
+  ],
+  "perkType:PveBerserkIncreaseMeleeDamageToTeam": [
+   {
+    "kind": "value",
+    "field": "linked.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].applyType",
+    "old": "PERCENT_SUM",
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "linked.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].bonus",
+    "old": 15,
+    "new": 10,
+    "pct": -33.33
+   },
+   {
+    "kind": "value",
+    "field": "linked.application.permanentModifiers[SCALE_GRAPPLING_HOOK_MAIN_DAMAGE].applyType",
+    "old": "PERCENT_SUM",
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "linked.application.permanentModifiers[SCALE_GRAPPLING_HOOK_MAIN_DAMAGE].bonus",
+    "old": 15,
+    "new": 10,
+    "pct": -33.33
+   }
+  ],
+  "perkType:PveBerserkIncreaseMeleeDamageWhenClipOut": [
+   {
+    "kind": "value",
+    "field": "activationTrigger.ammoPercent",
+    "old": 0,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.compareOperator",
+    "old": null,
+    "new": "SMALLER"
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].applyType",
+    "old": "PERCENT_SUM",
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].bonus",
+    "old": 30,
+    "new": 20,
+    "pct": -33.33
+   },
+   {
+    "kind": "value",
+    "field": "deactivationTrigger.ammoPercent",
+    "old": 1,
+    "new": 50,
+    "pct": 4900.0
+   },
+   {
+    "kind": "value",
+    "field": "deactivationTrigger.compareOperator",
+    "old": "LARGER",
+    "new": "LARGER_OR_EQUAL"
+   }
+  ],
+  "perkType:PveBerserkIncreasePerfectDodgeWindowOnLowHealth": [
+   {
+    "kind": "value",
+    "field": "activationController.delayedResetSec",
+    "old": null,
+    "new": 5
+   },
+   {
+    "kind": "value",
+    "field": "activationController.shouldIgnoreActivationTriggerIfActive",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.healthPercent",
+    "old": 50,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.needTriggerOnLowHp",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.triggers.MeleeRiposte.condition.condition.isRiposteOnly",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.triggers.PerfectBlock.shouldTriggerByPerfectBlock",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[HEALTH_ONLY_DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[HEALTH_ONLY_DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": -20
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[HEALTH_ONLY_DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "HEALTH_ONLY_DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[PERFECT_DODGE_WINDOW].applyType",
+    "old": "PERCENT_SUM",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[PERFECT_DODGE_WINDOW].bonus",
+    "old": 100,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[PERFECT_DODGE_WINDOW].type",
+    "old": "PERFECT_DODGE_WINDOW",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "deactivationTrigger.healthPercent",
+    "old": 50,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "deactivationTrigger.needTriggerOnUpperHp",
+    "old": true,
+    "new": null
+   }
+  ],
+  "perkType:PveBerserkModifyIncomingMeleeAndFirearmDamage": [
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[FIREARM_DAMAGE_SENSITIVITY].bonus",
+    "old": -20,
+    "new": -25,
+    "pct": -25.0
+   }
+  ],
+  "perkType:PveBerserkReduceDamageAfterHookAttack": [
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[FIREARM_DAMAGE_SENSITIVITY].applyType",
+    "old": "PERCENT_SUM",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[FIREARM_DAMAGE_SENSITIVITY].bonus",
+    "old": -40,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[FIREARM_DAMAGE_SENSITIVITY].type",
+    "old": "FIREARM_DAMAGE_SENSITIVITY",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].bonus",
+    "old": null,
+    "new": 20
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].type",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_FIREARM"
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].bonus",
+    "old": null,
+    "new": 20
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].type",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_MELEE"
+   }
+  ],
+  "perkType:PveBerserkRestoreAblilityByKillOnDistance": [
+   {
+    "kind": "value",
+    "field": "activationTrigger.hitCondition.conditions.HitConditionThreatClasses.isBlacklist",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.hitCondition.conditions.HitConditionsDistanceToTarget.compareOperator",
+    "old": "LARGER_OR_EQUAL",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.hitCondition.conditions.HitConditionsDistanceToTarget.distance",
+    "old": 30,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.restorePercents",
+    "old": 10,
+    "new": 5,
+    "pct": -50.0
+   }
+  ],
+  "perkType:PveBerserkRestoreArmorOnLethalDamage": [
+   {
+    "kind": "value",
+    "field": "activationController.cooldown.cooldownTime",
+    "old": 120,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "activationController.delayedResetSec",
+    "old": 0,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.PerkApplicationRestoreArmor.armorPercent",
+    "old": 100,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.PerkApplicationRestoreArmor.shouldConsiderBonusSegments",
+    "old": false,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.PerkApplicationRestoreHealth.healPoints",
+    "old": 1,
+    "new": null
+   }
+  ],
+  "perkType:PveBerserkRestoreHPbyFinisherTeam": [
+   {
+    "kind": "value",
+    "field": "linked.activationController.delayedResetSec",
+    "old": 0.1,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "linked.activationTrigger.hitCondition.conditions.HitConditionThreatClasses.threatClasses[0]",
+    "old": "SPECIAL",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "linked.activationTrigger.hitCondition.conditions.HitConditionThreatClasses.threatClasses[1]",
+    "old": "MINIBOSS",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "linked.activationTrigger.hitCondition.conditions.HitConditionThreatClasses.threatClasses[2]",
+    "old": "BOSS",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "linked.activationTrigger.isKillOnly",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "linked.application.abilitySlot",
+    "old": "ULTIMATE",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "linked.application.healPercent",
+    "old": 30,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "linked.application.restorePercents",
+    "old": 5,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "linked.application.shouldCalculatePercentByCharge",
+    "old": true,
+    "new": null
+   }
+  ],
+  "perkType:PveMeleePowerAxeBackstepMoreDamage": [
+   {
+    "kind": "value",
+    "field": "activationTrigger.meleeStrikeWeaponType",
+    "old": null,
+    "new": "POWERAXE"
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.shouldCheckWeaponType",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.shouldTriggerOnStarted",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.strikeUids",
+    "old": null,
+    "new": "PowerBackstep"
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.PerkApplicationAccumulateModifersByMeleeStrike.isResetMultiplierAfterDelay",
+    "old": false,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.PerkApplicationAccumulateModifersByMeleeStrike.maxMultiplier",
+    "old": 1,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.PerkApplicationAccumulateModifersByMeleeStrike.modifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].applyType",
+    "old": "PERCENT_SUM",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.PerkApplicationAccumulateModifersByMeleeStrike.modifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].bonus",
+    "old": 25,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.PerkApplicationAccumulateModifersByMeleeStrike.modifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].type",
+    "old": "SCALE_DAMAGE_AMOUNT_FROM_MELEE",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.PerkApplicationAccumulateModifersByMeleeStrike.shouldCheckCurrentStrike",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].bonus",
+    "old": null,
+    "new": 25
+   },
+   {
+    "kind": "value",
+    "field": "application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].type",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_MELEE"
+   },
+   {
+    "kind": "value",
+    "field": "deactivationTrigger.meleeStrikeWeaponType",
+    "old": null,
+    "new": "POWERAXE"
+   },
+   {
+    "kind": "value",
+    "field": "deactivationTrigger.shouldCheckWeaponType",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "deactivationTrigger.shouldTriggerOnStopped",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "deactivationTrigger.strikeUids",
+    "old": null,
+    "new": "PowerBackstep"
+   }
+  ],
+  "perkType:PveMeleePowerHalberdContinuousShockZone": [
+   {
+    "kind": "value",
+    "field": "activationTrigger.condition.condition.needCheckPreparingUid",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "application.actorDesc.type.growthDurationSec",
+    "old": null,
+    "new": 6
+   },
+   {
+    "kind": "value",
+    "field": "application.actorDesc.type.initialRadius",
+    "old": null,
+    "new": 7
+   },
+   {
+    "kind": "value",
+    "field": "application.actorDesc.type.maxRadius",
+    "old": null,
+    "new": 15
+   },
+   {
+    "kind": "value",
+    "field": "application.damageAmountModifierStack.ownerModifierTypes[0]",
+    "old": null,
+    "new": "SCALE_PERK_DAMAGE_AMOUNT"
+   },
+   {
+    "kind": "value",
+    "field": "deactivationTrigger.condition.condition.condition.needCheckPreparingUid",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "perkVisualizationType",
+    "old": null,
+    "new": "MELEE_BOOST"
+   }
+  ],
+  "perkType:PveRaiderRetoreChargeAfterHitDash": [
+   {
+    "kind": "value",
+    "field": "activationController.cooldown.cooldownTime",
+    "old": null,
+    "new": 10
+   },
+   {
+    "kind": "value",
+    "field": "activationController.delayedResetSec",
+    "old": 10,
+    "new": 0,
+    "pct": -100.0
+   }
+  ],
+  "perkType:PveSniperRestorePrimaryAmmoForSecondaryWeaponKill": [
+   {
+    "kind": "value",
+    "field": "activationTrigger.hitCondition.conditions.HitConditionThreatClasses.isBlacklist",
+    "old": null,
+    "new": true
+   }
+  ],
+  "perkType:PveSoldierApplyAuspexMarkOnFoeAfterRiposte": [
+   {
+    "kind": "value",
+    "field": "activationTrigger.shouldDelayTrigger",
+    "old": null,
+    "new": true
+   }
+  ],
+  "perkType:PveSoldierAuspexBuffBonusButRemoveEffectOnLeave": [
+   {
+    "kind": "value",
+    "field": "application.applications.PerkApplicationFlags.flags[0]",
+    "old": null,
+    "new": "ENABLE_GUN_STRIKE_MARK_BY_AUSPEX_SCAN"
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.PerkApplicationModifiers.permanentModifiers[SCALE_GUN_STRIKE_DAMAGE].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.PerkApplicationModifiers.permanentModifiers[SCALE_GUN_STRIKE_DAMAGE].bonus",
+    "old": null,
+    "new": 20
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.PerkApplicationModifiers.permanentModifiers[SCALE_GUN_STRIKE_DAMAGE].type",
+    "old": null,
+    "new": "SCALE_GUN_STRIKE_DAMAGE"
+   },
+   {
+    "kind": "value",
+    "field": "application.flags[0]",
+    "old": "ENABLE_GUN_STRIKE_MARK_BY_AUSPEX_SCAN",
+    "new": null
+   }
+  ],
+  "perkType:PveSoldierAuspexBuffDamageSensitivityFromEquipment": [
+   {
+    "kind": "value",
+    "field": "application.applications.PerkApplicationUpdateAbilityZoneActor.modifiers[ABILITY_AUSPEX_MARK_DEPLOYMENT_DURATION].applyType",
+    "old": "PERCENT_SUM",
+    "new": "ABSOLUTE"
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.PerkApplicationUpdateAbilityZoneActor.modifiers[ABILITY_AUSPEX_MARK_DEPLOYMENT_DURATION].bonus",
+    "old": 50,
+    "new": 7,
+    "pct": -86.0
+   }
+  ],
+  "perkType:PveSoldierIncreaseHeadshotDamageByHeadshot": [
+   {
+    "kind": "value",
+    "field": "application.perkTrigger.shouldTriggerAfterDealDamage",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "application.shouldIncreaseMultiplierOnEnable",
+    "old": true,
+    "new": false
+   }
+  ],
+  "perkType:PveSoldierMuteEnemiesInsideAsupexZone": [
+   {
+    "kind": "value",
+    "field": "application.applications.GiveFakePistol.firearmSlot",
+    "old": "ADDITIONAL",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.GiveFakePistolChaos.ownerCondition.condition.conditions.TeamChaos.teamName",
+    "old": null,
+    "new": "PLR_CHAOS"
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.GiveFakePistolChaos.ownerCondition.condition.conditions.TeamChaosAlternative.teamName",
+    "old": null,
+    "new": "PLR_CHAOS_ALTERNATIVE"
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.GiveFakePistolChaos.ownerCondition.condition.logicOperator",
+    "old": null,
+    "new": "OR"
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.GiveFakePistolChaos.perkApplication.firearmSlot",
+    "old": null,
+    "new": "ADDITIONAL"
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.GiveFakePistolLoyalist.ownerCondition.condition.teamName",
+    "old": null,
+    "new": "PLR_LOYALIST"
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.GiveFakePistolLoyalist.perkApplication.firearmSlot",
+    "old": null,
+    "new": "ADDITIONAL"
+   }
+  ],
+  "perkType:PveSoldierReduceAuspexCooldownForTargetArchetype": [
+   {
+    "kind": "value",
+    "field": "application.applications.PerkApplicationModifiers.permanentModifiers[ABILITY_ULTIMATE_REGENERATION].bonus",
+    "old": 25,
+    "new": 30,
+    "pct": 20.0
+   }
+  ],
+  "perkType:PveTankRiposteMakeEnemiesGoToIncapacitation": [
+   {
+    "kind": "value",
+    "field": "activationTrigger.shouldDelayTrigger",
+    "old": null,
+    "new": true
+   }
+  ],
+  "variant:arifle_bolt_rifle/05_a": [
+   {
+    "kind": "added",
+    "name": "Wrapped"
+   }
+  ],
+  "variant:arifle_bolt_rifle/05_heroic": [
+   {
+    "kind": "value",
+    "field": "ModificatorDamageAmount.modificator",
+    "old": null,
+    "new": 80
+   }
+  ],
+  "variant:arifle_bolt_rifle_tac_reserve/05_a": [
+   {
+    "kind": "added",
+    "name": "Wrapped"
+   }
+  ],
+  "variant:arifle_bolt_rifle_tac_reserve/arifle_bolt_rifle_05_heroic": [
+   {
+    "kind": "value",
+    "field": "ModificatorDamageAmount.modificator",
+    "old": null,
+    "new": 80
+   }
+  ],
+  "variant:hgun_absolver_bolt_pistol/02": [
+   {
+    "kind": "value",
+    "field": "ModificatorBulletSpread.applyType",
+    "old": "PERCENT",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorBulletSpread.modificator",
+    "old": -15,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorDamageAmount.modificator",
+    "old": 10,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorRecoilRiseTimeSpeed.applyType",
+    "old": "PERCENT",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorRecoilRiseTimeSpeed.modificator",
+    "old": -20,
+    "new": null
+   }
+  ],
+  "variant:hgun_absolver_bolt_pistol/02_a": [
+   {
+    "kind": "value",
+    "field": "ModificatorAmmoPool.applyType",
+    "old": "ABSOLUTE",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorAmmoPool.modificator",
+    "old": 20,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorClipAmmo.applyType",
+    "old": "ABSOLUTE",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorClipAmmo.modificator",
+    "old": 2,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorDamageAmount.modificator",
+    "old": 10,
+    "new": null
+   }
+  ],
+  "variant:hgun_absolver_bolt_pistol/02_b": [
+   {
+    "kind": "value",
+    "field": "ModificatorDamageAmount.modificator",
+    "old": 20,
+    "new": null
+   }
+  ],
+  "variant:hgun_absolver_bolt_pistol/03": [
+   {
+    "kind": "value",
+    "field": "ModificatorBulletSpread.applyType",
+    "old": "PERCENT",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorBulletSpread.modificator",
+    "old": -30,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorDamageAmount.modificator",
+    "old": 30,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorRecoilRiseTimeSpeed.applyType",
+    "old": "PERCENT",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorRecoilRiseTimeSpeed.modificator",
+    "old": -40,
+    "new": null
+   }
+  ],
+  "variant:hgun_absolver_bolt_pistol/03_a": [
+   {
+    "kind": "value",
+    "field": "ModificatorAmmoPool.applyType",
+    "old": "ABSOLUTE",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorAmmoPool.modificator",
+    "old": 40,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorClipAmmo.applyType",
+    "old": "ABSOLUTE",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorClipAmmo.modificator",
+    "old": 4,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorDamageAmount.modificator",
+    "old": 30,
+    "new": null
+   }
+  ],
+  "variant:hgun_absolver_bolt_pistol/03_b": [
+   {
+    "kind": "value",
+    "field": "ModificatorDamageAmount.modificator",
+    "old": 50,
+    "new": null
+   }
+  ],
+  "variant:hgun_absolver_bolt_pistol/04": [
+   {
+    "kind": "value",
+    "field": "ModificatorBulletSpread.applyType",
+    "old": "PERCENT",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorBulletSpread.modificator",
+    "old": -45,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorDamageAmount.modificator",
+    "old": 60,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorRecoilRiseTimeSpeed.applyType",
+    "old": "PERCENT",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorRecoilRiseTimeSpeed.modificator",
+    "old": -60,
+    "new": null
+   }
+  ],
+  "variant:hgun_absolver_bolt_pistol/04_a": [
+   {
+    "kind": "value",
+    "field": "ModificatorAmmoPool.applyType",
+    "old": "ABSOLUTE",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorAmmoPool.modificator",
+    "old": 60,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorClipAmmo.applyType",
+    "old": "ABSOLUTE",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorClipAmmo.modificator",
+    "old": 6,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorDamageAmount.modificator",
+    "old": 60,
+    "new": null
+   }
+  ],
+  "variant:hgun_absolver_bolt_pistol/04_b": [
+   {
+    "kind": "value",
+    "field": "ModificatorDamageAmount.modificator",
+    "old": 90,
+    "new": null
+   }
+  ],
+  "variant:hgun_heavy_bolt_pistol/05_03": [
+   {
+    "kind": "value",
+    "field": "ModificatorDamageAmount.modificator",
+    "old": null,
+    "new": 120
+   }
+  ],
+  "variant:hgun_heavy_bolt_pistol/05_a": [
+   {
+    "kind": "added",
+    "name": "Battle Cant"
+   }
+  ],
+  "variant:hgun_inferno_pistol/02_a": [
+   {
+    "kind": "value",
+    "field": "ModificatorDamageCoefficientSpline.coeffDamage.spline[4]",
+    "old": 7.5,
+    "new": 8,
+    "pct": 6.67
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorDamageCoefficientSpline.coeffDamage.spline[5]",
+    "old": 0.45,
+    "new": 0.3,
+    "pct": -33.33
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorDamageCoefficientSpline.coeffDamage.spline[6]",
+    "old": 12,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorDamageCoefficientSpline.coeffDamage.spline[7]",
+    "old": 0.45,
+    "new": null
+   }
+  ],
+  "variant:hgun_inferno_pistol/03_a": [
+   {
+    "kind": "value",
+    "field": "ModificatorDamageCoefficientSpline.coeffDamage.spline[4]",
+    "old": 8.5,
+    "new": 9,
+    "pct": 5.88
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorDamageCoefficientSpline.coeffDamage.spline[5]",
+    "old": 0.45,
+    "new": 0.3,
+    "pct": -33.33
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorDamageCoefficientSpline.coeffDamage.spline[6]",
+    "old": 12,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorDamageCoefficientSpline.coeffDamage.spline[7]",
+    "old": 0.45,
+    "new": null
+   }
+  ],
+  "variant:hgun_inferno_pistol/04_a": [
+   {
+    "kind": "value",
+    "field": "ModificatorDamageCoefficientSpline.coeffDamage.spline[2]",
+    "old": 6,
+    "new": 5,
+    "pct": -16.67
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorDamageCoefficientSpline.coeffDamage.spline[4]",
+    "old": 9.5,
+    "new": 10,
+    "pct": 5.26
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorDamageCoefficientSpline.coeffDamage.spline[5]",
+    "old": 0.45,
+    "new": 0.3,
+    "pct": -33.33
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorDamageCoefficientSpline.coeffDamage.spline[6]",
+    "old": 12,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorDamageCoefficientSpline.coeffDamage.spline[7]",
+    "old": 0.45,
+    "new": null
+   }
+  ],
+  "variant:hwpn_las_fusil/05": [
+   {
+    "kind": "added",
+    "name": "Relic Battle-Worn"
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorDamageAmount.modificator",
+    "old": null,
+    "new": 90
+   }
+  ],
+  "variant:hwpn_support_heavy_bolter/05_a": [
+   {
+    "kind": "added",
+    "name": "Infernus"
+   }
+  ],
+  "variant:hwpn_support_heavy_bolter/hwpn_support_heavy_bolt_05_02": [
+   {
+    "kind": "value",
+    "field": "ModificatorBulletSpread.modificator",
+    "old": null,
+    "new": -48
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorDamageAmount.modificator",
+    "old": null,
+    "new": 60
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorDamageAmount_1.modificator",
+    "old": null,
+    "new": 60
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorRecoilRiseTimeSpeed.modificator",
+    "old": null,
+    "new": -54
+   }
+  ],
+  "variant:melee_power_halberd/05_a": [
+   {
+    "kind": "added",
+    "name": "Spark of the Omnissiah"
+   }
+  ],
+  "variant:pwpn_plasma_exterminator/05": [
+   {
+    "kind": "added",
+    "name": "Relic Battle-Worn"
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorDamageAmountCharged.modificator",
+    "old": null,
+    "new": 80
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorDamageAmountCommon.modificator",
+    "old": null,
+    "new": 80
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorDamageAmountCommonHeroic.modificator",
+    "old": null,
+    "new": 80
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorHeatPercentPerShotCharged.applyType",
+    "old": null,
+    "new": "ABSOLUTE"
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorHeatPercentPerShotCharged.modificator",
+    "old": null,
+    "new": -17.67
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorHeatPercentPerShotCommon.applyType",
+    "old": null,
+    "new": "ABSOLUTE"
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorHeatPercentPerShotCommon.modificator",
+    "old": null,
+    "new": -1.3
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorHeatPercentPerShotCommonHeroic.applyType",
+    "old": null,
+    "new": "ABSOLUTE"
+   },
+   {
+    "kind": "value",
+    "field": "ModificatorHeatPercentPerShotCommonHeroic.modificator",
+    "old": null,
+    "new": -3.5
+   }
+  ],
+  "variant:shotgun_meltagun/05": [
+   {
+    "kind": "stat",
+    "field": "ammoReserve",
+    "old": 10,
+    "new": 15
+   }
+  ],
+  "weapon:hgun_absolver_bolt_pistol": [
+   {
+    "kind": "removed",
+    "name": "hgun_absolver_bolt_pistol"
+   },
+   {
+    "kind": "value",
+    "field": "pve.aimSettings.autoAimSettingsDefault.autoaimAngle",
+    "old": 2,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.aimSettings.autoAimSettingsDefault.autoaimDistance",
+    "old": 15,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.aimSettings.autoAimSettingsDefault.autoaimFalloffDistance",
+    "old": 10,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.aimSettings.autoAimSettingsDefault.autoaimNearFalloffDistance",
+    "old": 0,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.aimSettings.autoAimSettingsDefault.deviationAngle",
+    "old": 2,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.aimSettings.autoAimSettingsOverrides.AUGMENTED_ZOOM.autoaimAngle",
+    "old": 2,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.aimSettings.autoAimSettingsOverrides.AUGMENTED_ZOOM.autoaimDistance",
+    "old": 45,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.aimSettings.autoAimSettingsOverrides.AUGMENTED_ZOOM.autoaimFalloffDistance",
+    "old": 35,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.aimSettings.autoAimSettingsOverrides.AUGMENTED_ZOOM.autoaimNearFalloffDistance",
+    "old": 0,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.aimSettings.autoAimSettingsOverrides.AUGMENTED_ZOOM.deviationAngle",
+    "old": 2,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.aimSettings.autoAimSettingsOverrides.ZOOM.autoaimAngle",
+    "old": 2,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.aimSettings.autoAimSettingsOverrides.ZOOM.autoaimDistance",
+    "old": 45,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.aimSettings.autoAimSettingsOverrides.ZOOM.autoaimFalloffDistance",
+    "old": 35,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.aimSettings.autoAimSettingsOverrides.ZOOM.autoaimNearFalloffDistance",
+    "old": 0,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.aimSettings.autoAimSettingsOverrides.ZOOM.deviationAngle",
+    "old": 2,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.aimSettings.magnetismSettingsDefault.magnetismDistance",
+    "old": 15,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.aimSettings.magnetismSettingsDefault.magnetismFalloffDistance",
+    "old": 10,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.aimSettings.magnetismSettingsOverrides.AUGMENTED_ZOOM.magnetismAngle",
+    "old": 4,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.aimSettings.magnetismSettingsOverrides.AUGMENTED_ZOOM.magnetismDistance",
+    "old": 55,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.aimSettings.magnetismSettingsOverrides.AUGMENTED_ZOOM.magnetismFalloffDistance",
+    "old": 45,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.aimSettings.magnetismSettingsOverrides.ZOOM.magnetismAngle",
+    "old": 4,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.aimSettings.magnetismSettingsOverrides.ZOOM.magnetismDistance",
+    "old": 55,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.aimSettings.magnetismSettingsOverrides.ZOOM.magnetismFalloffDistance",
+    "old": 45,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.ammoSettings.typeData.ammo_pistol.maxAmount",
+    "old": 48,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.recoilSettings.targetRecoilSettings.isRotatingToCamera",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.recoilSettings.targetRecoilSettings.minDistToCamera",
+    "old": 2.5,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.recoilSettings.targetRecoilSettings.minDistToWeapon",
+    "old": 3,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.recoilSettings.targetRecoilSettings.recoilByTime.spline[0]",
+    "old": 0,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.recoilSettings.targetRecoilSettings.recoilByTime.spline[1]",
+    "old": 0.1,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.recoilSettings.targetRecoilSettings.recoilRecoverSpeed",
+    "old": 1,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.recoilSettings.targetRecoilSettings.recoilSectorAngle1",
+    "old": 1,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.recoilSettings.targetRecoilSettings.recoilSectorAngle2",
+    "old": 1.5,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.recoilSettings.targetRecoilSettings.recoilSectorAngle3",
+    "old": 2,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.recoilSettings.targetRecoilSettings.recoilSectorsCount",
+    "old": 4,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.recoilSettings.targetRecoilSettings.swingSpeed",
+    "old": 1,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.recoilSettings.targetRecoilSettings.weaponTurnSlowDown",
+    "old": 7,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.recoilSettings.targetRecoilSettings.weaponTurnSpeed",
+    "old": 60,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.recoilSettings.weaponRecoilSettings.recoilPresets.BLIND.baseSettings.spreadMax",
+    "old": 8,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.recoilSettings.weaponRecoilSettings.recoilPresets.BLIND.baseSettings.spreadMin",
+    "old": 550,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.recoilSettings.weaponRecoilSettings.recoilPresets.BLIND.movementOverrideSettings.spreadMax",
+    "old": 8,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.recoilSettings.weaponRecoilSettings.recoilPresets.BLIND.movementOverrideSettings.spreadMin",
+    "old": 550,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.recoilSettings.weaponRecoilSettings.weaponOffSetIronSight.y",
+    "old": -0.063,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.recoilSettings.weaponRecoilSettings.weaponOffSetIronSight.z",
+    "old": 0.25,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.shootSettings.denseCompensation",
+    "old": 0.6,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.shootSettings.fireRate.shotsPerMin",
+    "old": 90,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.shootSettings.fireRateAffectShootAnim",
+    "old": false,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.spreadSettings.maxBulletSpread",
+    "old": 3,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.spreadSettings.minBulletSpread",
+    "old": 0.01,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.spreadSettings.spreadEnergyDesc.type.energyRegenerationRules.SpreadRegen.pushPercent",
+    "old": 100,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.spreadSettings.spreadSpline.spline[0]",
+    "old": 0,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.spreadSettings.spreadSpline.spline[1]",
+    "old": 1,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.spreadSettings.spreadSpline.spline[2]",
+    "old": 20,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.spreadSettings.spreadSpline.spline[3]",
+    "old": 45,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.spreadSettings.spreadSpline.spline[4]",
+    "old": 70,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.spreadSettings.spreadSpline.spline[5]",
+    "old": 82,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.spreadSettings.spreadSpline.spline[6]",
+    "old": 100,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.common.spreadSettings.spreadSpline.spline[7]",
+    "old": 50,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.barrelDescriptions.laser_targeting.hasUniqueSight",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.cartridgeDescriptions.bolts.shotCreatorSettings.coeffDamage.spline[0]",
+    "old": 0,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.cartridgeDescriptions.bolts.shotCreatorSettings.coeffDamage.spline[1]",
+    "old": 1,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.cartridgeDescriptions.bolts.shotCreatorSettings.coeffDamage.spline[2]",
+    "old": 100,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.cartridgeDescriptions.bolts.shotCreatorSettings.coeffDamage.spline[3]",
+    "old": 1,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.cartridgeDescriptions.bolts.shotCreatorSettings.damage",
+    "old": 9,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.cartridgeDescriptions.bolts.shotCreatorSettings.headshotMult",
+    "old": 4.5,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.cartridgeDescriptions.bolts.shotCreatorSettings.heavyHitDamage",
+    "old": 0.5,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.category",
+    "old": "PISTOL",
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.clipsSettings.default_clip.magazineDropImpulseMultiplier",
+    "old": 0.1,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.clipsSettings.default_clip.maxAmmo",
+    "old": 6,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.clipsSettings.laser_targeting.ammoPercToStartBlink",
+    "old": 40,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.clipsSettings.laser_targeting.maxAmmo",
+    "old": 3,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.reloadSettings.reloadTimeLength",
+    "old": 1,
+    "new": null
+   }
+  ],
+  "weapon:hgun_inferno_pistol": [
+   {
+    "kind": "value",
+    "field": "pve.cartridgeDescriptions.bolts.shotCreatorSettings.coeffDamage.spline[0]",
+    "old": 0,
+    "new": 3
+   },
+   {
+    "kind": "value",
+    "field": "pve.cartridgeDescriptions.bolts.shotCreatorSettings.coeffDamage.spline[2]",
+    "old": 3,
+    "new": 6.5,
+    "pct": 116.67
+   },
+   {
+    "kind": "value",
+    "field": "pve.cartridgeDescriptions.bolts.shotCreatorSettings.coeffDamage.spline[3]",
+    "old": 1,
+    "new": 0.3,
+    "pct": -70.0
+   },
+   {
+    "kind": "value",
+    "field": "pve.cartridgeDescriptions.bolts.shotCreatorSettings.coeffDamage.spline[4]",
+    "old": 6.5,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.cartridgeDescriptions.bolts.shotCreatorSettings.coeffDamage.spline[5]",
+    "old": 0.45,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.cartridgeDescriptions.bolts.shotCreatorSettings.coeffDamage.spline[6]",
+    "old": 12,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.cartridgeDescriptions.bolts.shotCreatorSettings.coeffDamage.spline[7]",
+    "old": 0.45,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.cartridgeDescriptions.bolts.shotCreatorSettings.damage",
+    "old": 17.3,
+    "new": 25,
+    "pct": 44.51
+   }
+  ],
+  "weapon:melee_power_halberd": [
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.blueprintDesc.type.nodes.CheckModifierFlag_HalberdShockField.flag",
+    "old": null,
+    "new": "MELEE_HALBERD_SHOCK_FIELD"
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.preparingSettings.ShockField.type.delayToStopOnCompleteSec",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.preparingSettings.ShockField.type.durationBeforePrepared",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.preparingSettings.ShockField.type.isFullBody",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.preparingSettings.ShockField.type.maxDuration",
+    "old": null,
+    "new": 10
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.preparingSettings.ShockField.type.needChargeBonus",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.preparingSettings.ShockField.type.needTakeRotationControl",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.preparingSettings.ShockField.type.uninterruptiblePreparationPhaseDuration",
+    "old": null,
+    "new": 0
+   }
+  ],
+  "weapon:melee_thunder_hammer_one_handed": [
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.Heavy1.maxDamagedActors",
+    "old": 5,
+    "new": 8,
+    "pct": 60.0
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.Heavy2.maxDamagedActors",
+    "old": 5,
+    "new": 8,
+    "pct": 60.0
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.Heavy3.maxDamagedActors",
+    "old": 4,
+    "new": 8,
+    "pct": 100.0
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.HeavyChargedLeft.extraDamages.melee_extra_damage.canRepeatDamageToDamageActorsByThis",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.HeavyChargedLeft.extraDamages.melee_extra_damage.canRepeatDamageToDamagedActorsAfterThis",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.HeavyChargedLeft.extraDamages.melee_extra_damage.healthDmgPercent",
+    "old": 400,
+    "new": 600,
+    "pct": 50.0
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.HeavyChargedLeft.mainDamage.healthDmgPercent",
+    "old": 200,
+    "new": 600,
+    "pct": 200.0
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.HeavyChargedLeft.mainDamage.shouldForceHeavyHit",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.HeavyChargedRight.extraDamages.melee_extra_damage.canRepeatDamageToDamageActorsByThis",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.HeavyChargedRight.extraDamages.melee_extra_damage.canRepeatDamageToDamagedActorsAfterThis",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.HeavyChargedRight.extraDamages.melee_extra_damage.healthDmgPercent",
+    "old": 400,
+    "new": 600,
+    "pct": 50.0
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.HeavyChargedRight.mainDamage.healthDmgPercent",
+    "old": 200,
+    "new": 600,
+    "pct": 200.0
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.HeavyChargedRight.mainDamage.shouldForceHeavyHit",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.Light1Charged.extraDamages.melee_extra_damage.canRepeatDamageToDamageActorsByThis",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.Light1Charged.extraDamages.melee_extra_damage.canRepeatDamageToDamagedActorsAfterThis",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.Light1Charged.mainDamage.healthDmgPercent",
+    "old": 175,
+    "new": 200,
+    "pct": 14.29
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.Light1Charged.strikeDirection",
+    "old": "RIGHT",
+    "new": "DOWN"
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.Light1ChargedDouble.extraDamages.melee_extra_damage.canRepeatDamageToDamageActorsByThis",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.Light1ChargedDouble.mainDamage.healthDmgPercent",
+    "old": 175,
+    "new": 200,
+    "pct": 14.29
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.Light1ChargedDouble.strikeDirection",
+    "old": "RIGHT",
+    "new": "DOWN"
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.Light2Charged.extraDamages.melee_extra_damage.canRepeatDamageToDamageActorsByThis",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.Light2Charged.extraDamages.melee_extra_damage.canRepeatDamageToDamagedActorsAfterThis",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.Light2Charged.mainDamage.healthDmgPercent",
+    "old": 175,
+    "new": 200,
+    "pct": 14.29
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.Light2Charged.strikeDirection",
+    "old": "LEFT",
+    "new": "DOWN"
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.Light2ChargedDouble.extraDamages.melee_extra_damage.canRepeatDamageToDamageActorsByThis",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.Light2ChargedDouble.mainDamage.healthDmgPercent",
+    "old": 175,
+    "new": 200,
+    "pct": 14.29
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.Light2ChargedDouble.strikeDirection",
+    "old": "LEFT",
+    "new": "DOWN"
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.Light3Charged.extraDamages.melee_extra_damage.canRepeatDamageToDamageActorsByThis",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.Light3Charged.mainDamage.healthDmgPercent",
+    "old": 175,
+    "new": 200,
+    "pct": 14.29
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.Light3Charged.strikeDirection",
+    "old": "RIGHT",
+    "new": "DOWN"
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.Light3ChargedDouble.extraDamages.melee_extra_damage.canRepeatDamageToDamageActorsByThis",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.Light3ChargedDouble.mainDamage.healthDmgPercent",
+    "old": 175,
+    "new": 200,
+    "pct": 14.29
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.Light3ChargedDouble.strikeDirection",
+    "old": "RIGHT",
+    "new": "DOWN"
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.LightDashLeft.extraDamages.melee_extra_damage_1.canRepeatDamageToDamageActorsByThis",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.LightDashLeftCharged.extraDamages.melee_extra_damage_1.canRepeatDamageToDamageActorsByThis",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.LightDashLeftCharged.mainDamage.healthDmgPercent",
+    "old": 100,
+    "new": 200,
+    "pct": 100.0
+   },
+   {
+    "kind": "value",
+    "field": "pve.comboDesc.strikeSettings.LongDashAttackCharged.extraDamages.melee_extra_damage_1.canRepeatDamageToDamageActorsByThis",
+    "old": true,
+    "new": null
+   },
+   {
+    "kind": "value",
+    "field": "pve.healthDamage",
+    "old": 12.1,
+    "new": 13,
+    "pct": 7.44
+   }
+  ]
+ }
+}

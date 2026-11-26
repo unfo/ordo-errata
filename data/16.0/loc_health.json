@@ -1,0 +1,16 @@
+{
+ "lang": "english",
+ "malformedKeys": [],
+ "recovered": {},
+ "missingKeys": {
+  "UI_ABILITY_CHAINSWORD_01_A_NAME": [
+   "melee_chainsword"
+  ]
+ },
+ "missingIcons": [],
+ "unfilledPlaceholders": {
+  "PveSoldierReloadHolsterWeapon": [
+   "{STRING3}"
+  ]
+ }
+}

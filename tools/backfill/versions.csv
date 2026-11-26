@@ -15,4 +15,5 @@ version,released,next_release,manifest,notes
 14.2,2026-09-03,2026-10-01,,server-side fix only; probably same game data as 14.1
 15.0,2026-10-01,2026-10-08,,snapshot exists (data/15.0)
 15.1,2026-10-08,2026-10-20,4440869252320986273,installed build 25799387; re-snapshot with extractor v2
-15.2,2026-10-20,,8262339497702595152,snapshot exists (data/15.2); installed build 26074365
+15.2,2026-10-20,2026-11-26,8262339497702595152,snapshot exists (data/15.2); installed build 26074365; paks kept in ~/sm2-builds/15.2
+16.0,2026-11-26,,871088825188662216,snapshot exists (data/16.0); installed build 26944055

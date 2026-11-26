@@ -109,6 +109,23 @@ describe("patch 15", () => {
   });
 });
 
+describe("patch 16", () => {
+  const parsed = resolveChangelog("16.0-patch", log("16.0-patch.md"), snap, aliases);
+  const keysOf = (start: string) => parsed.items.find((r) => r.item.ownText.includes(start))?.keys ?? [];
+
+  it("links a perk shared by several weapons to the weapons the line or heading names", () => {
+    expect(keysOf("Tide of Battle")).toEqual(
+      expect.arrayContaining(["perk:melee_power_fist_artificer_1_2", "perk:melee_combat_knife_artificer_1_2"]),
+    );
+    expect(keysOf("Rapid Cooling")).toContain("perk:support_plasma_incinerator_mastercrafted_1_1");
+  });
+
+  it("tolerates spacing differences and ignores change markers", () => {
+    expect(keysOf("Strong Point")).toContain("perk:PveSoldierAuspexBuffBonusDebuffDuration");
+    expect(parsed.unmatched.map((u) => u.name)).not.toContain("🟡");
+  });
+});
+
 describe("coverage report", () => {
   it("lists names that matched nothing", () => {
     for (const f of readdirSync(new URL("changelogs/", root)).filter((f) => f.endsWith(".md"))) {

@@ -172,8 +172,18 @@ interface Index {
 function lookup(idx: Index, name: string): NameRef[] {
   const n = normalizeName(name);
   // Tolerate singular/plural slips ("Furious strike" vs "Furious Strikes").
-  return idx.names[n] ?? idx.names[`${n}s`] ?? (n.endsWith("s") ? idx.names[n.slice(0, -1)] : undefined) ?? [];
+  const hit = idx.names[n] ?? idx.names[`${n}s`] ?? (n.endsWith("s") ? idx.names[n.slice(0, -1)] : undefined);
+  if (hit) return hit;
+  // Spacing slips: "Strong Point" in the notes, "Strongpoint" in game.
+  let compact = compactCache.get(idx);
+  if (!compact) {
+    compact = {};
+    for (const [k, v] of Object.entries(idx.names)) (compact[k.replace(/ /g, "")] ??= []).push(...v);
+    compactCache.set(idx, compact);
+  }
+  return compact[n.replace(/ /g, "")] ?? [];
 }
+const compactCache = new WeakMap<Index, Record<string, NameRef[]>>();
 
 /** Variants of a heading/span to try: drop "(...)", "Perks", "Heroic", "version(s)" etc. */
 function candidates(name: string): string[] {
@@ -245,7 +255,7 @@ function refKey(ref: NameRef): string {
 }
 
 /** Pick refs for a name: scoped matches win; otherwise only unambiguous global matches. */
-function pick(refs: NameRef[], scope: Scope, mode: ChangeMode): NameRef[] {
+function pick(refs: NameRef[], scope: Scope, mode: ChangeMode, mentioned?: Set<string>): NameRef[] {
   if (!refs.length) return [];
   const scoped = refs.filter((r) => inScope(r, scope));
   let chosen = scoped.length ? scoped : refs;
@@ -256,7 +266,22 @@ function pick(refs: NameRef[], scope: Scope, mode: ChangeMode): NameRef[] {
   if (scoped.length) return chosen;
   // Global: accept if everything points at one owner (one class or one weapon).
   const owners = new Set(chosen.map((r) => ("class" in r ? `c:${r.class}` : `w:${r.weapon}`)));
-  return owners.size === 1 ? chosen : [];
+  if (owners.size === 1) return chosen;
+  // Several weapons share the perk name: keep the ones the line or its heading names
+  // ("Tide of Battle perk for Combat Knife and Power Fist", "Plasma Incinerator / Heavy Plasma Incinerator").
+  return mentioned?.size ? chosen.filter((r) => "weapon" in r && mentioned.has(r.weapon)) : [];
+}
+
+/** Weapons named anywhere in the text (longest names first, so "heavy plasma incinerator" isn't also "plasma incinerator"). */
+function mentionedWeapons(idx: Index, raw: string): Set<string> {
+  const out = new Set<string>();
+  let text = ` ${normalizeName(raw)} `;
+  for (const { name, refs } of weaponNames(idx)) {
+    if (!text.includes(` ${name} `)) continue;
+    for (const r of refs) if (r.kind === "weapon") out.add(r.weapon);
+    text = text.split(` ${name} `).join(" ");
+  }
+  return out;
 }
 
 function scopeKey(scope: Scope): string | undefined {
@@ -333,19 +358,20 @@ export function resolveChangelog(
     }
     const refs: NameRef[] = [];
     const miss: string[] = [];
+    const mentioned = mentionedWeapons(idx, [...item.section, item.ownText].join(" / "));
 
     for (const span of item.emphasized) {
-      if (NOT_NAMES.test(span)) continue;
+      if (NOT_NAMES.test(span) || !/\p{L}/u.test(span)) continue; // also "🟡" change markers
       let found: NameRef[] = [];
       for (const cand of candidates(span)) {
-        found = pick(lookup(idx, cand), scope, mode);
+        found = pick(lookup(idx, cand), scope, mode, mentioned);
         if (found.length) break;
       }
       // "*Preparedness* and *Brutal Reforge*" style lists, or "A and B" inside one span.
       if (!found.length && /\band\b|,/.test(span)) {
         for (const part of span.split(/\s*(?:,|\band\b)\s*/)) {
           for (const cand of candidates(part)) {
-            const f = pick(lookup(idx, cand), scope, mode);
+            const f = pick(lookup(idx, cand), scope, mode, mentioned);
             if (f.length) {
               found.push(...f);
               break;
