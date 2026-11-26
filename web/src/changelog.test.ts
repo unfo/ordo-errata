@@ -236,3 +236,12 @@ describe("class prefix in general sections", () => {
     expect(r.keys).toContain("weapon:hgun_plasma_pistol");
   });
 });
+
+describe("field notes", async () => {
+  const { describeAll } = await import("./diff-view");
+  it("explains shouldDelayTrigger (Battle Focus 16.0)", () => {
+    const [l] = describeAll([{ kind: "value", field: "activationTrigger.shouldDelayTrigger", new: true }], "perkType:X");
+    expect(l.item).toBe("activation trigger · waits until the parried enemy is known");
+    expect(l.note).toMatch(/last parried attacker/);
+  });
+});

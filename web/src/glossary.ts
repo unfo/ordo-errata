@@ -31,7 +31,23 @@ const TERMS: Record<string, string> = {
   headshotMult: "headshot multiplier",
   heavyHitDamage: "stagger damage",
   shotsPerMin: "rate of fire (shots/min)",
+  shouldDelayTrigger: "waits until the parried enemy is known",
 };
+
+/**
+ * Explanations for engine fields whose name alone says little. Keyed by the last part of the field
+ * path. Quote the game's own editor hints (meta_desc_ssl.ps) where there are any, and say what is inferred.
+ */
+const FIELD_NOTES: Record<string, string> = {
+  shouldDelayTrigger:
+    "Parry trigger setting. The game's editor hint: enable it when the perk targets the last parried attacker. " +
+    "Likely makes the effect land on the enemy you just parried instead of missing it (inferred; it holds no delay length).",
+};
+
+/** Explanation for a game-data field path, if we have one. */
+export function fieldNote(path: string): string | undefined {
+  return FIELD_NOTES[path.split(".").pop()!.replace(/\[.*$/, "")];
+}
 
 /** Word replacements applied after splitting. */
 const WORDS: Record<string, string> = {

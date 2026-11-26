@@ -4,7 +4,7 @@ import type { Change, ChangeMode, Effect, Highlights, Mode } from "./changes";
 import { hrefFor, labeler } from "./changelog";
 import { Desc, GroupedChanges, Icon, TooltipDiff } from "./components";
 import { useChipPreview } from "./mini-tree";
-import { APPLY_TYPES, humanize } from "./glossary";
+import { APPLY_TYPES, fieldNote, humanize } from "./glossary";
 
 export interface DiffChange {
   kind: "added" | "removed" | "field" | "moved" | "stat" | "value" | "tooltip";
@@ -157,7 +157,8 @@ function describeLines(changes: DiffChange[]): Line[] {
       continue;
     }
     const group = c.kind === "value" ? groupOf(c.field!) : undefined;
-    lines.push({ text: describe(c), mode: changeMode(c), effect: effectOf(c), group, isStat: c.kind === "stat", ...rowOf(c, group) });
+    const note = c.kind === "value" ? fieldNote(c.field!) : undefined;
+    lines.push({ text: describe(c), mode: changeMode(c), effect: effectOf(c), group, isStat: c.kind === "stat", ...rowOf(c, group), ...(note ? { note } : {}) });
   }
   for (const g of mods.values()) {
     const val = (side: "old" | "new") => {
