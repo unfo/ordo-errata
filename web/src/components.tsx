@@ -197,8 +197,8 @@ export function GroupedChanges({ rows }: { rows: (ChangeRow & { effect: string }
                 {r.item}
                 {r.note && <div class="muted small">{r.note}</div>}
               </td>
-              <td class={`old ${r.old.length > 24 ? "long" : ""}`}>{r.old}</td>
-              <td class={`new ${r.new.length > 24 ? "long" : ""}`}>{r.new}</td>
+              <td class={`old ${r.old.length > 24 ? "long" : ""}`}>{breakable(r.old)}</td>
+              <td class={`new ${r.new.length > 24 ? "long" : ""}`}>{breakable(r.new)}</td>
               {hasPct && (
                 <td class={`pct ${r.pct === undefined ? "" : (r.pct > 0) !== lowerIsBetter(r.item) ? "up" : "down"}`}>{pct(r.pct)}</td>
               )}
@@ -313,6 +313,12 @@ export function PerkTile({
       {pinned && <span class="tile-pin" aria-hidden="true" />}
     </button>
   );
+}
+
+/** Let identifiers like "perk_vangard_19_rework" wrap after their underscores. */
+function breakable(s: string): ComponentChildren {
+  if (!s.includes("_")) return s;
+  return s.split("_").flatMap((part, i) => (i ? ["_", <wbr key={i} />, part] : [part]));
 }
 
 export function PerkCard({

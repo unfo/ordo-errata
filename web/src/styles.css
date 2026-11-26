@@ -1308,6 +1308,24 @@ select {
   position: static;
 }
 
+/* Cards never grow past the panel: long game-data values wrap inside them instead. */
+.perk-panel {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.card {
+  min-width: 0;
+}
+
+.card .grouped-changes td.old,
+.card .grouped-changes td.new {
+  white-space: normal;
+}
+
+.card .grouped-changes td.long {
+  min-width: 0;
+}
+
 .pins-head {
   display: flex;
   justify-content: space-between;
