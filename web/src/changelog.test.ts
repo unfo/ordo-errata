@@ -14,6 +14,7 @@ const snap: Snapshot = {
   weapons: read("weapons"),
   names: read("names_index"),
   formerNames: formerNames(read("names_index"), others, read("classes"), read("weapons")),
+  namesByBuild: Object.fromEntries(builds.builds.map((b: string) => [b, readFrom(b, "names_index")])),
 };
 const aliases: Aliases = JSON.parse(readFileSync(new URL("changelogs/aliases.json", root), "utf8"));
 const log = (name: string) => readFileSync(new URL(`changelogs/${name}`, root), "utf8");
@@ -118,6 +119,12 @@ describe("patch 16", () => {
       expect.arrayContaining(["perk:melee_power_fist_artificer_1_2", "perk:melee_combat_knife_artificer_1_2"]),
     );
     expect(keysOf("Rapid Cooling")).toContain("perk:support_plasma_incinerator_mastercrafted_1_1");
+  });
+
+  it("reads names as of the patch: Improved Efficiency is not Marksman's Mandate in 16.0", () => {
+    const keys = keysOf("Improved Efficiency");
+    expect(keys).toContain("perk:PveSoldierReduceAuspexCooldownForTargetArchetype");
+    expect(keys).not.toContain("perk:PveSoldierRestoreChargeForAuspexTargetsQuantity");
   });
 
   it("tolerates spacing differences and ignores change markers", () => {

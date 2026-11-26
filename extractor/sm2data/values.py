@@ -40,7 +40,9 @@ _ENUM = re.compile(r"^[A-Z][A-Z0-9_]+$")
 # Editor-only layout inside behaviour graphs (node positions, group boxes, captions).
 _GRAPH_LAYOUT = {"groups", "captionVar", "pdNodePosX", "pdNodePosY", "hitConditionPropDiagramRootX", "hitConditionPropDiagramRootY"}
 # Lists of identifiers that carry gameplay meaning, e.g. which melee strikes a perk reacts to.
-_ID_LISTS = {"strikeUids", "archetypes", "firearms"}
+_ID_LISTS = {"strikeUids", "archetypes", "firearms", "firearmVersions", "versionsList"}
+# Single identifiers with gameplay meaning (lowercase, so the enum filter would drop them).
+_ID_FIELDS = {"firearmUid"}
 
 
 def flatten(obj: Any, prefix: str = "") -> Iterator[tuple[str, float | int | bool | str]]:
@@ -50,6 +52,9 @@ def flatten(obj: Any, prefix: str = "") -> Iterator[tuple[str, float | int | boo
                 continue
             if k in _ID_LISTS and isinstance(v, list) and all(isinstance(x, str) for x in v):
                 yield (f"{prefix}.{k}" if prefix else k), ", ".join(sorted(v))
+                continue
+            if k in _ID_FIELDS and isinstance(v, str):
+                yield (f"{prefix}.{k}" if prefix else k), v
                 continue
             yield from flatten(v, f"{prefix}.{k}" if prefix else k)
     elif isinstance(obj, list):

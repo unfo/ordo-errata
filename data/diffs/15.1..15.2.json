@@ -140,6 +140,12 @@
     "field": "application.hitCondition.conditions.hitCondition_1.conditions.HitConditionDamageFirearm.firearms",
     "old": null,
     "new": "brifle_bolt_sniper_rifle"
+   },
+   {
+    "kind": "value",
+    "field": "application.hitCondition.conditions.hitCondition_1.conditions.hitCondition_1.versionsList",
+    "old": null,
+    "new": "05"
    }
   ],
   "perkType:FirearmAmmoRestoreAmmoByKillElite": [
@@ -1248,12 +1254,44 @@
     "new": "RESTORE_HEALTH_TRAIL_ON_CAMO_CAST"
    }
   ],
+  "perkType:PveSniperRestoreAmmoForMultikillWithOneShot": [
+   {
+    "kind": "value",
+    "field": "activationTrigger.firearmUid",
+    "old": null,
+    "new": "hwpn_las_fusil"
+   }
+  ],
   "perkType:PveSniperRestorePrimaryAmmoForSecondaryWeaponKill": [
    {
     "kind": "value",
     "field": "activationTrigger.hitCondition.firearms",
     "old": null,
     "new": "hgun_bolt_carbine, hgun_bolt_pistol, hgun_heavy_bolt_pistol, hgun_inferno_pistol, hgun_plasma_pistol, hgun_volkite_pistol"
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.ReceiveAmmo.ownerCondition.condition.conditions.InvertFirearmVersion.condition.firearmCondition.firearmUid",
+    "old": null,
+    "new": "brifle_bolt_sniper_rifle"
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.ReceiveAmmo.ownerCondition.condition.conditions.InvertFirearmVersion.condition.firearmCondition.firearmVersions",
+    "old": null,
+    "new": "05"
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.ReceiveAmmoForNoInventoryFirearm.ownerCondition.condition.conditions.InvertFirearmVersion.condition.firearmCondition.firearmUid",
+    "old": null,
+    "new": "brifle_bolt_sniper_rifle"
+   },
+   {
+    "kind": "value",
+    "field": "application.applications.ReceiveAmmoForNoInventoryFirearm.ownerCondition.condition.conditions.InvertFirearmVersion.condition.firearmCondition.firearmVersions",
+    "old": null,
+    "new": "05"
    }
   ],
   "perkType:PveSoldierBuffSecondaryDamageAfterSwitching": [
@@ -1348,6 +1386,14 @@
     "field": "linked.IfNotLoadoutChangeAttachRefillAmmoToTeam.application.applications.ReceiveAmmoForNoInventoryFirearm.perkApplication.typeOfRefillClip",
     "old": null,
     "new": "IN_CLIP"
+   }
+  ],
+  "perkType:PveSupportRestoreAmmoForMultikillWithOneShot": [
+   {
+    "kind": "value",
+    "field": "activationTrigger.firearmUid",
+    "old": null,
+    "new": "hwpn_support_heavy_meltagun"
    }
   ],
   "perkType:PveTankBannerRisesFromIncapacitation": [

@@ -298,7 +298,7 @@ export function prettyPath(path: string): string {
     return `linked (${name}) · ${prettyPath(`linked.${helper[2]}`).replace(/^linked · /, "")}`;
   }
   // A negated condition ("HitConditionNot": not a Spore Mine) must not lose its NOT when the segment is dropped.
-  const not = path.match(/\.(?:HitCondition|Condition)?Not(?:_\d+)?\./);
+  const not = path.match(/\.(?:(?:HitCondition|Condition)?Not(?:_\d+)?|Invert[A-Za-z0-9_]*)\./);
   if (not) return `NOT · ${prettyPath(path.replace(not[0], "."))}`;
   const parts = path.split(".");
   const mode = parts[0] === "pve" ? "PvE" : parts[0] === "pvp" ? "PvP" : undefined;

@@ -111,6 +111,12 @@ export interface Snapshot {
    * when it replaces a perk in the same slot).
    */
   formerNames: Record<string, NameRef[]>;
+  /**
+   * Each snapshot's own names index, so patch notes can be read with the names that were valid
+   * when they were written (a name can move to another perk: "Improved Efficiency" was the
+   * Tactical column-4 perk in 14.1 and the column-3 perk from 15.0).
+   */
+  namesByBuild?: Record<string, Record<string, NameRef[]>>;
 }
 
 // Every build snapshot is code-split; only the selected one is downloaded.
@@ -133,7 +139,9 @@ export async function loadSnapshot(build: string = latestBuild): Promise<Snapsho
     load<Record<string, NameRef[]>>(build, "names_index"),
     ...builds.filter((b) => b !== build).map((b) => load<Record<string, NameRef[]>>(b, "names_index")),
   ]);
-  return { buildId: build, classes, weapons, names, formerNames: formerNames(names, others, classes, weapons) };
+  const otherBuilds = builds.filter((b) => b !== build);
+  const namesByBuild = Object.fromEntries([[build, names], ...otherBuilds.map((b, i) => [b, others[i]])]);
+  return { buildId: build, classes, weapons, names, formerNames: formerNames(names, others, classes, weapons), namesByBuild };
 }
 
 /** Names from other builds whose entities still exist here but no longer carry that name. */

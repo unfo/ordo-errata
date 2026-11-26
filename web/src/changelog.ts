@@ -318,6 +318,29 @@ function weaponNames(idx: Index): { name: string; refs: NameRef[] }[] {
 
 const NOT_NAMES = /^(standard-issue version and all non range-specialized versions|\d.*|.*%.*)$/i;
 
+/** Names valid in the patch's build and the build before it (undefined when the patch has no snapshot). */
+function eraNames(id: string, snap: Snapshot): Record<string, NameRef[]> | undefined {
+  const ver = id.match(/^(\d+\.\d+)/)?.[1];
+  const all = snap.namesByBuild;
+  if (!ver || !all?.[ver]) return undefined;
+  const order = Object.keys(all).sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
+  const prev = order[order.indexOf(ver) - 1];
+  const out: Record<string, NameRef[]> = {};
+  for (const idx of [all[ver], prev ? all[prev] : {}])
+    for (const [k, refs] of Object.entries(idx)) out[k] = [...(out[k] ?? []), ...refs];
+  return out;
+}
+
+/** Same game entity, ignoring where it sits (perks keep their id when they move). */
+function sameEntity(a: NameRef, b: NameRef): boolean {
+  if (a.kind !== b.kind) return false;
+  if ("perk" in a && "perk" in b) return a.perk === b.perk;
+  if (a.kind === "weaponVariant" && b.kind === "weaponVariant") return a.weapon === b.weapon && a.variant === b.variant;
+  if ("weapon" in a && "weapon" in b) return a.weapon === b.weapon;
+  if (a.kind === "class" && b.kind === "class") return a.class === b.class;
+  return false;
+}
+
 export function resolveChangelog(
   id: string,
   md: string,
@@ -333,6 +356,18 @@ export function resolveChangelog(
   for (const [k, refs] of Object.entries(snap.formerNames ?? {})) {
     const cur = names[k] ?? [];
     names[k] = [...cur, ...refs.filter((r) => !cur.some((c) => JSON.stringify(c) === JSON.stringify(r)))];
+  }
+  // Read the notes with the names of their own patch: a name the patch's build (or the build it
+  // replaced, for "X has been replaced") gives to some entity means that entity, not others that
+  // carried the name in other builds.
+  const era = eraNames(id, snap);
+  if (era) {
+    for (const [k, refs] of Object.entries(names)) {
+      const then = era[k];
+      if (!then) continue;
+      const kept = refs.filter((r) => then.some((t) => sameEntity(r, t)));
+      if (kept.length) names[k] = kept;
+    }
   }
   for (const [k, v] of Object.entries(aliases)) {
     if (!k.startsWith("_")) names[normalizeName(k)] = [...(names[normalizeName(k)] ?? []), ...v];

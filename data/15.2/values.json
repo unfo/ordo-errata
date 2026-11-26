@@ -113,6 +113,7 @@
   "application.hitCondition.conditions.hitCondition.isCheckOnlySpecificFirearm": true,
   "application.hitCondition.conditions.hitCondition_1.conditions.HitConditionDamageFirearm.firearms": "brifle_bolt_sniper_rifle",
   "application.hitCondition.conditions.hitCondition_1.conditions.hitCondition_1.listType": "BLACK",
+  "application.hitCondition.conditions.hitCondition_1.conditions.hitCondition_1.versionsList": "05",
   "application.typeOfRefill": "IN_INVENTORY"
  },
  "perk:FirearmAmmoRestoreAmmoByKillElite": {
@@ -3903,6 +3904,7 @@
  },
  "perk:PveSniperRestoreAmmoForMultikillWithOneShot": {
   "activationController.delayedResetSec": 0,
+  "activationTrigger.firearmUid": "hwpn_las_fusil",
   "application.refundClipsFromInventory": false,
   "application.reloadFullClips": false
  },
@@ -3928,12 +3930,16 @@
   "activationTrigger.hitConditionDisabledPropDiagramNodes.HitConditionIsInventoryAmmoFull.shouldCheckTotalAmmo": true,
   "activationTrigger.hitConditionDisabledPropDiagramNodes.HitConditionIsInventoryAmmoFull_1.clipType": "DEFAULT_CLIP",
   "activationTrigger.isKillOnly": true,
+  "application.applications.ReceiveAmmo.ownerCondition.condition.conditions.InvertFirearmVersion.condition.firearmCondition.firearmUid": "brifle_bolt_sniper_rifle",
+  "application.applications.ReceiveAmmo.ownerCondition.condition.conditions.InvertFirearmVersion.condition.firearmCondition.firearmVersions": "05",
   "application.applications.ReceiveAmmo.ownerCondition.condition.conditions.InvertMaxAmmo.condition.clipToCheckAmmo": "DEFAULT_CLIP",
   "application.applications.ReceiveAmmo.perkApplication.clipType": "DEFAULT_CLIP",
   "application.applications.ReceiveAmmo.perkApplication.refillPercentsClip": 0,
   "application.applications.ReceiveAmmo.perkApplication.refillPercentsInventory": 15,
   "application.applications.ReceiveAmmo.perkApplication.shouldPutClipOvercapInInventory": true,
   "application.applications.ReceiveAmmo.perkApplication.tryPutAmmoInClipWhenInventoryIsFull": true,
+  "application.applications.ReceiveAmmoForNoInventoryFirearm.ownerCondition.condition.conditions.InvertFirearmVersion.condition.firearmCondition.firearmUid": "brifle_bolt_sniper_rifle",
+  "application.applications.ReceiveAmmoForNoInventoryFirearm.ownerCondition.condition.conditions.InvertFirearmVersion.condition.firearmCondition.firearmVersions": "05",
   "application.applications.ReceiveAmmoForNoInventoryFirearm.ownerCondition.condition.conditions.MaxAmmoInventoryIsZero.clipToCheckAmmo": "DEFAULT_CLIP",
   "application.applications.ReceiveAmmoForNoInventoryFirearm.perkApplication.clipType": "DEFAULT_CLIP",
   "application.applications.ReceiveAmmoForNoInventoryFirearm.perkApplication.refillPercentsClip": 15,
@@ -4538,6 +4544,7 @@
  },
  "perk:PveSupportRestoreAmmoForMultikillWithOneShot": {
   "activationController.delayedResetSec": 0,
+  "activationTrigger.firearmUid": "hwpn_support_heavy_meltagun",
   "activationTrigger.minKilledCount": 5,
   "application.refundClipsFromInventory": false,
   "application.reloadFullClips": false

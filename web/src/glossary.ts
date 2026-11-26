@@ -34,6 +34,9 @@ const TERMS: Record<string, string> = {
   shouldDelayTrigger: "waits until the parried enemy is known",
   archetypes: "enemy types",
   firearms: "weapons",
+  firearmUid: "weapon",
+  firearmVersions: "weapon versions",
+  versionsList: "weapon versions",
   isBlacklist: "blacklist (all tiers except listed)",
 };
 
