@@ -255,3 +255,34 @@ describe("helper perk paths", async () => {
     expect(prettyPath("linked.application.healPercent")).toBe("linked · application · heal percent");
   });
 });
+
+describe("condition labels", async () => {
+  const { describeAll } = await import("./diff-view");
+  const item = (field: string) => describeAll([{ kind: "value", field, new: "x" }], "perkType:X")[0];
+  it("keeps the NOT of a negated condition (Versatile Precision 16.0: not a Spore Mine)", () => {
+    expect(item("activationTrigger.hitCondition.conditions.HitConditionNot.condition.archetypes").item).toBe(
+      "NOT · conditions · condition · enemy types",
+    );
+  });
+  it("explains threat-class blacklists", () => {
+    const l = item("activationTrigger.hitCondition.conditions.HitConditionThreatClasses.isBlacklist");
+    expect(l.item).toMatch(/blacklist \(all tiers except listed\)$/);
+    expect(l.note).toMatch(/any enemy counts/);
+  });
+});
+
+describe("moved id lists", async () => {
+  const { describeAll } = await import("./diff-view");
+  it("shows a list that only moved as one row (Versatile Precision 16.0)", () => {
+    const list = "hgun_bolt_carbine, hgun_bolt_pistol";
+    const lines = describeAll(
+      [
+        { kind: "value", field: "activationTrigger.hitCondition.conditions.hitCondition.firearms", new: list },
+        { kind: "value", field: "activationTrigger.hitCondition.firearms", old: list },
+      ],
+      "perkType:X",
+    );
+    expect(lines).toHaveLength(1);
+    expect([lines[0].old, lines[0].new]).toEqual([list, "same (moved into a combined condition)"]);
+  });
+});

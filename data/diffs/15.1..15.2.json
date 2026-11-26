@@ -128,6 +128,28 @@
     }
    }
   ],
+  "perkType:FirearmAmmoRestoreAmmoByHitCount": [
+   {
+    "kind": "value",
+    "field": "application.hitCondition.conditions.hitCondition.firearms",
+    "old": null,
+    "new": "brifle_instigator_bolt_carbine, brifle_stalker_bolt_rifle"
+   },
+   {
+    "kind": "value",
+    "field": "application.hitCondition.conditions.hitCondition_1.conditions.HitConditionDamageFirearm.firearms",
+    "old": null,
+    "new": "brifle_bolt_sniper_rifle"
+   }
+  ],
+  "perkType:FirearmAmmoRestoreAmmoByKillElite": [
+   {
+    "kind": "value",
+    "field": "activationTrigger.hitCondition.conditions.Damage_By_Firearm.firearms",
+    "old": null,
+    "new": "hwpn_support_heavy_meltagun"
+   }
+  ],
   "perkType:FirearmBurningDealMoreDirrectLess": [
    {
     "kind": "value",
@@ -256,6 +278,30 @@
     "field": "linked.static.shouldExistWhenFirearmInactive",
     "old": null,
     "new": true
+   }
+  ],
+  "perkType:FirearmRegenArmorSegmentByRapidKillSecondary": [
+   {
+    "kind": "value",
+    "field": "activationTrigger.triggers.PerkTriggerCondition.condition.condition.conditionTrigger.killCondition.firearms",
+    "old": null,
+    "new": "hgun_bolt_carbine"
+   }
+  ],
+  "perkType:FirearmonlyHeadReturnAmmo": [
+   {
+    "kind": "value",
+    "field": "activationTrigger.hitCondition.conditions.hitCondition_1.firearms",
+    "old": null,
+    "new": "brifle_bolt_sniper_rifle"
+   }
+  ],
+  "perkType:PerkHeroicStalkerBoltRifle": [
+   {
+    "kind": "value",
+    "field": "activationTrigger.hitCondition.conditions.Damage_By_Firearm.firearms",
+    "old": null,
+    "new": "brifle_stalker_bolt_rifle"
    }
   ],
   "perkType:PvEMeleeThunderHammerOneHandedBuffNextAttackByPerfectDodgeOrParry": [
@@ -404,6 +450,14 @@
     "field": "linked.AttachPveBerserkTacticalProwessResetHookCooldownForFinisher.application.shouldRestoreCharges",
     "old": null,
     "new": false
+   }
+  ],
+  "perkType:PveBerserkRestoreAblilityByKillOnDistance": [
+   {
+    "kind": "value",
+    "field": "activationTrigger.hitCondition.conditions.HitConditionDamageFirearm.firearms",
+    "old": null,
+    "new": "none"
    }
   ],
   "perkType:PveEngineerSentryTurretApplyBiggerExplosion": [
@@ -1192,6 +1246,14 @@
     "field": "linked.AttachPveSniperPurificationRestoreContestedHealth.application.flags[0]",
     "old": null,
     "new": "RESTORE_HEALTH_TRAIL_ON_CAMO_CAST"
+   }
+  ],
+  "perkType:PveSniperRestorePrimaryAmmoForSecondaryWeaponKill": [
+   {
+    "kind": "value",
+    "field": "activationTrigger.hitCondition.firearms",
+    "old": null,
+    "new": "hgun_bolt_carbine, hgun_bolt_pistol, hgun_heavy_bolt_pistol, hgun_inferno_pistol, hgun_plasma_pistol, hgun_volkite_pistol"
    }
   ],
   "perkType:PveSoldierBuffSecondaryDamageAfterSwitching": [

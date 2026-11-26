@@ -109,12 +109,14 @@
   "activationController.delayedResetSec": 0,
   "activationTrigger.canTriggerByAutoReload": true,
   "activationTrigger.maxAmmoPercent": 100,
+  "application.hitCondition.conditions.hitCondition.firearms": "brifle_instigator_bolt_carbine, brifle_stalker_bolt_rifle",
   "application.hitCondition.conditions.hitCondition.isCheckOnlySpecificFirearm": true,
   "application.typeOfRefill": "IN_INVENTORY"
  },
  "perk:FirearmAmmoRestoreAmmoByKillElite": {
   "activationController.cooldown.cooldownTime": 30,
   "activationController.delayedResetSec": 0,
+  "activationTrigger.hitCondition.conditions.Damage_By_Firearm.firearms": "hwpn_support_heavy_meltagun",
   "activationTrigger.hitCondition.conditions.Damage_By_Firearm.isCheckOnlySpecificFirearm": true,
   "activationTrigger.hitCondition.conditions.HitConditionNot.condition.conditions.HitConditionIsInventoryAmmoFull.clipType": "DEFAULT_CLIP",
   "activationTrigger.hitCondition.conditions.HitConditionNot.condition.conditions.HitConditionIsInventoryAmmoFull.shouldCheckTotalAmmo": true,
@@ -1104,6 +1106,7 @@
   "activationTrigger.triggers.PerkTriggerCondition.condition.condition.conditionChecker.compareOperator": "SMALLER_OR_EQUAL",
   "activationTrigger.triggers.PerkTriggerCondition.condition.condition.conditionChecker.thresholdToCompare": 99,
   "activationTrigger.triggers.PerkTriggerCondition.condition.condition.conditionTrigger.factor": 10,
+  "activationTrigger.triggers.PerkTriggerCondition.condition.condition.conditionTrigger.killCondition.firearms": "hgun_bolt_carbine",
   "activationTrigger.triggers.PerkTriggerCondition.condition.condition.conditionTrigger.killCondition.isCheckOnlySpecificFirearm": false,
   "activationTrigger.triggers.PerkTriggerCondition.condition.condition.conditionTrigger.resetTimeSec": 12,
   "activationTrigger.triggers.PerkTriggerCondition.condition.condition.conditionTrigger.targetStreak": 10,
@@ -1351,6 +1354,7 @@
  "perk:FirearmonlyHeadReturnAmmo": {
   "activationController.delayedResetSec": 0,
   "activationTrigger.hitCondition.conditions.hitCondition.boneNames[0]": "HEAD",
+  "activationTrigger.hitCondition.conditions.hitCondition_1.firearms": "brifle_bolt_sniper_rifle",
   "activationTrigger.shouldTriggerAfterDealDamage": true,
   "application.clipType": "DEFAULT_CLIP",
   "application.refillPercentsClip": 1,
@@ -1455,6 +1459,7 @@
  "perk:PerkHeroicStalkerBoltRifle": {
   "activationController.cooldown.cooldownTime": 15,
   "activationController.delayedResetSec": 0,
+  "activationTrigger.hitCondition.conditions.Damage_By_Firearm.firearms": "brifle_stalker_bolt_rifle",
   "activationTrigger.hitCondition.conditions.Damage_By_Firearm.isCheckOnlySpecificFirearm": true,
   "activationTrigger.hitCondition.conditions.HitConditionNot.condition.boneNames[0]": "HEAD",
   "activationTrigger.hitsToTrigger": 3,
@@ -1758,6 +1763,7 @@
   "application.applications.GiveGrapplingGunstrikeLoyalist.ownerCondition.condition.teamName": "PLR_LOYALIST",
   "application.applications.GiveGrapplingGunstrikeLoyalist.perkApplication.firearmSlot": "ADDITIONAL",
   "linked.AttachGunstrikeRiposteDebuff.activationController.delayedResetSec": 0,
+  "linked.AttachGunstrikeRiposteDebuff.activationTrigger.hitCondition.conditions.IsGunStrikeFirearm.firearms": "hgun_grappling_gun_strike_hidden",
   "linked.AttachGunstrikeRiposteDebuff.activationTrigger.shouldTriggerAfterDealDamage": true,
   "linked.AttachGunstrikeRiposteDebuff.application.targetProvider.shouldCheckDamageType": false
  },
@@ -1923,7 +1929,9 @@
  },
  "perk:PveBerserkRestoreAblilityByKillOnDistance": {
   "activationController.delayedResetSec": 0,
+  "activationTrigger.hitCondition.conditions.HitConditionDamageFirearm.firearms": "none",
   "activationTrigger.hitCondition.conditions.HitConditionDamageFirearm.isCheckOnlySpecificFirearm": false,
+  "activationTrigger.hitCondition.conditions.HitConditionNot.condition.archetypes": "TyrSporeMine",
   "activationTrigger.hitCondition.conditions.HitConditionThreatClasses.isBlacklist": true,
   "activationTrigger.isKillOnly": true,
   "application.abilitySlot": "ULTIMATE",
@@ -3960,7 +3968,9 @@
  },
  "perk:PveSniperRestorePrimaryAmmoForSecondaryWeaponKill": {
   "activationController.delayedResetSec": 15,
+  "activationTrigger.hitCondition.conditions.HitConditionNot.condition.archetypes": "TyrSporeMine",
   "activationTrigger.hitCondition.conditions.HitConditionThreatClasses.isBlacklist": true,
+  "activationTrigger.hitCondition.conditions.hitCondition.firearms": "hgun_bolt_carbine, hgun_bolt_pistol, hgun_heavy_bolt_pistol, hgun_inferno_pistol, hgun_plasma_pistol, hgun_volkite_pistol",
   "activationTrigger.hitConditionDisabledPropDiagramNodes.HitConditionIsInventoryAmmoFull.clipType": "DEFAULT_CLIP",
   "activationTrigger.hitConditionDisabledPropDiagramNodes.HitConditionIsInventoryAmmoFull.shouldCheckTotalAmmo": true,
   "activationTrigger.hitConditionDisabledPropDiagramNodes.HitConditionIsInventoryAmmoFull_1.clipType": "DEFAULT_CLIP",

@@ -146,8 +146,19 @@ function describeLines(changes: DiffChange[]): Line[] {
     const strip = (x: unknown) => String(x ?? "").replace(/\d+(\.\d+)?/g, "#");
     return c.kind === "field" && c.field === "description" && strip(c.old) === strip(c.new) && changes.some((o) => o.field === "values");
   };
+  // An id list that only moved (e.g. wrapped into a new AND with other conditions) shows as one row.
+  const last = (f: string) => f.split(".").pop()!;
+  const moved = new Set<DiffChange>();
+  for (const gone of changes) {
+    if (gone.kind !== "value" || gone.old == null || gone.new != null || typeof gone.old !== "string" || !gone.old.includes(", ")) continue;
+    const to = changes.find((c) => c.kind === "value" && c.old == null && c.new === gone.old && last(c.field!) === last(gone.field!) && !moved.has(c));
+    if (!to) continue;
+    moved.add(gone).add(to);
+    const item = rowOf({ ...to, old: undefined }, groupOf(to.field!)).item;
+    lines.push({ text: `${item}: unchanged, moved into a combined condition`, mode: changeMode(to), effect: "changed", item, old: String(gone.old), new: "same (moved into a combined condition)" });
+  }
   for (const c of changes) {
-    if (numbersOnly(c) || c.kind === "tooltip") continue; // tooltips are rendered separately
+    if (numbersOnly(c) || c.kind === "tooltip" || moved.has(c)) continue; // tooltips are rendered separately
     const m = c.kind === "value" ? c.field!.match(MODIFIER) : null;
     if (m) {
       const key = `${m[1]}[${m[2]}]`;
@@ -286,6 +297,9 @@ export function prettyPath(path: string): string {
       .replace(/([A-Z]+)([A-Z][a-z])/g, "$1 $2");
     return `linked (${name}) · ${prettyPath(`linked.${helper[2]}`).replace(/^linked · /, "")}`;
   }
+  // A negated condition ("HitConditionNot": not a Spore Mine) must not lose its NOT when the segment is dropped.
+  const not = path.match(/\.(?:HitCondition|Condition)?Not(?:_\d+)?\./);
+  if (not) return `NOT · ${prettyPath(path.replace(not[0], "."))}`;
   const parts = path.split(".");
   const mode = parts[0] === "pve" ? "PvE" : parts[0] === "pvp" ? "PvP" : undefined;
   const rest = mode ? parts.slice(1) : parts;

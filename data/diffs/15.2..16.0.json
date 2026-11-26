@@ -1428,6 +1428,12 @@
   "perkType:FirearmAmmoRestoreAmmoByHitCount": [
    {
     "kind": "value",
+    "field": "application.hitCondition.conditions.hitCondition_1.conditions.HitConditionDamageFirearm.firearms",
+    "old": "brifle_bolt_sniper_rifle",
+    "new": null
+   },
+   {
+    "kind": "value",
     "field": "application.hitCondition.conditions.hitCondition_1.conditions.hitCondition_1.listType",
     "old": "BLACK",
     "new": null
@@ -2046,6 +2052,12 @@
     "field": "linked.AttachGunstrikeRiposteDebuff.activationController.delayedResetSec",
     "old": null,
     "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachGunstrikeRiposteDebuff.activationTrigger.hitCondition.conditions.IsGunStrikeFirearm.firearms",
+    "old": null,
+    "new": "hgun_grappling_gun_strike_hidden"
    },
    {
     "kind": "value",
@@ -2731,6 +2743,12 @@
   "perkType:PveBerserkRestoreAblilityByKillOnDistance": [
    {
     "kind": "value",
+    "field": "activationTrigger.hitCondition.conditions.HitConditionNot.condition.archetypes",
+    "old": null,
+    "new": "TyrSporeMine"
+   },
+   {
+    "kind": "value",
     "field": "activationTrigger.hitCondition.conditions.HitConditionThreatClasses.isBlacklist",
     "old": null,
     "new": true
@@ -3063,9 +3081,27 @@
   "perkType:PveSniperRestorePrimaryAmmoForSecondaryWeaponKill": [
    {
     "kind": "value",
+    "field": "activationTrigger.hitCondition.conditions.HitConditionNot.condition.archetypes",
+    "old": null,
+    "new": "TyrSporeMine"
+   },
+   {
+    "kind": "value",
     "field": "activationTrigger.hitCondition.conditions.HitConditionThreatClasses.isBlacklist",
     "old": null,
     "new": true
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.hitCondition.conditions.hitCondition.firearms",
+    "old": null,
+    "new": "hgun_bolt_carbine, hgun_bolt_pistol, hgun_heavy_bolt_pistol, hgun_inferno_pistol, hgun_plasma_pistol, hgun_volkite_pistol"
+   },
+   {
+    "kind": "value",
+    "field": "activationTrigger.hitCondition.firearms",
+    "old": "hgun_bolt_carbine, hgun_bolt_pistol, hgun_heavy_bolt_pistol, hgun_inferno_pistol, hgun_plasma_pistol, hgun_volkite_pistol",
+    "new": null
    }
   ],
   "perkType:PveSoldierApplyAuspexMarkOnFoeAfterRiposte": [

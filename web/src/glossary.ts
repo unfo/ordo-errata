@@ -32,6 +32,9 @@ const TERMS: Record<string, string> = {
   heavyHitDamage: "stagger damage",
   shotsPerMin: "rate of fire (shots/min)",
   shouldDelayTrigger: "waits until the parried enemy is known",
+  archetypes: "enemy types",
+  firearms: "weapons",
+  isBlacklist: "blacklist (all tiers except listed)",
 };
 
 /**
@@ -42,6 +45,9 @@ const FIELD_NOTES: Record<string, string> = {
   shouldDelayTrigger:
     "Parry trigger setting. The game's editor hint: enable it when the perk targets the last parried attacker. " +
     "Likely makes the effect land on the enemy you just parried instead of missing it (inferred; it holds no delay length).",
+  isBlacklist:
+    "Enemy-tier condition. The game's editor hint: when true, every tier except the listed ones passes. " +
+    "Usually lists Minoris tiers to mean \"Majoris or higher\"; with no tiers listed, any enemy counts.",
 };
 
 /** Explanation for a game-data field path, if we have one. */

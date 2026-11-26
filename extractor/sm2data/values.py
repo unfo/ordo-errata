@@ -40,7 +40,7 @@ _ENUM = re.compile(r"^[A-Z][A-Z0-9_]+$")
 # Editor-only layout inside behaviour graphs (node positions, group boxes, captions).
 _GRAPH_LAYOUT = {"groups", "captionVar", "pdNodePosX", "pdNodePosY", "hitConditionPropDiagramRootX", "hitConditionPropDiagramRootY"}
 # Lists of identifiers that carry gameplay meaning, e.g. which melee strikes a perk reacts to.
-_ID_LISTS = {"strikeUids"}
+_ID_LISTS = {"strikeUids", "archetypes", "firearms"}
 
 
 def flatten(obj: Any, prefix: str = "") -> Iterator[tuple[str, float | int | bool | str]]:
