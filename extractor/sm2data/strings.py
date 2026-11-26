@@ -12,6 +12,7 @@ _LINE = re.compile(r'^(?P<key>[^\t]+)\t+"(?P<val>.*)"\s*$')
 _KEY_OK = re.compile(r"^[A-Za-z0-9_.\-]+$")
 _PLACEHOLDER = re.compile(r"\{STRING(\d*)\}")
 _TAG = re.compile(r"\[(/?)(\w+)\]")
+_ICON_PLACEHOLDER = re.compile(r"\{STRING\d*\}\s*\[(minoris|majoris|extremis|terminus)\]", re.I)
 _OBFUSCATED = re.compile(r"^6d3s9((?:[0-9a-f]{4})+)$")
 
 
@@ -84,6 +85,11 @@ def render_description(template: str, params: list[dict], presence: list[str] | 
     the regular parameters fill the placeholders after them.
     """
     presence = presence or []
+    # Some texts were rewritten without the icons while the data still lists the tiers (Moving Target:
+    # "Restore Ability Charge by {STRING1} after killing ...", presence MAJORIS). Icons are only placed
+    # where the text has them, i.e. a placeholder directly followed by a tier tag.
+    if not _ICON_PLACEHOLDER.search(template):
+        presence = []
     values: dict[int, dict] = {}
     # Enemy-tier icons take the first placeholders ({STRING1}..{STRINGn} for n tiers), values follow:
     # "... by {STRING3} against {STRING1}Majoris- or {STRING2}Extremis-level enemies".

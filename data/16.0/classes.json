@@ -2818,13 +2818,14 @@
            "MAJORIS"
           ],
           "desc": {
-           "text": "Restore Ability Charge by after killing an Enemy with a Ranged Weapon",
+           "text": "Restore Ability Charge by 5% after killing an Enemy with a Ranged Weapon",
            "parts": [
             {
              "t": "Restore Ability Charge by "
             },
             {
-             "enemy": "MAJORIS"
+             "v": "5%",
+             "kind": null
             },
             {
              "t": " after killing an Enemy with a Ranged Weapon"

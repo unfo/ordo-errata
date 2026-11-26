@@ -26,6 +26,15 @@ def test_enemy_presence_takes_string1():
     assert {"tag": "majoris", "t": "Majoris"} in r["parts"]
 
 
+def test_enemy_presence_without_icon_in_text():
+    # 16.0 Moving Target: the text lost its icon but the data still lists MAJORIS.
+    r = render_description(
+        "Restore Ability Charge by {STRING1} after killing an Enemy with a Ranged Weapon", [{"text": "5%"}], ["MAJORIS"]
+    )
+    assert r["text"] == "Restore Ability Charge by 5% after killing an Enemy with a Ranged Weapon"
+    assert not any("enemy" in p for p in r["parts"])
+
+
 def test_missing_param_is_flagged():
     r = render_description("Lasts {STRING2} seconds", [{"text": "5"}])
     assert {"v": "{STRING2}", "missing": True} in r["parts"]

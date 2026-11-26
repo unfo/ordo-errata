@@ -2820,19 +2820,20 @@
            "MAJORIS"
           ],
           "desc": {
-           "text": "Killing an enemy from a distance of more than metres restores Ability Charge by 30",
+           "text": "Killing an enemy from a distance of more than 30 metres restores Ability Charge by 10%",
            "parts": [
             {
              "t": "Killing an enemy from a distance of more than "
             },
             {
-             "enemy": "MAJORIS"
+             "v": "30",
+             "kind": null
             },
             {
              "t": " metres restores Ability Charge by "
             },
             {
-             "v": "30",
+             "v": "10%",
              "kind": null
             }
            ]
