@@ -26719,6 +26719,9 @@
         "row": 1,
         "blockedBy": [
          "melee_power_halberd_relic_2_2"
+        ],
+        "strikes": [
+         "ThrustStrike"
         ]
        },
        {

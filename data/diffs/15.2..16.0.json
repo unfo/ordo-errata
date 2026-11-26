@@ -1864,6 +1864,42 @@
     "field": "application.damagerDesc.type.damages.Spherical.reduceDamageWithDistance",
     "old": false,
     "new": null
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkAoeDamageOnCloseRangeAutoFinisher.activationController.delayedResetSec",
+    "old": null,
+    "new": 0.1
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkAoeDamageOnCloseRangeAutoFinisher.application.damageAmountModifierStack.ownerModifierTypes[0]",
+    "old": null,
+    "new": "SCALE_PERK_DAMAGE_AMOUNT"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkAoeDamageOnCloseRangeAutoFinisher.application.damageAmountModifierStack.ownerModifierTypes[1]",
+    "old": null,
+    "new": "SCALE_PERK_AOE_DAMAGE_AFTER_GRAPNEL_LAUNCHER_FINISHER"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkAoeDamageOnFlightAutoFinisher.activationController.delayedResetSec",
+    "old": null,
+    "new": 0.1
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkAoeDamageOnFlightAutoFinisher.application.damageAmountModifierStack.ownerModifierTypes[0]",
+    "old": null,
+    "new": "SCALE_PERK_DAMAGE_AMOUNT"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkAoeDamageOnFlightAutoFinisher.application.damageAmountModifierStack.ownerModifierTypes[1]",
+    "old": null,
+    "new": "SCALE_PERK_AOE_DAMAGE_AFTER_GRAPNEL_LAUNCHER_FINISHER"
    }
   ],
   "perkType:PveBerserkApplyRevengeOnAbilityHit": [
@@ -2004,6 +2040,24 @@
     "field": "application.applications.GiveGrapplingGunstrikeLoyalist.perkApplication.firearmSlot",
     "old": null,
     "new": "ADDITIONAL"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachGunstrikeRiposteDebuff.activationController.delayedResetSec",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachGunstrikeRiposteDebuff.activationTrigger.shouldTriggerAfterDealDamage",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachGunstrikeRiposteDebuff.application.targetProvider.shouldCheckDamageType",
+    "old": null,
+    "new": false
    }
   ],
   "perkType:PveBerserkIncreaseAbilityDamageAfterKillMajoris": [
@@ -2285,6 +2339,120 @@
     "field": "application.applications.PerkApplicationModifiers.permanentModifiers[ABILITY_TARGET_FINDER_PIORITY_FODDER].type",
     "old": null,
     "new": "ABILITY_TARGET_FINDER_PIORITY_FODDER"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachExposeDamagePerk.activationController.delayedResetSec",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachExposeDamagePerk.activationTrigger.condition.condition.conditionChecker.abilityProvider.shouldCheckUid",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachExposeDamagePerk.activationTrigger.condition.condition.conditionChecker.requiredTag",
+    "old": null,
+    "new": "IS_CHARGED"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachExposeDamagePerk.activationTrigger.condition.condition.conditionTrigger.hitCondition.conditions.HitConditionThreatClasses.threatClasses[0]",
+    "old": null,
+    "new": "ELITE"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachExposeDamagePerk.activationTrigger.condition.condition.conditionTrigger.hitCondition.conditions.HitConditionThreatClasses.threatClasses[1]",
+    "old": null,
+    "new": "SPECIAL"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachExposeDamagePerk.application.dmgInfo.canKill",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachExposeDamagePerk.application.dmgInfo.defaultDamageScale",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachExposeDamagePerk.application.dmgInfo.sideEffects[EXPOSED].type",
+    "old": null,
+    "new": "EXPOSED"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachExposeDamagePerk.application.dmgInfo.sideEffects[EXPOSED].value",
+    "old": null,
+    "new": 100
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachTargetFilteringPerk.activationTrigger.abilityTag",
+    "old": null,
+    "new": "IS_CHARGED"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachTargetFilteringPerk.activationTrigger.shouldTriggerOnTagAdded",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachTargetFilteringPerk.application.permanentModifiers[ABILITY_TARGET_FINDER_PIORITY_BOSS].applyType",
+    "old": null,
+    "new": "UNCAPPABLE_PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachTargetFilteringPerk.application.permanentModifiers[ABILITY_TARGET_FINDER_PIORITY_BOSS].bonus",
+    "old": null,
+    "new": -100
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachTargetFilteringPerk.application.permanentModifiers[ABILITY_TARGET_FINDER_PIORITY_BOSS].type",
+    "old": null,
+    "new": "ABILITY_TARGET_FINDER_PIORITY_BOSS"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachTargetFilteringPerk.application.permanentModifiers[ABILITY_TARGET_FINDER_PIORITY_MINIBOSS].applyType",
+    "old": null,
+    "new": "UNCAPPABLE_PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachTargetFilteringPerk.application.permanentModifiers[ABILITY_TARGET_FINDER_PIORITY_MINIBOSS].bonus",
+    "old": null,
+    "new": -100
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachTargetFilteringPerk.application.permanentModifiers[ABILITY_TARGET_FINDER_PIORITY_MINIBOSS].type",
+    "old": null,
+    "new": "ABILITY_TARGET_FINDER_PIORITY_MINIBOSS"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachTargetFilteringPerk.deactivationTrigger.abilityTag",
+    "old": null,
+    "new": "IS_CHARGED"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachTargetFilteringPerk.deactivationTrigger.shouldTriggerOnTagRemoved",
+    "old": null,
+    "new": true
    }
   ],
   "perkType:PveBerserkIncreaseMeleeDamage": [
@@ -2620,6 +2788,60 @@
    }
   ],
   "perkType:PveBerserkRestoreHPbyFinisherTeam": [
+   {
+    "kind": "value",
+    "field": "linked.AttachRestoreHPbyFinisherTeamExtremis.activationController.delayedResetSec",
+    "old": null,
+    "new": 0.1
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachRestoreHPbyFinisherTeamExtremis.activationTrigger.hitCondition.conditions.HitConditionThreatClasses.threatClasses[0]",
+    "old": null,
+    "new": "SPECIAL"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachRestoreHPbyFinisherTeamExtremis.activationTrigger.isKillOnly",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachRestoreHPbyFinisherTeamExtremis.application.healPercent",
+    "old": null,
+    "new": 30
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachRestoreHPbyFinisherTeamTerminus.activationController.delayedResetSec",
+    "old": null,
+    "new": 0.1
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachRestoreHPbyFinisherTeamTerminus.activationTrigger.hitCondition.conditions.HitConditionThreatClasses.threatClasses[0]",
+    "old": null,
+    "new": "MINIBOSS"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachRestoreHPbyFinisherTeamTerminus.activationTrigger.hitCondition.conditions.HitConditionThreatClasses.threatClasses[1]",
+    "old": null,
+    "new": "BOSS"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachRestoreHPbyFinisherTeamTerminus.activationTrigger.isKillOnly",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachRestoreHPbyFinisherTeamTerminus.application.healPercent",
+    "old": null,
+    "new": 30
+   },
    {
     "kind": "value",
     "field": "linked.activationController.delayedResetSec",

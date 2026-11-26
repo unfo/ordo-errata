@@ -275,6 +275,17 @@ function splinePoint(what: string, i: number): string {
 
 /** "pve.cartridgeDescriptions.bolts.shotCreatorSettings.damage" -> "PvE · bolts · damage" */
 export function prettyPath(path: string): string {
+  // Values of a helper perk attached from a composite: "linked.<application name>.…". Name the helper so
+  // sibling helpers (Unmatched Zeal 16.0: one per enemy tier) stay distinguishable.
+  const helper = path.match(/^linked\.([A-Z][A-Za-z0-9_]*)\.(.+)$/);
+  if (helper) {
+    const name = helper[1]
+      .replace(/^Attach(?=[A-Z])/, "")
+      .replace(/([A-Z])by(?=[A-Z])/g, "$1 By") // "HPbyFinisher"
+      .replace(/([a-z0-9])([A-Z])/g, "$1 $2")
+      .replace(/([A-Z]+)([A-Z][a-z])/g, "$1 $2");
+    return `linked (${name}) · ${prettyPath(`linked.${helper[2]}`).replace(/^linked · /, "")}`;
+  }
   const parts = path.split(".");
   const mode = parts[0] === "pve" ? "PvE" : parts[0] === "pvp" ? "PvP" : undefined;
   const rest = mode ? parts.slice(1) : parts;

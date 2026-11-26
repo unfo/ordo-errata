@@ -208,7 +208,11 @@
   "application.applications.AddModifierScaleDamageAmount.modifierDescriptionsPerSlot.HEAVY.__value[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].type": "SCALE_DAMAGE_AMOUNT_FROM_FIREARM",
   "application.applications.AddModifierScaleDamageAmount.modifierDescriptionsPerSlot.PRIMARY.__value[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].applyType": "PERCENT_SUM",
   "application.applications.AddModifierScaleDamageAmount.modifierDescriptionsPerSlot.PRIMARY.__value[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].bonus": -50,
-  "application.applications.AddModifierScaleDamageAmount.modifierDescriptionsPerSlot.PRIMARY.__value[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].type": "SCALE_DAMAGE_AMOUNT_FROM_FIREARM"
+  "application.applications.AddModifierScaleDamageAmount.modifierDescriptionsPerSlot.PRIMARY.__value[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].type": "SCALE_DAMAGE_AMOUNT_FROM_FIREARM",
+  "linked.AttachPerkBurningStatusIncrease.activationController.delayedResetSec": 0,
+  "linked.AttachPerkBurningStatusIncrease.activationTrigger.hitCondition.conditions.HitConditionDamageSideEffect.sideEffectType": "BURNING",
+  "linked.AttachPerkBurningStatusIncrease.activationTrigger.hitCondition.conditions.hitCondition_1.isCheckOnlySpecificFirearm": false,
+  "linked.AttachPerkBurningStatusIncrease.activationTrigger.shouldTriggerAfterDealDamage": true
  },
  "perk:FirearmBurningRestoreArmour": {
   "activationController.delayedResetSec": 30,
@@ -495,6 +499,23 @@
   "deactivationTrigger.thresholdType": "BY_BLINK_PERCENT"
  },
  "perk:FirearmDamageIncreaseDamageOneShotSecondary": {
+  "linked.dynamic.activationTrigger.anyFirearmCategory": true,
+  "linked.dynamic.activationTrigger.anyFirearmSlot": false,
+  "linked.dynamic.activationTrigger.availableFirearmSlot": "SECONDARY",
+  "linked.dynamic.activationTrigger.needTriggerOnAttachFirearm": true,
+  "linked.dynamic.application.applications.PerkApplicationModifiers.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].applyType": "PERCENT_SUM",
+  "linked.dynamic.application.applications.PerkApplicationModifiers.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].bonus": 50,
+  "linked.dynamic.application.applications.PerkApplicationModifiers.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].type": "SCALE_DAMAGE_AMOUNT_FROM_FIREARM",
+  "linked.dynamic.deactivationTrigger.anyFirearmCategory": true,
+  "linked.dynamic.deactivationTrigger.anyFirearmSlot": false,
+  "linked.dynamic.deactivationTrigger.availableFirearmSlot": "SECONDARY",
+  "linked.dynamic.deactivationTrigger.needTriggerOnDetachFirearm": true,
+  "linked.dynamic.shouldExistWhenFirearmInactive": true,
+  "linked.static.application.applications.SetClipToMax.firearmSlot": "SECONDARY",
+  "linked.static.application.applications.modifierClipSize.permanentModifiers[MAX_AMMO_PER_CLIP_SECONDARY].applyType": "PERCENT_SUM",
+  "linked.static.application.applications.modifierClipSize.permanentModifiers[MAX_AMMO_PER_CLIP_SECONDARY].bonus": -99,
+  "linked.static.application.applications.modifierClipSize.permanentModifiers[MAX_AMMO_PER_CLIP_SECONDARY].type": "MAX_AMMO_PER_CLIP_SECONDARY",
+  "linked.static.shouldExistWhenFirearmInactive": true,
   "shouldExistWhenFirearmInactive": true
  },
  "perk:FirearmDamageIncreaseDamageReloadOnLowAmmo": {
@@ -1680,6 +1701,14 @@
   "application.permanentModifiers[0].applyType": "PERCENT_SUM",
   "application.permanentModifiers[0].bonus": 15
  },
+ "perk:PveBerserkAoeDamageOnAutoFinisher": {
+  "linked.AttachPerkAoeDamageOnCloseRangeAutoFinisher.activationController.delayedResetSec": 0.1,
+  "linked.AttachPerkAoeDamageOnCloseRangeAutoFinisher.application.damageAmountModifierStack.ownerModifierTypes[0]": "SCALE_PERK_DAMAGE_AMOUNT",
+  "linked.AttachPerkAoeDamageOnCloseRangeAutoFinisher.application.damageAmountModifierStack.ownerModifierTypes[1]": "SCALE_PERK_AOE_DAMAGE_AFTER_GRAPNEL_LAUNCHER_FINISHER",
+  "linked.AttachPerkAoeDamageOnFlightAutoFinisher.activationController.delayedResetSec": 0.1,
+  "linked.AttachPerkAoeDamageOnFlightAutoFinisher.application.damageAmountModifierStack.ownerModifierTypes[0]": "SCALE_PERK_DAMAGE_AMOUNT",
+  "linked.AttachPerkAoeDamageOnFlightAutoFinisher.application.damageAmountModifierStack.ownerModifierTypes[1]": "SCALE_PERK_AOE_DAMAGE_AFTER_GRAPNEL_LAUNCHER_FINISHER"
+ },
  "perk:PveBerserkApplyRevengeOnAbilityHit": {
   "activationController.delayedResetSec": 0
  },
@@ -1727,7 +1756,10 @@
   "application.applications.GiveGrapplingGunstrikeChaos.ownerCondition.condition.logicOperator": "OR",
   "application.applications.GiveGrapplingGunstrikeChaos.perkApplication.firearmSlot": "ADDITIONAL",
   "application.applications.GiveGrapplingGunstrikeLoyalist.ownerCondition.condition.teamName": "PLR_LOYALIST",
-  "application.applications.GiveGrapplingGunstrikeLoyalist.perkApplication.firearmSlot": "ADDITIONAL"
+  "application.applications.GiveGrapplingGunstrikeLoyalist.perkApplication.firearmSlot": "ADDITIONAL",
+  "linked.AttachGunstrikeRiposteDebuff.activationController.delayedResetSec": 0,
+  "linked.AttachGunstrikeRiposteDebuff.activationTrigger.shouldTriggerAfterDealDamage": true,
+  "linked.AttachGunstrikeRiposteDebuff.application.targetProvider.shouldCheckDamageType": false
  },
  "perk:PveBerserkIncreaseAbilityDamageAfterKillMajoris": {
   "activationController.cooldown.cooldownTime": 10,
@@ -1773,7 +1805,26 @@
   "application.applications.PerkApplicationModifiers.permanentModifiers[ABILITY_TARGET_FINDER_PIORITY_COMMON].type": "ABILITY_TARGET_FINDER_PIORITY_COMMON",
   "application.applications.PerkApplicationModifiers.permanentModifiers[ABILITY_TARGET_FINDER_PIORITY_FODDER].applyType": "UNCAPPABLE_PERCENT_MULT",
   "application.applications.PerkApplicationModifiers.permanentModifiers[ABILITY_TARGET_FINDER_PIORITY_FODDER].bonus": -100,
-  "application.applications.PerkApplicationModifiers.permanentModifiers[ABILITY_TARGET_FINDER_PIORITY_FODDER].type": "ABILITY_TARGET_FINDER_PIORITY_FODDER"
+  "application.applications.PerkApplicationModifiers.permanentModifiers[ABILITY_TARGET_FINDER_PIORITY_FODDER].type": "ABILITY_TARGET_FINDER_PIORITY_FODDER",
+  "linked.AttachExposeDamagePerk.activationController.delayedResetSec": 0,
+  "linked.AttachExposeDamagePerk.activationTrigger.condition.condition.conditionChecker.abilityProvider.shouldCheckUid": true,
+  "linked.AttachExposeDamagePerk.activationTrigger.condition.condition.conditionChecker.requiredTag": "IS_CHARGED",
+  "linked.AttachExposeDamagePerk.activationTrigger.condition.condition.conditionTrigger.hitCondition.conditions.HitConditionThreatClasses.threatClasses[0]": "ELITE",
+  "linked.AttachExposeDamagePerk.activationTrigger.condition.condition.conditionTrigger.hitCondition.conditions.HitConditionThreatClasses.threatClasses[1]": "SPECIAL",
+  "linked.AttachExposeDamagePerk.application.dmgInfo.canKill": false,
+  "linked.AttachExposeDamagePerk.application.dmgInfo.defaultDamageScale": 0,
+  "linked.AttachExposeDamagePerk.application.dmgInfo.sideEffects[EXPOSED].type": "EXPOSED",
+  "linked.AttachExposeDamagePerk.application.dmgInfo.sideEffects[EXPOSED].value": 100,
+  "linked.AttachTargetFilteringPerk.activationTrigger.abilityTag": "IS_CHARGED",
+  "linked.AttachTargetFilteringPerk.activationTrigger.shouldTriggerOnTagAdded": true,
+  "linked.AttachTargetFilteringPerk.application.permanentModifiers[ABILITY_TARGET_FINDER_PIORITY_BOSS].applyType": "UNCAPPABLE_PERCENT_MULT",
+  "linked.AttachTargetFilteringPerk.application.permanentModifiers[ABILITY_TARGET_FINDER_PIORITY_BOSS].bonus": -100,
+  "linked.AttachTargetFilteringPerk.application.permanentModifiers[ABILITY_TARGET_FINDER_PIORITY_BOSS].type": "ABILITY_TARGET_FINDER_PIORITY_BOSS",
+  "linked.AttachTargetFilteringPerk.application.permanentModifiers[ABILITY_TARGET_FINDER_PIORITY_MINIBOSS].applyType": "UNCAPPABLE_PERCENT_MULT",
+  "linked.AttachTargetFilteringPerk.application.permanentModifiers[ABILITY_TARGET_FINDER_PIORITY_MINIBOSS].bonus": -100,
+  "linked.AttachTargetFilteringPerk.application.permanentModifiers[ABILITY_TARGET_FINDER_PIORITY_MINIBOSS].type": "ABILITY_TARGET_FINDER_PIORITY_MINIBOSS",
+  "linked.AttachTargetFilteringPerk.deactivationTrigger.abilityTag": "IS_CHARGED",
+  "linked.AttachTargetFilteringPerk.deactivationTrigger.shouldTriggerOnTagRemoved": true
  },
  "perk:PveBerserkIncreaseHealthTrailRestoring": {
   "application.permanentModifiers[HEALTH_TRAIL_RESTORING_MELEE_ABSOLUTE].applyType": "PERCENT_SUM",
@@ -1862,6 +1913,14 @@
   "application.permanentModifiers[HEALTH_ONLY_DAMAGE_SENSITIVITY].bonus": -25,
   "application.permanentModifiers[HEALTH_ONLY_DAMAGE_SENSITIVITY].type": "HEALTH_ONLY_DAMAGE_SENSITIVITY"
  },
+ "perk:PveBerserkResetHookCooldownForFinisher": {
+  "linked.AttachPveBerserkTacticalProwessEnableHookLowHealthFinisher.application.flags[0]": "HOOK_FINISHER_ON_LOW_HEALTH",
+  "linked.AttachPveBerserkTacticalProwessResetHookCooldownForFinisher.activationController.delayedResetSec": 0,
+  "linked.AttachPveBerserkTacticalProwessResetHookCooldownForFinisher.application.abilitySlot": "ULTIMATE",
+  "linked.AttachPveBerserkTacticalProwessResetHookCooldownForFinisher.application.chargesToRestore": 1,
+  "linked.AttachPveBerserkTacticalProwessResetHookCooldownForFinisher.application.shouldCalculatePercentByCharge": true,
+  "linked.AttachPveBerserkTacticalProwessResetHookCooldownForFinisher.application.shouldRestoreCharges": false
+ },
  "perk:PveBerserkRestoreAblilityByKillOnDistance": {
   "activationController.delayedResetSec": 0,
   "activationTrigger.hitCondition.conditions.HitConditionDamageFirearm.isCheckOnlySpecificFirearm": false,
@@ -1902,6 +1961,17 @@
   "application.abilitySlot": "ROUTINE",
   "application.chargesToRestore": 1,
   "application.shouldRestoreCharges": true
+ },
+ "perk:PveBerserkRestoreHPbyFinisherTeam": {
+  "linked.AttachRestoreHPbyFinisherTeamExtremis.activationController.delayedResetSec": 0.1,
+  "linked.AttachRestoreHPbyFinisherTeamExtremis.activationTrigger.hitCondition.conditions.HitConditionThreatClasses.threatClasses[0]": "SPECIAL",
+  "linked.AttachRestoreHPbyFinisherTeamExtremis.activationTrigger.isKillOnly": true,
+  "linked.AttachRestoreHPbyFinisherTeamExtremis.application.healPercent": 30,
+  "linked.AttachRestoreHPbyFinisherTeamTerminus.activationController.delayedResetSec": 0.1,
+  "linked.AttachRestoreHPbyFinisherTeamTerminus.activationTrigger.hitCondition.conditions.HitConditionThreatClasses.threatClasses[0]": "MINIBOSS",
+  "linked.AttachRestoreHPbyFinisherTeamTerminus.activationTrigger.hitCondition.conditions.HitConditionThreatClasses.threatClasses[1]": "BOSS",
+  "linked.AttachRestoreHPbyFinisherTeamTerminus.activationTrigger.isKillOnly": true,
+  "linked.AttachRestoreHPbyFinisherTeamTerminus.application.healPercent": 30
  },
  "perk:PveBerserkUnstoppableAfterRiposteAndPerfectDodge": {
   "activationController.delayedResetSec": 10,
@@ -2040,6 +2110,35 @@
   "deactivationTrigger.isTriggerOnLeftSmart": true,
   "deactivationTrigger.needEntryPointOwnerTagCheck": false
  },
+ "perk:PveEngineerSentryTurretApplyBiggerExplosion": {
+  "linked.ChaosHM.application.permanentModifiers[SCALE_DAMAGE_RADIUS_FROM_ABILITY_GEAR].applyType": "PERCENT_SUM",
+  "linked.ChaosHM.application.permanentModifiers[SCALE_DAMAGE_RADIUS_FROM_ABILITY_GEAR].bonus": 20,
+  "linked.ChaosHM.application.permanentModifiers[SCALE_DAMAGE_RADIUS_FROM_ABILITY_GEAR].type": "SCALE_DAMAGE_RADIUS_FROM_ABILITY_GEAR",
+  "linked.ChaosHM.application.permanentModifiers[SCALE_PERK_TURRET_EXPLOSION].applyType": "PERCENT_MULT",
+  "linked.ChaosHM.application.permanentModifiers[SCALE_PERK_TURRET_EXPLOSION].bonus": 1000,
+  "linked.ChaosHM.application.permanentModifiers[SCALE_PERK_TURRET_EXPLOSION].type": "SCALE_PERK_TURRET_EXPLOSION"
+ },
+ "perk:PveEngineerSentryTurretPowerUp": {
+  "linked.ChaosHM.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].applyType": "PERCENT_MULT",
+  "linked.ChaosHM.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].bonus": 30,
+  "linked.ChaosHM.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].type": "SCALE_DAMAGE_AMOUNT_FROM_FIREARM",
+  "linked.ChaosHM.application.permanentModifiers[TARANTULA_MAX_ENERGY].applyType": "PERCENT_MULT",
+  "linked.ChaosHM.application.permanentModifiers[TARANTULA_MAX_ENERGY].bonus": 50,
+  "linked.ChaosHM.application.permanentModifiers[TARANTULA_MAX_ENERGY].type": "TARANTULA_MAX_ENERGY"
+ },
+ "perk:PveEngineerSentryTurretTeamBuff": {
+  "linked.ChaosHM.application.period": 0.2,
+  "linked.ChaosHM.application.permanentModifiers[DAMAGE_SENSITIVITY].applyType": "PERCENT_SUM",
+  "linked.ChaosHM.application.permanentModifiers[DAMAGE_SENSITIVITY].bonus": -30,
+  "linked.ChaosHM.application.permanentModifiers[DAMAGE_SENSITIVITY].type": "DAMAGE_SENSITIVITY",
+  "linked.ChaosHM.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].applyType": "PERCENT_SUM",
+  "linked.ChaosHM.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].bonus": 20,
+  "linked.ChaosHM.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].type": "SCALE_DAMAGE_AMOUNT_FROM_FIREARM",
+  "linked.ChaosHM.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].applyType": "PERCENT_SUM",
+  "linked.ChaosHM.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].bonus": 20,
+  "linked.ChaosHM.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].type": "SCALE_DAMAGE_AMOUNT_FROM_MELEE",
+  "linked.ChaosHM.application.radius": 15
+ },
  "perk:PveEngineerServoArmItem": {
   "activationTrigger.condition.condition.teamName": "PLR_LOYALIST",
   "application.inventoryItemUnit.inventoryItemAmount": 1
@@ -2158,6 +2257,15 @@
   "application.applications.PerkApplicationModifiers.permanentModifiers[SCALE_FIREARM_ABILITY_DAMAGE_IF_TARGET_FURTHER_THAN_20_M].bonus": 20,
   "application.applications.PerkApplicationModifiers.permanentModifiers[SCALE_FIREARM_ABILITY_DAMAGE_IF_TARGET_FURTHER_THAN_20_M].type": "SCALE_FIREARM_ABILITY_DAMAGE_IF_TARGET_FURTHER_THAN_20_M"
  },
+ "perk:PveEngineerShoulderGunRegenNearSentry": {
+  "linked.ChaosHM.activationTrigger.condition.condition.characterType": "MARINE_ENGINEER",
+  "linked.ChaosHM.activationTrigger.condition.condition.selector": "ALIVE_ONLY",
+  "linked.ChaosHM.application.period": 0.2,
+  "linked.ChaosHM.application.permanentModifiers[ABILITY_ULTIMATE_REGENERATION].applyType": "PERCENT_SUM",
+  "linked.ChaosHM.application.permanentModifiers[ABILITY_ULTIMATE_REGENERATION].bonus": 25,
+  "linked.ChaosHM.application.permanentModifiers[ABILITY_ULTIMATE_REGENERATION].type": "ABILITY_ULTIMATE_REGENERATION",
+  "linked.ChaosHM.application.radius": 15
+ },
  "perk:PveEngineerShoulderGunStabilityWhileActive": {
   "activationController.delayedResetSec": -1,
   "activationTrigger.triggers.Bolter.shouldTriggerOnTagAdded": true,
@@ -2196,6 +2304,16 @@
  },
  "perk:PveEngineerTeamExtraEquipment": {
   "application.applications.IfNotLoadoutChangeRestoreEquipment.ownerConditionOnTeamPerkAttach.condition.condition.durationSec": 1,
+  "linked.AttachMoreMaxChargesToTeam.application.applications.ChangeRoutineChargesByModifier.permanentModifiers[ABILITY_ROUTINE_CHARGES_ON_FIRST_PICKUP].bonus": 1,
+  "linked.AttachMoreMaxChargesToTeam.application.applications.ChangeRoutineChargesByModifier.permanentModifiers[ABILITY_ROUTINE_CHARGES_ON_FIRST_PICKUP].type": "ABILITY_ROUTINE_CHARGES_ON_FIRST_PICKUP",
+  "linked.AttachMoreMaxChargesToTeam.application.applications.ChangeRoutineChargesByModifier.permanentModifiers[ABILITY_ROUTINE_MAX_CHARGES].bonus": 1,
+  "linked.AttachMoreMaxChargesToTeam.application.applications.ChangeRoutineChargesByModifier.permanentModifiers[ABILITY_ROUTINE_MAX_CHARGES].type": "ABILITY_ROUTINE_MAX_CHARGES",
+  "linked.IfNotLoadoutChangeRestoreEquipment.application.ownerCondition.condition.condition.abilityProvider.countOfUidsToCheck": "MULTIPLE",
+  "linked.IfNotLoadoutChangeRestoreEquipment.application.ownerCondition.condition.condition.abilityProvider.shouldCheckUid": true,
+  "linked.IfNotLoadoutChangeRestoreEquipment.application.perkApplication.abilitySlot": "ROUTINE",
+  "linked.IfNotLoadoutChangeRestoreEquipment.application.perkApplication.canRestoreWhenAbilityActive": true,
+  "linked.IfNotLoadoutChangeRestoreEquipment.application.perkApplication.chargesToRestore": 1,
+  "linked.IfNotLoadoutChangeRestoreEquipment.application.perkApplication.shouldRestoreCharges": true,
   "perkVisualizationType": "DEFAULT"
  },
  "perk:PveMeleeChainswordAdditionalStomp": {
@@ -2627,7 +2745,18 @@
   "application.flags[0]": "POWER_AXE_WHIRLWIND_CHAIN"
  },
  "perk:PveMeleePowerAxeWiderBackstepWave": {
-  "application.applications.PerkApplicationFlags.flags[0]": "MELEE_BACKSTEP_EXTRA_DAMAGE_OVERRIDE"
+  "application.applications.PerkApplicationFlags.flags[0]": "MELEE_BACKSTEP_EXTRA_DAMAGE_OVERRIDE",
+  "linked.MoreTargetsPerk.activationTrigger.meleeStrikeWeaponType": "POWERAXE",
+  "linked.MoreTargetsPerk.activationTrigger.shouldCheckWeaponType": true,
+  "linked.MoreTargetsPerk.activationTrigger.shouldTriggerOnStarted": true,
+  "linked.MoreTargetsPerk.activationTrigger.strikeUids": "PowerBackstep",
+  "linked.MoreTargetsPerk.application.permanentModifiers[MELEE_MAX_DAMAGE_ACTORS_COUNT].applyType": "PERCENT_MULT",
+  "linked.MoreTargetsPerk.application.permanentModifiers[MELEE_MAX_DAMAGE_ACTORS_COUNT].bonus": 100,
+  "linked.MoreTargetsPerk.application.permanentModifiers[MELEE_MAX_DAMAGE_ACTORS_COUNT].type": "MELEE_MAX_DAMAGE_ACTORS_COUNT",
+  "linked.MoreTargetsPerk.deactivationTrigger.meleeStrikeWeaponType": "POWERAXE",
+  "linked.MoreTargetsPerk.deactivationTrigger.shouldCheckWeaponType": true,
+  "linked.MoreTargetsPerk.deactivationTrigger.shouldTriggerOnStopped": true,
+  "linked.MoreTargetsPerk.deactivationTrigger.strikeUids": "PowerBackstep"
  },
  "perk:PveMeleePowerFistBackfistToPerformAdditional": {
   "application.flags[0]": "FIST_NEW_STRIKE",
@@ -2865,6 +2994,23 @@
  "perk:PveMeleePowerHalberdRelicDoubleBlast": {
   "application.flags[0]": "MELEE_HALBERD_DOUBLE_POWER_BLAST",
   "perkVisualizationType": "MELEE_BOOST"
+ },
+ "perk:PveMeleePowerHalberdRelicExplosiveLunge": {
+  "linked.AttachExplosiveLunge.activationController.cooldown.cooldownTime": 15,
+  "linked.AttachExplosiveLunge.activationController.delayedResetSec": 15,
+  "linked.AttachExplosiveLunge.activationTrigger.hitCondition.conditions.HitConditionMeleeStrike.strikeUids": "ThrustStrike",
+  "linked.AttachExplosiveLunge.application.actorDesc.type.deploymentSec": 5,
+  "linked.AttachExplosiveLunge.application.actorDesc.type.properties.prop_blueprints.blueprints.Deployment.nodes.SubscribeOnEquipmentUserChanged.subscribeOnInitRef.def": true,
+  "linked.AttachExplosiveLunge.application.damageAmountModifierStack.ownerModifierTypes[0]": "SCALE_DAMAGE_AMOUNT_FROM_MELEE",
+  "linked.AttachExplosiveLunge.application.shouldTerminateOnDisable": false,
+  "linked.AttachExplosiveLunge.application.spawnOffset.z": 6,
+  "linked.AttachExplosiveLungeDamage.activationController.cooldown.cooldownTime": 15,
+  "linked.AttachExplosiveLungeDamage.activationController.delayedResetSec": -1,
+  "linked.AttachExplosiveLungeDamage.activationTrigger.hitCondition.conditions.HitConditionMeleeStrike.strikeUids": "ThrustStrike",
+  "linked.AttachExplosiveLungeDamage.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].applyType": "PERCENT_SUM",
+  "linked.AttachExplosiveLungeDamage.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].bonus": 40,
+  "linked.AttachExplosiveLungeDamage.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].type": "SCALE_DAMAGE_AMOUNT_FROM_MELEE",
+  "linked.AttachExplosiveLungeDamage.perkVisualizationType": "MELEE_BOOST"
  },
  "perk:PveMeleePowerHalberdRelicFastBlast": {
   "activationController.shouldIgnoreActivationTriggerIfActive": true,
@@ -3308,7 +3454,13 @@
  "perk:PveRaiderIncreaseChargeTimeAndMaxChargedGroundPoundDamage": {
   "application.applications.PerkApplicationModifiers.permanentModifiers[ABILITY_JETPACK_GROUND_POUND_MAX_CHARGE_TIME].applyType": "PERCENT_SUM",
   "application.applications.PerkApplicationModifiers.permanentModifiers[ABILITY_JETPACK_GROUND_POUND_MAX_CHARGE_TIME].bonus": 25,
-  "application.applications.PerkApplicationModifiers.permanentModifiers[ABILITY_JETPACK_GROUND_POUND_MAX_CHARGE_TIME].type": "ABILITY_JETPACK_GROUND_POUND_MAX_CHARGE_TIME"
+  "application.applications.PerkApplicationModifiers.permanentModifiers[ABILITY_JETPACK_GROUND_POUND_MAX_CHARGE_TIME].type": "ABILITY_JETPACK_GROUND_POUND_MAX_CHARGE_TIME",
+  "linked.AttachPerk.activationController.delayedResetSec": 5,
+  "linked.AttachPerk.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE_GROUND_POUND].applyType": "PERCENT_SUM",
+  "linked.AttachPerk.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE_GROUND_POUND].bonus": 20,
+  "linked.AttachPerk.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE_GROUND_POUND].type": "SCALE_DAMAGE_AMOUNT_FROM_MELEE_GROUND_POUND",
+  "linked.AttachPerk.deactivationTrigger.shouldTriggerOnStopped": true,
+  "linked.AttachPerk.deactivationTrigger.strikeUids": "JetpackAir1, JetpackLand1, JetpackLand1Charged"
  },
  "perk:PveRaiderIncreaseDamageAfterPerfectJumpPackDodge": {
   "activationController.delayedResetSec": 10,
@@ -3327,7 +3479,43 @@
  "perk:PveRaiderIncreaseDashAttackDamage": {
   "application.applications.PerkApplicationModifiers.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE_DASH].applyType": "PERCENT_SUM",
   "application.applications.PerkApplicationModifiers.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE_DASH].bonus": 100,
-  "application.applications.PerkApplicationModifiers.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE_DASH].type": "SCALE_DAMAGE_AMOUNT_FROM_MELEE_DASH"
+  "application.applications.PerkApplicationModifiers.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE_DASH].type": "SCALE_DAMAGE_AMOUNT_FROM_MELEE_DASH",
+  "linked.AttachPerk.activationController.delayedResetSec": 5,
+  "linked.AttachPerk.activationTrigger.hitCondition.strikeUids": "DashSprintOverhead, LightDashLeft, LightDashLeft, LightDashLeftCharged, LightLongDash, LongDashAttack, LongDashAttackCharged, PerkOverheadStrike, PowerDashSlash, PowerLongDashSlash, SpeedDashSlash, SpeedLongDashSlash, ThunderHammerLightDash, ThunderHammerLongDashAttack",
+  "linked.AttachPerk.application.damageAmountModifierStack.ownerModifierTypes[0]": "SCALE_PERK_DASH_BASH_AOE",
+  "linked.AttachPerk.application.damagerDesc.type.damageInfoDefault.defaultDamageScale": 12,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.DMGDSP_ST_IGNORE_SENDER": true,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.DMGDSP_ST_IGNORE_SHOOTER": true,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.amount": 1,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.bipedCharCheck": "DMGBCC_INCLUDE_ONLY",
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.checkForObstacles": true,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[0]": 0,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[1]": 1,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[2]": 0.66,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[3]": 1,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[4]": 1,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[5]": 0.5,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.isBoneSelectionEnabled": false,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.isCheckMeleeCollider": true,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[0]": 0,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[1]": 0,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[2]": 1,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[3]": 0.1,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[4]": 2,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[5]": 0.5,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[6]": 3,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[7]": 1,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[8]": 4,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[9]": 1,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.use": true,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.useOwnerPos": true,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectSettings.originElevation": 0.5,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.radius": 7,
+  "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.reduceDamageWithDistance": false,
+  "linked.AttachPerk.application.excludeLayers.layers[0]": 8,
+  "linked.AttachPerk.application.excludeLayers.layers[1]": 10,
+  "linked.AttachPerk.application.excludeLayers.layers[2]": 9,
+  "linked.AttachPerk.application.excludeLayers.layers[3]": 11
  },
  "perk:PveRaiderIncreaseGroundpoundAttack": {
   "application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE_GROUND_POUND].applyType": "PERCENT_SUM",
@@ -3728,6 +3916,27 @@
   "linked.application.permanentModifiers[SCALE_FIREARM_DAMAGE_TO_SPECIAL].applyType": "PERCENT_SUM",
   "linked.application.permanentModifiers[SCALE_FIREARM_DAMAGE_TO_SPECIAL].bonus": 15,
   "linked.application.permanentModifiers[SCALE_FIREARM_DAMAGE_TO_SPECIAL].type": "SCALE_FIREARM_DAMAGE_TO_SPECIAL"
+ },
+ "perk:PveSniperReloadingFirearmForFinisher": {
+  "linked.AttachIncreaseMovementSpeedAfterCamouflageDeactivate.activationController.delayedResetSec": 5,
+  "linked.AttachIncreaseMovementSpeedAfterCamouflageDeactivate.activationTrigger.shouldTriggerOnTagRemoved": true,
+  "linked.AttachIncreaseMovementSpeedAfterCamouflageDeactivate.application.permanentModifiers[MAX_ON_GROUND_MOVEMENT_SPEED].applyType": "PERCENT_SUM",
+  "linked.AttachIncreaseMovementSpeedAfterCamouflageDeactivate.application.permanentModifiers[MAX_ON_GROUND_MOVEMENT_SPEED].bonus": 20,
+  "linked.AttachIncreaseMovementSpeedAfterCamouflageDeactivate.application.permanentModifiers[MAX_ON_GROUND_MOVEMENT_SPEED].type": "MAX_ON_GROUND_MOVEMENT_SPEED",
+  "linked.AttachIncreaseMovementSpeedAfterCamouflageDeactivate.deactivationTrigger.shouldTriggerOnTagAdded": true,
+  "linked.AttachIncreaseMovementSpeedWhileCamouflageActive.activationController.delayedResetSec": -1,
+  "linked.AttachIncreaseMovementSpeedWhileCamouflageActive.application.permanentModifiers[MAX_ON_GROUND_MOVEMENT_SPEED].applyType": "PERCENT_SUM",
+  "linked.AttachIncreaseMovementSpeedWhileCamouflageActive.application.permanentModifiers[MAX_ON_GROUND_MOVEMENT_SPEED].bonus": 20,
+  "linked.AttachIncreaseMovementSpeedWhileCamouflageActive.application.permanentModifiers[MAX_ON_GROUND_MOVEMENT_SPEED].type": "MAX_ON_GROUND_MOVEMENT_SPEED",
+  "linked.AttachIncreaseMovementSpeedWhileCamouflageActive.deactivationTrigger.shouldTriggerOnTagRemoved": true,
+  "linked.AttachReloadFirearmAfterCamouflageActivate.activationController.delayedResetSec": 0,
+  "linked.AttachReloadFirearmAfterCamouflageActivate.application.applications.PerkApplicationReloadFirearm.refundPercents": 100,
+  "linked.AttachReloadFirearmAfterCamouflageActivate.application.applications.PerkApplicationReloadFirearm_1.firearmSlot": "SECONDARY",
+  "linked.AttachReloadFirearmAfterCamouflageActivate.application.applications.PerkApplicationReloadFirearm_1.refundPercents": 100
+ },
+ "perk:PveSniperRemoveNegativeStatusEffectsAndReloadFirearm": {
+  "linked.AttachPveSniperPurificationRemoveNegativeStatusEffects.activationController.delayedResetSec": 0,
+  "linked.AttachPveSniperPurificationRestoreContestedHealth.application.flags[0]": "RESTORE_HEALTH_TRAIL_ON_CAMO_CAST"
  },
  "perk:PveSniperRestoreAmmoForMultikillWithOneShot": {
   "activationController.delayedResetSec": 0,
@@ -4253,7 +4462,21 @@
   "deactivationTrigger.needTriggerOnDetachAbility": true
  },
  "perk:PveSupportIncreaseAmmoCapacityToTeam": {
-  "application.applications.IfNotLoadoutChangeAttachRefillAmmoToTeam.ownerConditionOnTeamPerkAttach.condition.condition.durationSec": 1
+  "application.applications.IfNotLoadoutChangeAttachRefillAmmoToTeam.ownerConditionOnTeamPerkAttach.condition.condition.durationSec": 1,
+  "linked.AttachIncreaseMaxAmmoToTeam.application.permanentModifiers[MAX_AMMO_HEAVY].applyType": "PERCENT_SUM",
+  "linked.AttachIncreaseMaxAmmoToTeam.application.permanentModifiers[MAX_AMMO_HEAVY].bonus": 25,
+  "linked.AttachIncreaseMaxAmmoToTeam.application.permanentModifiers[MAX_AMMO_HEAVY].type": "MAX_AMMO_HEAVY",
+  "linked.AttachIncreaseMaxAmmoToTeam.application.permanentModifiers[MAX_AMMO_PRIMARY].applyType": "PERCENT_SUM",
+  "linked.AttachIncreaseMaxAmmoToTeam.application.permanentModifiers[MAX_AMMO_PRIMARY].bonus": 25,
+  "linked.AttachIncreaseMaxAmmoToTeam.application.permanentModifiers[MAX_AMMO_PRIMARY].type": "MAX_AMMO_PRIMARY",
+  "linked.IfNotLoadoutChangeAttachRefillAmmoToTeam.application.applications.ReceiveAmmo.ownerCondition.condition.condition.clipToCheckAmmo": "DEFAULT_CLIP",
+  "linked.IfNotLoadoutChangeAttachRefillAmmoToTeam.application.applications.ReceiveAmmo.ownerCondition.condition.condition.slot": "PRIMARY",
+  "linked.IfNotLoadoutChangeAttachRefillAmmoToTeam.application.applications.ReceiveAmmo.perkApplication.firearmSlot": "PRIMARY",
+  "linked.IfNotLoadoutChangeAttachRefillAmmoToTeam.application.applications.ReceiveAmmo.perkApplication.minBullets": 0,
+  "linked.IfNotLoadoutChangeAttachRefillAmmoToTeam.application.applications.ReceiveAmmo.perkApplication.refillPercentsInventory": 100,
+  "linked.IfNotLoadoutChangeAttachRefillAmmoToTeam.application.applications.ReceiveAmmoForNoInventoryFirearm.ownerCondition.condition.clipToCheckAmmo": "DEFAULT_CLIP",
+  "linked.IfNotLoadoutChangeAttachRefillAmmoToTeam.application.applications.ReceiveAmmoForNoInventoryFirearm.perkApplication.minBullets": 0,
+  "linked.IfNotLoadoutChangeAttachRefillAmmoToTeam.application.applications.ReceiveAmmoForNoInventoryFirearm.perkApplication.typeOfRefillClip": "IN_CLIP"
  },
  "perk:PveSupportIncreaseChargedMeleeDamage": {
   "activationTrigger.meleeStrikeWeaponType": "CHAINSWORD",
@@ -4537,7 +4760,11 @@
   "application.statusEffectEmitterDescs.UltramarBuffTeamDamage.type.initiatorCondition.condition.teamRelation": "ALLIES"
  },
  "perk:PveTankBannerRisesFromIncapacitation": {
-  "application.applications.PerkApplicationUpdateAbilityZoneActor.flags[0]": "ABILITY_BANNER_ENABLE_ACTIVATION_STATUS_EFFECTS"
+  "application.applications.PerkApplicationUpdateAbilityZoneActor.flags[0]": "ABILITY_BANNER_ENABLE_ACTIVATION_STATUS_EFFECTS",
+  "linked.AttachPerkToPlayers.activationTrigger.needTriggerOnAddEffect": true,
+  "linked.AttachPerkToPlayers.application.applications.PerkApplicationReviveFromIncap.targetProvider.needTriggerOnAddEffect": true,
+  "linked.AttachPerkToPlayers.deactivationTrigger.needTriggerOnAddEffect": false,
+  "linked.AttachPerkToPlayers.deactivationTrigger.needTriggerOnRemoveEffect": true
  },
  "perk:PveTankContestedHealthForBanner": {
   "application.applications.PerkApplicationModifiers.permanentModifiers[ABILITY_ULTIMATE_REGENERATION].applyType": "PERCENT_SUM",
@@ -4746,7 +4973,43 @@
   "application.applications.PerkApplicationModifiers.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_COMBAT_SHIELD_RUSH].type": "SCALE_DAMAGE_AMOUNT_FROM_COMBAT_SHIELD_RUSH",
   "application.applications.PerkApplicationModifiers.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE_DASH].applyType": "PERCENT_SUM",
   "application.applications.PerkApplicationModifiers.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE_DASH].bonus": 100,
-  "application.applications.PerkApplicationModifiers.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE_DASH].type": "SCALE_DAMAGE_AMOUNT_FROM_MELEE_DASH"
+  "application.applications.PerkApplicationModifiers.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE_DASH].type": "SCALE_DAMAGE_AMOUNT_FROM_MELEE_DASH",
+  "linked.AttachPerkToPlayers.activationController.delayedResetSec": 5,
+  "linked.AttachPerkToPlayers.activationTrigger.hitCondition.strikeUids": "DashSprintOverhead, LightDashLeft, LightDashLeft, LightDashLeftCharged, LightLongDash, LongDashAttack, LongDashAttackCharged, PerkOverheadStrike, PowerDashSlash, PowerLongDashSlash, SpeedDashSlash, SpeedLongDashSlash, ThunderHammerLightDash, ThunderHammerLongDashAttack",
+  "linked.AttachPerkToPlayers.application.damageAmountModifierStack.ownerModifierTypes[0]": "SCALE_PERK_DASH_BASH_AOE",
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damageInfoDefault.defaultDamageScale": 12,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.DMGDSP_ST_IGNORE_SENDER": true,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.DMGDSP_ST_IGNORE_SHOOTER": true,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.amount": 1,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.bipedCharCheck": "DMGBCC_INCLUDE_ONLY",
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.checkForObstacles": true,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[0]": 0,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[1]": 1,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[2]": 0.66,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[3]": 1,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[4]": 1,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[5]": 0.5,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.isBoneSelectionEnabled": false,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.isCheckMeleeCollider": true,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[0]": 0,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[1]": 0,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[2]": 1,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[3]": 0.1,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[4]": 2,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[5]": 0.5,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[6]": 3,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[7]": 1,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[8]": 4,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[9]": 1,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.use": true,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.useOwnerPos": true,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectSettings.originElevation": 0.5,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.radius": 7,
+  "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.reduceDamageWithDistance": false,
+  "linked.AttachPerkToPlayers.application.excludeLayers.layers[0]": 8,
+  "linked.AttachPerkToPlayers.application.excludeLayers.layers[1]": 10,
+  "linked.AttachPerkToPlayers.application.excludeLayers.layers[2]": 9,
+  "linked.AttachPerkToPlayers.application.excludeLayers.layers[3]": 11
  },
  "perk:PveTankShieldBashDealsAOEDamage": {
   "activationController.cooldown.cooldownTime": 5,

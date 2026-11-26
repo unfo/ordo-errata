@@ -59,7 +59,9 @@ cd web && npm test && npm run build                        # vitest (uses real d
   perks list the internal **attacks** they affect (`strikeUids`, or a flag the weapon's `strikeSettings.<attack>` react
   to). The game keeps no attack-id → move-name table; inferring one from perk texts proved wrong, so don't.
 - Perks can delegate their effect to a **helper perk** (`PerkApplicationAttachPerk` → `perkLink`); values.py follows
-  the link (`linked.` paths). Perfect Reprisal moved its bonus there in 15.2.
+  the link (`linked.` paths). Perfect Reprisal moved its bonus there in 15.2. `PerkApplicationAttachTeamPerkToPlayers`
+  gives every squad member their own copy (its effects apply to that member). Links inside a `PerkApplicationComposite`
+  get `linked.<application name>.` (since extractor v5; Unmatched Zeal 16.0 has one helper per enemy tier).
 - **`EXTRACTOR_VERSION`** (build.py) is stamped into `meta.json`; bump it when snapshot content changes and rebuild all
   snapshots (old versions from DepotDownloader copies, see `tools/backfill/versions.csv`). `diff.py` warns on mismatch.
 - Some builds ship **obfuscated string tables** (`6d3s9` + XOR hex); `strings.deobfuscate` handles it.

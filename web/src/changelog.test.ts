@@ -245,3 +245,13 @@ describe("field notes", async () => {
     expect(l.note).toMatch(/last parried attacker/);
   });
 });
+
+describe("helper perk paths", async () => {
+  const { prettyPath } = await import("./diff-view");
+  it("names helpers attached from a composite (Unmatched Zeal 16.0)", () => {
+    expect(prettyPath("linked.AttachRestoreHPbyFinisherTeamExtremis.application.healPercent")).toBe(
+      "linked (Restore HP By Finisher Team Extremis) · application · heal percent",
+    );
+    expect(prettyPath("linked.application.healPercent")).toBe("linked · application · heal percent");
+  });
+});

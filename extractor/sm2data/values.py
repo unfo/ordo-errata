@@ -77,6 +77,44 @@ def camel_desc(weapon_id: str) -> str:
     return "".join(p.title() for p in weapon_id.split("_")) + "Desc"
 
 
+def _links(application: Any, path: tuple[str, ...] = ()) -> list[tuple[tuple[str, ...], str]]:
+    """(path, perkLink) for every helper perk an application attaches, including inside composites."""
+    out: list[tuple[tuple[str, ...], str]] = []
+    if isinstance(application, dict):
+        if isinstance(application.get("perkLink"), str):
+            out.append((path, application["perkLink"]))
+        for k, v in sorted(application.items()):
+            if isinstance(v, dict):
+                out.extend(_links(v, path + (k,)))
+    return out
+
+
+def perk_values(perk_type: str, all_perks: dict[str, dict]) -> dict[str, float | int | bool | str]:
+    """Flattened game-logic values of a perk plus those of the helper perks it attaches.
+
+    Some perks delegate their effect to a helper perk (PerkApplicationAttachPerk,
+    PerkApplicationAttachTeamPerkToPlayers); its values get the prefix ``linked.`` so a bonus moved into
+    the helper still shows up (Perfect Reprisal in 15.2). Helpers attached from a composite application
+    get ``linked.<application name>.`` (Unmatched Zeal in 16.0 attaches one per enemy tier).
+    """
+    desc = all_perks[perk_type].get("type", all_perks[perk_type])
+    vals = _flat(desc)
+    seen = {perk_type}
+    todo = [("linked", desc)]
+    while todo:
+        prefix, d = todo.pop(0)
+        for path, link in _links(d.get("application", {})):
+            if link not in all_perks or link in seen:
+                continue
+            seen.add(link)
+            helper = all_perks[link].get("type", all_perks[link])
+            # path is ("applications", "<name>") inside a composite, () for a direct link.
+            p = ".".join([prefix, *path[1:]]) if path else prefix
+            vals.update(_flat(helper, p))
+            todo.append((p, helper))
+    return vals
+
+
 def extract_values(pak: PakIndex, weapon_ids: list[str], perk_types: set[str]) -> dict[str, dict]:
     out: dict[str, dict] = {}
 
@@ -84,17 +122,7 @@ def extract_values(pak: PakIndex, weapon_ids: list[str], perk_types: set[str]) -
     server = ssl.loads(pak.read_from(SERVER_PAK, PERKS_SERVER))
     all_perks = {t: d for cat in server.get("categories", {}).values() for t, d in cat.get("descs", {}).items()}
     for perk_type in sorted(perk_types & all_perks.keys()):
-        desc = all_perks[perk_type].get("type", all_perks[perk_type])
-        vals = _flat(desc)
-        # Some perks delegate their effect to a helper perk (PerkApplicationAttachPerk); include its values
-        # so a bonus moved into the helper still shows up (Perfect Reprisal in 15.2).
-        seen = {perk_type}
-        link = desc.get("application", {}).get("perkLink")
-        while link and link in all_perks and link not in seen:
-            seen.add(link)
-            helper = all_perks[link].get("type", all_perks[link])
-            vals.update(_flat(helper, "linked"))
-            link = helper.get("application", {}).get("perkLink")
+        vals = perk_values(perk_type, all_perks)
         if vals:
             out[f"perk:{perk_type}"] = vals
 

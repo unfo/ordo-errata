@@ -128,6 +128,136 @@
     }
    }
   ],
+  "perkType:FirearmBurningDealMoreDirrectLess": [
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkBurningStatusIncrease.activationController.delayedResetSec",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkBurningStatusIncrease.activationTrigger.hitCondition.conditions.HitConditionDamageSideEffect.sideEffectType",
+    "old": null,
+    "new": "BURNING"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkBurningStatusIncrease.activationTrigger.hitCondition.conditions.hitCondition_1.isCheckOnlySpecificFirearm",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkBurningStatusIncrease.activationTrigger.shouldTriggerAfterDealDamage",
+    "old": null,
+    "new": true
+   }
+  ],
+  "perkType:FirearmDamageIncreaseDamageOneShotSecondary": [
+   {
+    "kind": "value",
+    "field": "linked.dynamic.activationTrigger.anyFirearmCategory",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.dynamic.activationTrigger.anyFirearmSlot",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "linked.dynamic.activationTrigger.availableFirearmSlot",
+    "old": null,
+    "new": "SECONDARY"
+   },
+   {
+    "kind": "value",
+    "field": "linked.dynamic.activationTrigger.needTriggerOnAttachFirearm",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.dynamic.application.applications.PerkApplicationModifiers.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "linked.dynamic.application.applications.PerkApplicationModifiers.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].bonus",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "linked.dynamic.application.applications.PerkApplicationModifiers.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].type",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_FIREARM"
+   },
+   {
+    "kind": "value",
+    "field": "linked.dynamic.deactivationTrigger.anyFirearmCategory",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.dynamic.deactivationTrigger.anyFirearmSlot",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "linked.dynamic.deactivationTrigger.availableFirearmSlot",
+    "old": null,
+    "new": "SECONDARY"
+   },
+   {
+    "kind": "value",
+    "field": "linked.dynamic.deactivationTrigger.needTriggerOnDetachFirearm",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.dynamic.shouldExistWhenFirearmInactive",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.static.application.applications.SetClipToMax.firearmSlot",
+    "old": null,
+    "new": "SECONDARY"
+   },
+   {
+    "kind": "value",
+    "field": "linked.static.application.applications.modifierClipSize.permanentModifiers[MAX_AMMO_PER_CLIP_SECONDARY].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "linked.static.application.applications.modifierClipSize.permanentModifiers[MAX_AMMO_PER_CLIP_SECONDARY].bonus",
+    "old": null,
+    "new": -99
+   },
+   {
+    "kind": "value",
+    "field": "linked.static.application.applications.modifierClipSize.permanentModifiers[MAX_AMMO_PER_CLIP_SECONDARY].type",
+    "old": null,
+    "new": "MAX_AMMO_PER_CLIP_SECONDARY"
+   },
+   {
+    "kind": "value",
+    "field": "linked.static.shouldExistWhenFirearmInactive",
+    "old": null,
+    "new": true
+   }
+  ],
   "perkType:PvEMeleeThunderHammerOneHandedBuffNextAttackByPerfectDodgeOrParry": [
    {
     "kind": "value",
@@ -238,12 +368,716 @@
     "pct": 66.67
    }
   ],
+  "perkType:PveBerserkResetHookCooldownForFinisher": [
+   {
+    "kind": "value",
+    "field": "linked.AttachPveBerserkTacticalProwessEnableHookLowHealthFinisher.application.flags[0]",
+    "old": null,
+    "new": "HOOK_FINISHER_ON_LOW_HEALTH"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPveBerserkTacticalProwessResetHookCooldownForFinisher.activationController.delayedResetSec",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPveBerserkTacticalProwessResetHookCooldownForFinisher.application.abilitySlot",
+    "old": null,
+    "new": "ULTIMATE"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPveBerserkTacticalProwessResetHookCooldownForFinisher.application.chargesToRestore",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPveBerserkTacticalProwessResetHookCooldownForFinisher.application.shouldCalculatePercentByCharge",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPveBerserkTacticalProwessResetHookCooldownForFinisher.application.shouldRestoreCharges",
+    "old": null,
+    "new": false
+   }
+  ],
+  "perkType:PveEngineerSentryTurretApplyBiggerExplosion": [
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.permanentModifiers[SCALE_DAMAGE_RADIUS_FROM_ABILITY_GEAR].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.permanentModifiers[SCALE_DAMAGE_RADIUS_FROM_ABILITY_GEAR].bonus",
+    "old": null,
+    "new": 20
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.permanentModifiers[SCALE_DAMAGE_RADIUS_FROM_ABILITY_GEAR].type",
+    "old": null,
+    "new": "SCALE_DAMAGE_RADIUS_FROM_ABILITY_GEAR"
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.permanentModifiers[SCALE_PERK_TURRET_EXPLOSION].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.permanentModifiers[SCALE_PERK_TURRET_EXPLOSION].bonus",
+    "old": null,
+    "new": 1000
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.permanentModifiers[SCALE_PERK_TURRET_EXPLOSION].type",
+    "old": null,
+    "new": "SCALE_PERK_TURRET_EXPLOSION"
+   }
+  ],
+  "perkType:PveEngineerSentryTurretPowerUp": [
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].bonus",
+    "old": null,
+    "new": 30
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].type",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_FIREARM"
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.permanentModifiers[TARANTULA_MAX_ENERGY].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.permanentModifiers[TARANTULA_MAX_ENERGY].bonus",
+    "old": null,
+    "new": 50
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.permanentModifiers[TARANTULA_MAX_ENERGY].type",
+    "old": null,
+    "new": "TARANTULA_MAX_ENERGY"
+   }
+  ],
+  "perkType:PveEngineerSentryTurretTeamBuff": [
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.period",
+    "old": null,
+    "new": 0.2
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.permanentModifiers[DAMAGE_SENSITIVITY].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.permanentModifiers[DAMAGE_SENSITIVITY].bonus",
+    "old": null,
+    "new": -30
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.permanentModifiers[DAMAGE_SENSITIVITY].type",
+    "old": null,
+    "new": "DAMAGE_SENSITIVITY"
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].bonus",
+    "old": null,
+    "new": 20
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_FIREARM].type",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_FIREARM"
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].bonus",
+    "old": null,
+    "new": 20
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].type",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_MELEE"
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.radius",
+    "old": null,
+    "new": 15
+   }
+  ],
+  "perkType:PveEngineerShoulderGunRegenNearSentry": [
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.activationTrigger.condition.condition.characterType",
+    "old": null,
+    "new": "MARINE_ENGINEER"
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.activationTrigger.condition.condition.selector",
+    "old": null,
+    "new": "ALIVE_ONLY"
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.period",
+    "old": null,
+    "new": 0.2
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.permanentModifiers[ABILITY_ULTIMATE_REGENERATION].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.permanentModifiers[ABILITY_ULTIMATE_REGENERATION].bonus",
+    "old": null,
+    "new": 25
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.permanentModifiers[ABILITY_ULTIMATE_REGENERATION].type",
+    "old": null,
+    "new": "ABILITY_ULTIMATE_REGENERATION"
+   },
+   {
+    "kind": "value",
+    "field": "linked.ChaosHM.application.radius",
+    "old": null,
+    "new": 15
+   }
+  ],
+  "perkType:PveEngineerTeamExtraEquipment": [
+   {
+    "kind": "value",
+    "field": "linked.AttachMoreMaxChargesToTeam.application.applications.ChangeRoutineChargesByModifier.permanentModifiers[ABILITY_ROUTINE_CHARGES_ON_FIRST_PICKUP].bonus",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachMoreMaxChargesToTeam.application.applications.ChangeRoutineChargesByModifier.permanentModifiers[ABILITY_ROUTINE_CHARGES_ON_FIRST_PICKUP].type",
+    "old": null,
+    "new": "ABILITY_ROUTINE_CHARGES_ON_FIRST_PICKUP"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachMoreMaxChargesToTeam.application.applications.ChangeRoutineChargesByModifier.permanentModifiers[ABILITY_ROUTINE_MAX_CHARGES].bonus",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachMoreMaxChargesToTeam.application.applications.ChangeRoutineChargesByModifier.permanentModifiers[ABILITY_ROUTINE_MAX_CHARGES].type",
+    "old": null,
+    "new": "ABILITY_ROUTINE_MAX_CHARGES"
+   },
+   {
+    "kind": "value",
+    "field": "linked.IfNotLoadoutChangeRestoreEquipment.application.ownerCondition.condition.condition.abilityProvider.countOfUidsToCheck",
+    "old": null,
+    "new": "MULTIPLE"
+   },
+   {
+    "kind": "value",
+    "field": "linked.IfNotLoadoutChangeRestoreEquipment.application.ownerCondition.condition.condition.abilityProvider.shouldCheckUid",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.IfNotLoadoutChangeRestoreEquipment.application.perkApplication.abilitySlot",
+    "old": null,
+    "new": "ROUTINE"
+   },
+   {
+    "kind": "value",
+    "field": "linked.IfNotLoadoutChangeRestoreEquipment.application.perkApplication.canRestoreWhenAbilityActive",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.IfNotLoadoutChangeRestoreEquipment.application.perkApplication.chargesToRestore",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "linked.IfNotLoadoutChangeRestoreEquipment.application.perkApplication.shouldRestoreCharges",
+    "old": null,
+    "new": true
+   }
+  ],
+  "perkType:PveMeleePowerAxeWiderBackstepWave": [
+   {
+    "kind": "value",
+    "field": "linked.MoreTargetsPerk.activationTrigger.meleeStrikeWeaponType",
+    "old": null,
+    "new": "POWERAXE"
+   },
+   {
+    "kind": "value",
+    "field": "linked.MoreTargetsPerk.activationTrigger.shouldCheckWeaponType",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.MoreTargetsPerk.activationTrigger.shouldTriggerOnStarted",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.MoreTargetsPerk.activationTrigger.strikeUids",
+    "old": null,
+    "new": "PowerBackstep"
+   },
+   {
+    "kind": "value",
+    "field": "linked.MoreTargetsPerk.application.permanentModifiers[MELEE_MAX_DAMAGE_ACTORS_COUNT].applyType",
+    "old": null,
+    "new": "PERCENT_MULT"
+   },
+   {
+    "kind": "value",
+    "field": "linked.MoreTargetsPerk.application.permanentModifiers[MELEE_MAX_DAMAGE_ACTORS_COUNT].bonus",
+    "old": null,
+    "new": 100
+   },
+   {
+    "kind": "value",
+    "field": "linked.MoreTargetsPerk.application.permanentModifiers[MELEE_MAX_DAMAGE_ACTORS_COUNT].type",
+    "old": null,
+    "new": "MELEE_MAX_DAMAGE_ACTORS_COUNT"
+   },
+   {
+    "kind": "value",
+    "field": "linked.MoreTargetsPerk.deactivationTrigger.meleeStrikeWeaponType",
+    "old": null,
+    "new": "POWERAXE"
+   },
+   {
+    "kind": "value",
+    "field": "linked.MoreTargetsPerk.deactivationTrigger.shouldCheckWeaponType",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.MoreTargetsPerk.deactivationTrigger.shouldTriggerOnStopped",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.MoreTargetsPerk.deactivationTrigger.strikeUids",
+    "old": null,
+    "new": "PowerBackstep"
+   }
+  ],
+  "perkType:PveMeleePowerHalberdRelicExplosiveLunge": [
+   {
+    "kind": "value",
+    "field": "linked.AttachExplosiveLunge.activationController.cooldown.cooldownTime",
+    "old": null,
+    "new": 15
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachExplosiveLunge.activationController.delayedResetSec",
+    "old": null,
+    "new": 15
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachExplosiveLunge.activationTrigger.hitCondition.conditions.HitConditionMeleeStrike.strikeUids",
+    "old": null,
+    "new": "ThrustStrike"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachExplosiveLunge.application.actorDesc.type.deploymentSec",
+    "old": null,
+    "new": 5
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachExplosiveLunge.application.actorDesc.type.properties.prop_blueprints.blueprints.Deployment.nodes.SubscribeOnEquipmentUserChanged.subscribeOnInitRef.def",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachExplosiveLunge.application.damageAmountModifierStack.ownerModifierTypes[0]",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_MELEE"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachExplosiveLunge.application.shouldTerminateOnDisable",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachExplosiveLunge.application.spawnOffset.z",
+    "old": null,
+    "new": 6
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachExplosiveLungeDamage.activationController.cooldown.cooldownTime",
+    "old": null,
+    "new": 15
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachExplosiveLungeDamage.activationController.delayedResetSec",
+    "old": null,
+    "new": -1
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachExplosiveLungeDamage.activationTrigger.hitCondition.conditions.HitConditionMeleeStrike.strikeUids",
+    "old": null,
+    "new": "ThrustStrike"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachExplosiveLungeDamage.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachExplosiveLungeDamage.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].bonus",
+    "old": null,
+    "new": 40
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachExplosiveLungeDamage.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].type",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_MELEE"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachExplosiveLungeDamage.perkVisualizationType",
+    "old": null,
+    "new": "MELEE_BOOST"
+   }
+  ],
   "perkType:PveRaiderDebuffEnemyOnHit": [
    {
     "kind": "value",
     "field": "linked.activationTrigger.hitCondition.conditions.hitCondition_1.strikeUids",
     "old": "DashSprintOverhead, LightDashLeft, LightDashLeft, LightLongDash, LongDashAttack, PerkOverheadStrike, PowerDashSlash, PowerLongDashSlash, SpeedDashSlash, SpeedLongDashSlash, ThunderHammerLightDash, ThunderHammerLongDashAttack",
     "new": "DashSprintOverhead, LightDashLeft, LightDashLeft, LightDashLeftCharged, LightLongDash, LongDashAttack, LongDashAttackCharged, PerkOverheadStrike, PowerDashSlash, PowerLongDashSlash, SpeedDashSlash, SpeedLongDashSlash, ThunderHammerLightDash, ThunderHammerLongDashAttack"
+   }
+  ],
+  "perkType:PveRaiderIncreaseChargeTimeAndMaxChargedGroundPoundDamage": [
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.activationController.delayedResetSec",
+    "old": null,
+    "new": 5
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE_GROUND_POUND].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE_GROUND_POUND].bonus",
+    "old": null,
+    "new": 20
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE_GROUND_POUND].type",
+    "old": null,
+    "new": "SCALE_DAMAGE_AMOUNT_FROM_MELEE_GROUND_POUND"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.deactivationTrigger.shouldTriggerOnStopped",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.deactivationTrigger.strikeUids",
+    "old": null,
+    "new": "JetpackAir1, JetpackLand1, JetpackLand1Charged"
+   }
+  ],
+  "perkType:PveRaiderIncreaseDashAttackDamage": [
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.activationController.delayedResetSec",
+    "old": null,
+    "new": 5
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.activationTrigger.hitCondition.strikeUids",
+    "old": null,
+    "new": "DashSprintOverhead, LightDashLeft, LightDashLeft, LightDashLeftCharged, LightLongDash, LongDashAttack, LongDashAttackCharged, PerkOverheadStrike, PowerDashSlash, PowerLongDashSlash, SpeedDashSlash, SpeedLongDashSlash, ThunderHammerLightDash, ThunderHammerLongDashAttack"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damageAmountModifierStack.ownerModifierTypes[0]",
+    "old": null,
+    "new": "SCALE_PERK_DASH_BASH_AOE"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damageInfoDefault.defaultDamageScale",
+    "old": null,
+    "new": 12
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.DMGDSP_ST_IGNORE_SENDER",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.DMGDSP_ST_IGNORE_SHOOTER",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.amount",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.bipedCharCheck",
+    "old": null,
+    "new": "DMGBCC_INCLUDE_ONLY"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.checkForObstacles",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[0]",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[1]",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[2]",
+    "old": null,
+    "new": 0.66
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[3]",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[4]",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[5]",
+    "old": null,
+    "new": 0.5
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.isBoneSelectionEnabled",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.isCheckMeleeCollider",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[0]",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[1]",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[2]",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[3]",
+    "old": null,
+    "new": 0.1
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[4]",
+    "old": null,
+    "new": 2
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[5]",
+    "old": null,
+    "new": 0.5
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[6]",
+    "old": null,
+    "new": 3
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[7]",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[8]",
+    "old": null,
+    "new": 4
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[9]",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.use",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.useOwnerPos",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.obstacleDetectSettings.originElevation",
+    "old": null,
+    "new": 0.5
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.radius",
+    "old": null,
+    "new": 7
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.damagerDesc.type.damages.Spherical.reduceDamageWithDistance",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.excludeLayers.layers[0]",
+    "old": null,
+    "new": 8
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.excludeLayers.layers[1]",
+    "old": null,
+    "new": 10
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.excludeLayers.layers[2]",
+    "old": null,
+    "new": 9
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerk.application.excludeLayers.layers[3]",
+    "old": null,
+    "new": 11
    }
   ],
   "perkType:PveRaiderRetoreChargeAfterHitDash": [
@@ -254,12 +1088,448 @@
     "new": "LightLongDash, LongDashAttack, LongDashAttack, LongDashAttackCharged, PowerLongDashSlash, SpeedLongDashSlash, ThunderHammerLongDashAttack"
    }
   ],
+  "perkType:PveSniperReloadingFirearmForFinisher": [
+   {
+    "kind": "value",
+    "field": "linked.AttachIncreaseMovementSpeedAfterCamouflageDeactivate.activationController.delayedResetSec",
+    "old": null,
+    "new": 5
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachIncreaseMovementSpeedAfterCamouflageDeactivate.activationTrigger.shouldTriggerOnTagRemoved",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachIncreaseMovementSpeedAfterCamouflageDeactivate.application.permanentModifiers[MAX_ON_GROUND_MOVEMENT_SPEED].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachIncreaseMovementSpeedAfterCamouflageDeactivate.application.permanentModifiers[MAX_ON_GROUND_MOVEMENT_SPEED].bonus",
+    "old": null,
+    "new": 20
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachIncreaseMovementSpeedAfterCamouflageDeactivate.application.permanentModifiers[MAX_ON_GROUND_MOVEMENT_SPEED].type",
+    "old": null,
+    "new": "MAX_ON_GROUND_MOVEMENT_SPEED"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachIncreaseMovementSpeedAfterCamouflageDeactivate.deactivationTrigger.shouldTriggerOnTagAdded",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachIncreaseMovementSpeedWhileCamouflageActive.activationController.delayedResetSec",
+    "old": null,
+    "new": -1
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachIncreaseMovementSpeedWhileCamouflageActive.application.permanentModifiers[MAX_ON_GROUND_MOVEMENT_SPEED].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachIncreaseMovementSpeedWhileCamouflageActive.application.permanentModifiers[MAX_ON_GROUND_MOVEMENT_SPEED].bonus",
+    "old": null,
+    "new": 20
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachIncreaseMovementSpeedWhileCamouflageActive.application.permanentModifiers[MAX_ON_GROUND_MOVEMENT_SPEED].type",
+    "old": null,
+    "new": "MAX_ON_GROUND_MOVEMENT_SPEED"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachIncreaseMovementSpeedWhileCamouflageActive.deactivationTrigger.shouldTriggerOnTagRemoved",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachReloadFirearmAfterCamouflageActivate.activationController.delayedResetSec",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachReloadFirearmAfterCamouflageActivate.application.applications.PerkApplicationReloadFirearm.refundPercents",
+    "old": null,
+    "new": 100
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachReloadFirearmAfterCamouflageActivate.application.applications.PerkApplicationReloadFirearm_1.firearmSlot",
+    "old": null,
+    "new": "SECONDARY"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachReloadFirearmAfterCamouflageActivate.application.applications.PerkApplicationReloadFirearm_1.refundPercents",
+    "old": null,
+    "new": 100
+   }
+  ],
+  "perkType:PveSniperRemoveNegativeStatusEffectsAndReloadFirearm": [
+   {
+    "kind": "value",
+    "field": "linked.AttachPveSniperPurificationRemoveNegativeStatusEffects.activationController.delayedResetSec",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPveSniperPurificationRestoreContestedHealth.application.flags[0]",
+    "old": null,
+    "new": "RESTORE_HEALTH_TRAIL_ON_CAMO_CAST"
+   }
+  ],
   "perkType:PveSoldierBuffSecondaryDamageAfterSwitching": [
    {
     "kind": "value",
     "field": "activationTrigger.requiredFirearmSlot",
     "old": null,
     "new": "PRIMARY"
+   }
+  ],
+  "perkType:PveSupportIncreaseAmmoCapacityToTeam": [
+   {
+    "kind": "value",
+    "field": "linked.AttachIncreaseMaxAmmoToTeam.application.permanentModifiers[MAX_AMMO_HEAVY].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachIncreaseMaxAmmoToTeam.application.permanentModifiers[MAX_AMMO_HEAVY].bonus",
+    "old": null,
+    "new": 25
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachIncreaseMaxAmmoToTeam.application.permanentModifiers[MAX_AMMO_HEAVY].type",
+    "old": null,
+    "new": "MAX_AMMO_HEAVY"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachIncreaseMaxAmmoToTeam.application.permanentModifiers[MAX_AMMO_PRIMARY].applyType",
+    "old": null,
+    "new": "PERCENT_SUM"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachIncreaseMaxAmmoToTeam.application.permanentModifiers[MAX_AMMO_PRIMARY].bonus",
+    "old": null,
+    "new": 25
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachIncreaseMaxAmmoToTeam.application.permanentModifiers[MAX_AMMO_PRIMARY].type",
+    "old": null,
+    "new": "MAX_AMMO_PRIMARY"
+   },
+   {
+    "kind": "value",
+    "field": "linked.IfNotLoadoutChangeAttachRefillAmmoToTeam.application.applications.ReceiveAmmo.ownerCondition.condition.condition.clipToCheckAmmo",
+    "old": null,
+    "new": "DEFAULT_CLIP"
+   },
+   {
+    "kind": "value",
+    "field": "linked.IfNotLoadoutChangeAttachRefillAmmoToTeam.application.applications.ReceiveAmmo.ownerCondition.condition.condition.slot",
+    "old": null,
+    "new": "PRIMARY"
+   },
+   {
+    "kind": "value",
+    "field": "linked.IfNotLoadoutChangeAttachRefillAmmoToTeam.application.applications.ReceiveAmmo.perkApplication.firearmSlot",
+    "old": null,
+    "new": "PRIMARY"
+   },
+   {
+    "kind": "value",
+    "field": "linked.IfNotLoadoutChangeAttachRefillAmmoToTeam.application.applications.ReceiveAmmo.perkApplication.minBullets",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "linked.IfNotLoadoutChangeAttachRefillAmmoToTeam.application.applications.ReceiveAmmo.perkApplication.refillPercentsInventory",
+    "old": null,
+    "new": 100
+   },
+   {
+    "kind": "value",
+    "field": "linked.IfNotLoadoutChangeAttachRefillAmmoToTeam.application.applications.ReceiveAmmoForNoInventoryFirearm.ownerCondition.condition.clipToCheckAmmo",
+    "old": null,
+    "new": "DEFAULT_CLIP"
+   },
+   {
+    "kind": "value",
+    "field": "linked.IfNotLoadoutChangeAttachRefillAmmoToTeam.application.applications.ReceiveAmmoForNoInventoryFirearm.perkApplication.minBullets",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "linked.IfNotLoadoutChangeAttachRefillAmmoToTeam.application.applications.ReceiveAmmoForNoInventoryFirearm.perkApplication.typeOfRefillClip",
+    "old": null,
+    "new": "IN_CLIP"
+   }
+  ],
+  "perkType:PveTankBannerRisesFromIncapacitation": [
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.activationTrigger.needTriggerOnAddEffect",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.applications.PerkApplicationReviveFromIncap.targetProvider.needTriggerOnAddEffect",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.deactivationTrigger.needTriggerOnAddEffect",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.deactivationTrigger.needTriggerOnRemoveEffect",
+    "old": null,
+    "new": true
+   }
+  ],
+  "perkType:PveTankShieldBashDealSmallDamage": [
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.activationController.delayedResetSec",
+    "old": null,
+    "new": 5
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.activationTrigger.hitCondition.strikeUids",
+    "old": null,
+    "new": "DashSprintOverhead, LightDashLeft, LightDashLeft, LightDashLeftCharged, LightLongDash, LongDashAttack, LongDashAttackCharged, PerkOverheadStrike, PowerDashSlash, PowerLongDashSlash, SpeedDashSlash, SpeedLongDashSlash, ThunderHammerLightDash, ThunderHammerLongDashAttack"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damageAmountModifierStack.ownerModifierTypes[0]",
+    "old": null,
+    "new": "SCALE_PERK_DASH_BASH_AOE"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damageInfoDefault.defaultDamageScale",
+    "old": null,
+    "new": 12
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.DMGDSP_ST_IGNORE_SENDER",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.DMGDSP_ST_IGNORE_SHOOTER",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.amount",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.bipedCharCheck",
+    "old": null,
+    "new": "DMGBCC_INCLUDE_ONLY"
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.checkForObstacles",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[0]",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[1]",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[2]",
+    "old": null,
+    "new": 0.66
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[3]",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[4]",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.impulseRangeCoeff[5]",
+    "old": null,
+    "new": 0.5
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.isBoneSelectionEnabled",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.isCheckMeleeCollider",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[0]",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[1]",
+    "old": null,
+    "new": 0
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[2]",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[3]",
+    "old": null,
+    "new": 0.1
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[4]",
+    "old": null,
+    "new": 2
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[5]",
+    "old": null,
+    "new": 0.5
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[6]",
+    "old": null,
+    "new": 3
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[7]",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[8]",
+    "old": null,
+    "new": 4
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.shootRayCoeff[9]",
+    "old": null,
+    "new": 1
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.use",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectAdvancedSettings.useOwnerPos",
+    "old": null,
+    "new": true
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.obstacleDetectSettings.originElevation",
+    "old": null,
+    "new": 0.5
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.radius",
+    "old": null,
+    "new": 7
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.damagerDesc.type.damages.Spherical.reduceDamageWithDistance",
+    "old": null,
+    "new": false
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.excludeLayers.layers[0]",
+    "old": null,
+    "new": 8
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.excludeLayers.layers[1]",
+    "old": null,
+    "new": 10
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.excludeLayers.layers[2]",
+    "old": null,
+    "new": 9
+   },
+   {
+    "kind": "value",
+    "field": "linked.AttachPerkToPlayers.application.excludeLayers.layers[3]",
+    "old": null,
+    "new": 11
    }
   ],
   "weapon:arifle_bolt_rifle_tac_reserve": [
@@ -512,5 +1782,9 @@
     "pct": 33.33
    }
   ]
+ },
+ "extractorMismatch": {
+  "15.1": 4,
+  "15.2": 5
  }
 }
