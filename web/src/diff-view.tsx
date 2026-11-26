@@ -22,6 +22,8 @@ export interface GameDiff {
   from: string;
   to: string;
   entities: Record<string, DiffChange[]>;
+  /** Set when the two snapshots were made by different extractor versions: build -> version. */
+  extractorMismatch?: Record<string, number>;
 }
 
 const files = import.meta.glob<{ default: GameDiff }>("@data/diffs/*..*.json");
@@ -464,6 +466,16 @@ export function DiffView({
           missing from the selected patch notes
         </label>
       </header>
+      {diff.extractorMismatch && (
+        <p class="warn">
+          ⚠ These two builds were extracted by different versions of this tool (
+          {Object.entries(diff.extractorMismatch)
+            .map(([b, v]) => `${b}: v${v}`)
+            .join(", ")}
+          ), so some differences come from the tool, not the game. In particular, values of helper perks and
+          weapon/enemy-type lists that the newer version reads can show as added in {diff.to}.
+        </p>
+      )}
       <p class="muted">
         {rows.length} changed items ({mode.toUpperCase()} view). Items marked <span class="badge doc">in notes</span> are mentioned in the selected patch
         notes; the rest are <span class="badge undoc">not in notes</span>.
