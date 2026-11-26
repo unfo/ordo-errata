@@ -1,12 +1,22 @@
 {
-  "_comment": "Hand-checked cases where a perk's in-game tooltip disagrees with its game logic (values.json). Keyed by perk type. 'params' are the tooltip values the note was written for: once the game changes them, the note stops showing. 'logic' cites the values.json entries the note relies on.",
+  "_comment": "Hand-checked perk problems. Keyed by perk id (one weapon's copy) or perk type (every copy). kind 'tooltip': the in-game tooltip disagrees with the game logic; kind 'broken': the perk doesn't do what it says in game. 'params' are the tooltip values the note was written for: once the game changes them, the note stops showing. 'logic' cites the values.json entries (of 'logicType', default the perk's own type) the note relies on; a test checks them against the latest snapshot.",
   "PveBerserkIncreaseMeleeDamageWhenClipOut": {
+    "kind": "tooltip",
     "params": ["50%", "20%"],
-    "note": "The tooltip has its two numbers swapped. The game logic gives +20% Melee Damage (multiplicative) while the Ranged Weapon's magazine is below 50%, as the 16.0 patch notes say.",
+    "note": "The tooltip has its two numbers swapped. The game logic gives +20% Melee Damage (multiplicative) while the Ranged Weapon's magazine is below 50%, as the 16.0 patch notes say. Verified in game.",
     "logic": {
       "activationTrigger.ammoPercent": 50,
       "application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].bonus": 20,
       "application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].applyType": "PERCENT_MULT"
+    }
+  },
+  "brifle_bolt_sniper_rifle_relic_2_2": {
+    "kind": "broken",
+    "params": ["50%"],
+    "note": "Restores nothing on the Bolt Sniper Rifle (any version) since 16.0: the perk only counts hits from the Stalker Bolt Rifle and Instigator Bolt Carbine, where it still works. Verified in the Battle Simulator.",
+    "logicType": "FirearmAmmoRestoreAmmoByHitCount",
+    "logic": {
+      "application.hitCondition.conditions.hitCondition.firearms": "brifle_instigator_bolt_carbine, brifle_stalker_bolt_rifle"
     }
   }
 }

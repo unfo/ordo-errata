@@ -2,7 +2,7 @@ import type { ComponentChildren } from "preact";
 import { iconUrl, type DescPart, type Perk } from "./data";
 import type { Change, ChangeRow, Mode } from "./changes";
 import { lowerIsBetter } from "./glossary";
-import { tooltipNote } from "./tooltip-notes";
+import { NOTE_HEADING, tooltipNote } from "./tooltip-notes";
 
 export function Icon({ name, alt, class: cls }: { name?: string | null; alt: string; class?: string }) {
   const src = iconUrl(name);
@@ -370,7 +370,7 @@ export function PerkCard({
         return (
           n && (
             <p class="warn">
-              ⚠ The game's tooltip is wrong. <span class="muted">{n.note}</span>
+              ⚠ {NOTE_HEADING[n.kind]} <span class="muted">{n.note}</span>
             </p>
           )
         );

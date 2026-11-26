@@ -3,8 +3,8 @@
 **Why.** 16.0 changed which weapons' hits feed two ammo perks (raw `perk_server_factory.sso`, 15.2 vs 16.0):
 
 - **Reloaded Restoration** ("After reloading, your Ammo Reserve is restored by 50% of the number of enemies hit")
-  is on three Sniper weapons: Bolt Sniper Rifle (Relic, column 2, bottom), Stalker Bolt Rifle (Relic, column 2, top)
-  and Instigator Bolt Carbine (Master-Crafted, column 2, top). The hits it counts are filtered by weapon:
+  is on three Sniper weapons: Bolt Sniper Rifle (Relic, column 2, bottom), Stalker Bolt Rifle (Relic, column 1, bottom)
+  and Instigator Bolt Carbine (Master-Crafted, column 1, bottom). The hits it counts are filtered by weapon:
   - 15.2: (Bolt Sniper Rifle AND version not 05/heroic) OR Stalker Bolt Rifle OR Instigator Bolt Carbine
   - 16.0: Stalker Bolt Rifle OR Instigator Bolt Carbine. **The Bolt Sniper Rifle branch is gone**, so read
     literally, Bolt Sniper hits no longer count at all.
@@ -28,6 +28,17 @@ the numbers alone are enough if writing them down is easier.
 Crop afterwards with `uv run tools/crop.py ui --last N`. If the ammo counter falls outside the `ui` crop, send
 uncropped screenshots and a `hud_ammo` preset can be added from them.
 
-## Results
+## Results (2026-11-26, owner, Battle Simulator, game build 16.0)
 
-(not run yet)
+1. **Stalker Bolt Rifle works.** 18 + 58 → 4 Minoris hit, 2 misses → 12 + 58 → reload → 18 + 52, then the reserve
+   ticked up to **54** (+2 = 50% of 4).
+   Versatile Precision on the same (non-heroic) primary: 18 + 36 → pistol kill on a **Spore Mine**: no change →
+   pistol kill on a Minoris: **18 + 44** (+8 ≈ 15% of max reserve). The 16.0 Spore Mine exclusion is real.
+2. **Bolt Sniper Rifle (Relic): Reloaded Restoration does nothing.** 9 + 22 → 4 Minoris hit, 2 misses → 3 + 22 →
+   reload → 9 + 16, no increase; repeated several times (the perk has no cooldown). Matches the data: 16.0's hit
+   filter no longer includes the Bolt Sniper Rifle. **Game bug in 16.0**, shown as a warning on the site.
+3. Skipped (2 already shows the perk gives nothing).
+4. **Heroic Bolt Sniper (Wrapped): Versatile Precision now works.** Reserve is 4 with the owner's perks; a pistol
+   kill gave **+1** round (15% of 4 = 0.6, so it rounds up, or has a minimum of 1). Reloaded Restoration also
+   gives nothing on the heroic.
+5. Covered by 1 (Spore Mine kill gave nothing).
