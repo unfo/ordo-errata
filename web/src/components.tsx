@@ -2,6 +2,7 @@ import type { ComponentChildren } from "preact";
 import { iconUrl, type DescPart, type Perk } from "./data";
 import type { Change, ChangeRow, Mode } from "./changes";
 import { lowerIsBetter } from "./glossary";
+import { tooltipNote } from "./tooltip-notes";
 
 export function Icon({ name, alt, class: cls }: { name?: string | null; alt: string; class?: string }) {
   const src = iconUrl(name);
@@ -298,7 +299,7 @@ export function PerkTile({
       type="button"
       data-perk-id={perk.id}
       aria-pressed={pinned}
-      class={`tile ${shape} ${selected ? "selected" : ""} ${pinned ? "pinned" : ""} ${effect ? `hl effect-${effect}` : ""} ${perk.textIssue ? "issue" : ""}`}
+      class={`tile ${shape} ${selected ? "selected" : ""} ${pinned ? "pinned" : ""} ${effect ? `hl effect-${effect}` : ""} ${perk.textIssue || tooltipNote(perk) ? "issue" : ""}`}
       title={`${perk.name ?? perk.id}${pinned ? " (pinned, click to unpin)" : " (click to pin)"}`}
       onClick={() => onPin(perk)}
       onMouseEnter={() => onHover(perk)}
@@ -358,6 +359,16 @@ export function PerkCard({
           <span class="muted">{perk.textIssue.note}</span>
         </p>
       )}
+      {(() => {
+        const n = tooltipNote(perk);
+        return (
+          n && (
+            <p class="warn">
+              ⚠ The game's tooltip is wrong. <span class="muted">{n.note}</span>
+            </p>
+          )
+        );
+      })()}
       <EntityChanges changes={changes} mode={mode} />
       <details class="card-debug">
         <summary>Game data ids</summary>

@@ -1,0 +1,12 @@
+{
+  "_comment": "Hand-checked cases where a perk's in-game tooltip disagrees with its game logic (values.json). Keyed by perk type. 'params' are the tooltip values the note was written for: once the game changes them, the note stops showing. 'logic' cites the values.json entries the note relies on.",
+  "PveBerserkIncreaseMeleeDamageWhenClipOut": {
+    "params": ["50%", "20%"],
+    "note": "The tooltip has its two numbers swapped. The game logic gives +20% Melee Damage (multiplicative) while the Ranged Weapon's magazine is below 50%, as the 16.0 patch notes say.",
+    "logic": {
+      "activationTrigger.ammoPercent": 50,
+      "application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].bonus": 20,
+      "application.permanentModifiers[SCALE_DAMAGE_AMOUNT_FROM_MELEE].applyType": "PERCENT_MULT"
+    }
+  }
+}
