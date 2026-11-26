@@ -127,6 +127,11 @@ describe("patch 16", () => {
     expect(keys).not.toContain("perk:PveSoldierRestoreChargeForAuspexTargetsQuantity");
   });
 
+  it("links the One Handed Hammer section to the one-handed Thunder Hammer (alias)", () => {
+    expect(keysOf("Base damage increased by 10%")).toContain("weapon:melee_thunder_hammer_one_handed");
+    expect(keysOf("would not deal damage with Underhand Swing")).toContain("weapon:melee_thunder_hammer_one_handed");
+  });
+
   it("tolerates spacing differences and ignores change markers", () => {
     expect(keysOf("Strong Point")).toContain("perk:PveSoldierAuspexBuffBonusDebuffDuration");
     expect(parsed.unmatched.map((u) => u.name)).not.toContain("🟡");
