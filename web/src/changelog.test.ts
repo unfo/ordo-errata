@@ -174,10 +174,10 @@ describe("diff modifier grouping", async () => {
       { kind: "value", field: `${base}.applyType`, old: "PERCENT_SUM", new: "PERCENT_MULT" },
       { kind: "value", field: `${base}.bonus`, old: 10, new: 10, context: true },
     ]);
-    expect([l.old, l.new, l.effect, l.note]).toEqual(["+10% (adds up)", "+10% (multiplies)", "changed", undefined]);
+    expect([l.old, l.new, l.effect, l.note]).toEqual(["+10% (add)", "+10% (mult)", "changed", undefined]);
     // Diffs written before the bonus was kept as context still say what changed.
     const [l2] = describeAll([{ kind: "value", field: `${base}.applyType`, old: "PERCENT_SUM", new: "PERCENT_MULT" }]);
-    expect([l2.old, l2.new, l2.effect]).toEqual(["adds up", "multiplies", "changed"]);
+    expect([l2.old, l2.new, l2.effect]).toEqual(["add", "mult", "changed"]);
   });
 
   it("tells temporary and permanent bonuses apart (Perfect Reprisal)", () => {
